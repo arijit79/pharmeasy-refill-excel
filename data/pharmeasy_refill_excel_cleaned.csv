@@ -1,0 +1,2581 @@
+record_id,date,medicine_group,customer_type,order_value_inr,delivery_hours,refill_on_time,rating
+1,2025-01-01,Vitamins,One Time Buyer,2501.88,29.42,0,3.8
+2,2025-01-01,Vitamins,Chronic Refill,2696.2,26.44,1,4.6
+3,2025-01-01,Heart Care,Care Plan Member,1849.59,39.87,0,3.8
+4,2025-01-01,Skin Care,One Time Buyer,2777.33,43.33,1,3.7
+5,2025-01-01,Ayurveda,One Time Buyer,4992.42,56.78,1,4.5
+6,2025-01-01,Diabetes Care,Chronic Refill,1612.77,20.98,1,4.2
+7,2025-01-01,Vitamins,Care Plan Member,2886.98,36.71,0,4.0
+8,2025-01-01,Pain Relief,Care Plan Member,3666.11,35.47,0,4.9
+9,2025-01-01,Skin Care,Chronic Refill,2407.93,42.15,1,4.5
+10,2025-01-02,Diabetes Care,One Time Buyer,896.69,29.43,1,3.6
+11,2025-01-02,Vitamins,Care Plan Member,1495.65,47.07,0,4.3
+12,2025-01-02,Heart Care,Care Plan Member,1780.2,44.52,0,3.2
+13,2025-01-02,Diabetes Care,Care Plan Member,1622.21,26.91,1,4.9
+14,2025-01-02,Diabetes Care,Chronic Refill,2376.39,40.07,1,4.8
+15,2025-01-02,Ayurveda,One Time Buyer,3830.58,62.01,1,4.5
+16,2025-01-02,Vitamins,Chronic Refill,1790.48,37.06,1,4.2
+17,2025-01-02,Heart Care,One Time Buyer,1838.26,22.8,1,3.5
+18,2025-01-02,Diabetes Care,Care Plan Member,2460.51,36.46,1,3.8
+19,2025-01-02,Ayurveda,Care Plan Member,2809.47,21.38,0,3.8
+20,2025-01-02,Diabetes Care,Chronic Refill,1322.46,18.37,1,4.3
+21,2025-01-03,Skin Care,Chronic Refill,3556.85,39.7,0,4.4
+22,2025-01-03,Skin Care,Chronic Refill,5462.77,62.87,0,3.7
+23,2025-01-03,Pain Relief,Chronic Refill,4650.88,36.05,1,4.1
+24,2025-01-03,Vitamins,One Time Buyer,3342.76,48.63,1,3.6
+25,2025-01-03,Pain Relief,Care Plan Member,2709.09,39.7,1,4.4
+26,2025-01-03,Ayurveda,Chronic Refill,5699.25,39.52,1,3.0
+27,2025-01-03,Vitamins,Care Plan Member,1983.99,55.67,1,4.4
+28,2025-01-03,Heart Care,Chronic Refill,1643.72,21.62,1,3.5
+29,2025-01-03,Diabetes Care,Chronic Refill,3354.6,29.21,1,3.9
+30,2025-01-04,Vitamins,Care Plan Member,1611.67,20.8,0,4.5
+31,2025-01-04,Ayurveda,Care Plan Member,3478.96,29.39,1,3.2
+32,2025-01-04,Ayurveda,One Time Buyer,4804.03,34.55,0,4.2
+33,2025-01-04,Ayurveda,One Time Buyer,5244.23,58.2,1,5.0
+34,2025-01-04,Diabetes Care,One Time Buyer,1932.53,30.47,1,4.9
+35,2025-01-04,Diabetes Care,Care Plan Member,1181.1,25.84,0,4.6
+36,2025-01-04,Diabetes Care,One Time Buyer,1225.72,40.67,1,3.6
+37,2025-01-05,Skin Care,One Time Buyer,2538.03,20.75,0,4.0
+38,2025-01-05,Diabetes Care,Chronic Refill,1047.55,45.84,0,3.5
+39,2025-01-05,Pain Relief,One Time Buyer,1998.7,24.81,1,3.8
+40,2025-01-05,Diabetes Care,Care Plan Member,2006.46,25.68,0,3.1
+41,2025-01-05,Vitamins,Chronic Refill,3566.99,61.81,1,4.2
+42,2025-01-05,Pain Relief,Care Plan Member,2879.84,33.66,0,3.2
+43,2025-01-05,Vitamins,One Time Buyer,2492.91,54.23,0,4.1
+44,2025-01-06,Diabetes Care,One Time Buyer,2816.71,69.45,1,4.5
+45,2025-01-06,Heart Care,Care Plan Member,3508.04,34.24,0,4.4
+46,2025-01-06,Skin Care,One Time Buyer,3323.45,23.01,1,4.2
+47,2025-01-06,Skin Care,One Time Buyer,3471.28,29.92,1,4.7
+48,2025-01-06,Heart Care,One Time Buyer,2253.11,7.72,1,4.1
+49,2025-01-06,Diabetes Care,One Time Buyer,2215.1,28.87,1,3.5
+50,2025-01-07,Heart Care,Care Plan Member,1308.61,41.85,1,4.5
+51,2025-01-07,Skin Care,Care Plan Member,2503.15,31.45,0,3.1
+52,2025-01-07,Ayurveda,Chronic Refill,5748.85,53.17,0,4.6
+53,2025-01-07,Pain Relief,One Time Buyer,5120.55,41.43,1,3.8
+54,2025-01-07,Diabetes Care,One Time Buyer,3137.37,27.53,0,3.8
+55,2025-01-07,Heart Care,Chronic Refill,3467.95,37.61,0,4.8
+56,2025-01-07,Diabetes Care,Care Plan Member,2228.12,35.42,0,4.3
+57,2025-01-07,Heart Care,Chronic Refill,1205.85,42.31,1,5.0
+58,2025-01-07,Skin Care,Care Plan Member,3799.3,46.23,0,3.8
+59,2025-01-07,Vitamins,Care Plan Member,1350.05,11.44,1,3.2
+60,2025-01-07,Diabetes Care,One Time Buyer,3152.09,43.63,0,5.0
+61,2025-01-08,Diabetes Care,Chronic Refill,984.79,64.69,1,3.7
+62,2025-01-08,Heart Care,One Time Buyer,3102.97,15.46,0,3.8
+63,2025-01-08,Diabetes Care,Care Plan Member,2881.47,48.16,0,4.4
+64,2025-01-08,Skin Care,Care Plan Member,2961.88,50.02,1,4.1
+65,2025-01-08,Ayurveda,One Time Buyer,4898.32,4.78,1,4.2
+66,2025-01-08,Diabetes Care,Care Plan Member,720.49,18.84,1,3.8
+67,2025-01-09,Diabetes Care,Care Plan Member,2874.79,36.85,1,4.4
+68,2025-01-09,Ayurveda,One Time Buyer,3234.86,37.42,0,5.0
+69,2025-01-09,Pain Relief,Chronic Refill,3668.52,47.29,1,3.0
+70,2025-01-09,Heart Care,Care Plan Member,1458.48,12.65,0,3.3
+71,2025-01-09,Pain Relief,One Time Buyer,3202.03,54.47,1,3.6
+72,2025-01-09,Diabetes Care,Care Plan Member,677.92,20.19,0,3.7
+73,2025-01-09,Heart Care,Chronic Refill,1902.16,30.36,1,3.7
+74,2025-01-10,Skin Care,One Time Buyer,5748.85,54.73,1,3.7
+75,2025-01-10,Diabetes Care,Care Plan Member,2697.27,38.96,1,4.6
+76,2025-01-10,Ayurveda,Care Plan Member,3093.72,44.04,1,4.8
+77,2025-01-10,Diabetes Care,Chronic Refill,2026.81,19.09,1,5.0
+78,2025-01-10,Vitamins,Care Plan Member,3402.3,36.23,1,4.4
+79,2025-01-10,Pain Relief,Chronic Refill,2044.54,31.91,1,4.5
+80,2025-01-11,Heart Care,One Time Buyer,1929.19,23.97,1,3.7
+81,2025-01-11,Diabetes Care,Care Plan Member,753.41,52.04,1,4.0
+82,2025-01-11,Vitamins,One Time Buyer,3010.3,33.78,0,4.3
+83,2025-01-11,Heart Care,Chronic Refill,2123.42,39.16,1,4.8
+84,2025-01-11,Pain Relief,One Time Buyer,2925.69,44.42,0,4.3
+85,2025-01-12,Pain Relief,One Time Buyer,3285.03,48.04,1,5.0
+86,2025-01-12,Vitamins,One Time Buyer,3095.67,79.2,1,4.5
+87,2025-01-12,Skin Care,Care Plan Member,4054.1,25.61,1,4.5
+88,2025-01-12,Skin Care,One Time Buyer,4008.41,48.77,1,4.0
+89,2025-01-12,Ayurveda,One Time Buyer,2966.71,58.45,1,4.3
+90,2025-01-12,Vitamins,Chronic Refill,2451.96,26.29,1,3.8
+91,2025-01-13,Ayurveda,Chronic Refill,5748.85,60.01,1,3.0
+92,2025-01-13,Diabetes Care,One Time Buyer,2887.92,43.45,1,5.0
+93,2025-01-13,Skin Care,One Time Buyer,3006.92,41.84,1,4.5
+94,2025-01-13,Diabetes Care,One Time Buyer,3094.07,38.31,1,4.3
+95,2025-01-13,Skin Care,Chronic Refill,5530.01,38.33,0,4.0
+96,2025-01-13,Ayurveda,Care Plan Member,2774.1,28.17,0,3.9
+97,2025-01-13,Diabetes Care,Chronic Refill,2085.83,42.07,1,4.8
+98,2025-01-13,Pain Relief,One Time Buyer,2854.08,22.06,0,3.5
+99,2025-01-13,Diabetes Care,Care Plan Member,2328.3,40.1,1,3.4
+100,2025-01-14,Vitamins,Care Plan Member,2386.06,31.8,1,5.0
+101,2025-01-14,Pain Relief,One Time Buyer,3781.59,13.08,0,5.0
+102,2025-01-14,Vitamins,Chronic Refill,2328.46,47.23,0,3.1
+103,2025-01-14,Ayurveda,Care Plan Member,4391.42,36.1,1,5.0
+104,2025-01-14,Vitamins,Care Plan Member,2138.97,37.64,1,3.3
+105,2025-01-14,Pain Relief,One Time Buyer,3613.24,43.28,0,4.2
+106,2025-01-14,Heart Care,Care Plan Member,1309.77,15.19,1,4.4
+107,2025-01-15,Heart Care,Care Plan Member,2770.01,25.03,0,3.1
+108,2025-01-15,Diabetes Care,Chronic Refill,2422.15,30.62,0,5.0
+109,2025-01-15,Ayurveda,One Time Buyer,4623.17,51.32,1,4.4
+110,2025-01-15,Ayurveda,One Time Buyer,4403.19,26.0,1,4.6
+111,2025-01-15,Heart Care,One Time Buyer,2899.64,29.36,1,3.9
+112,2025-01-16,Pain Relief,Care Plan Member,4848.96,46.75,1,5.0
+113,2025-01-16,Skin Care,Care Plan Member,4216.12,73.54,1,4.2
+114,2025-01-16,Skin Care,Chronic Refill,3333.89,32.03,1,4.5
+115,2025-01-16,Pain Relief,Care Plan Member,5255.3,33.89,0,3.1
+116,2025-01-16,Skin Care,Care Plan Member,5748.85,61.88,1,3.2
+117,2025-01-16,Diabetes Care,Care Plan Member,2752.9,32.71,0,4.1
+118,2025-01-16,Skin Care,Chronic Refill,2794.78,17.98,0,4.1
+119,2025-01-16,Vitamins,Chronic Refill,1707.59,36.53,1,4.5
+120,2025-01-16,Diabetes Care,One Time Buyer,2820.03,33.93,0,3.2
+121,2025-01-16,Pain Relief,One Time Buyer,1904.16,53.91,1,2.9
+122,2025-01-17,Ayurveda,Care Plan Member,109.45,38.76,1,3.3
+123,2025-01-17,Diabetes Care,Care Plan Member,2096.83,28.19,0,3.5
+124,2025-01-17,Diabetes Care,One Time Buyer,1924.23,22.43,0,4.0
+125,2025-01-17,Diabetes Care,Care Plan Member,1167.53,46.61,0,3.4
+126,2025-01-17,Pain Relief,Chronic Refill,3294.72,28.82,1,4.0
+127,2025-01-17,Pain Relief,Care Plan Member,2557.22,22.85,1,3.2
+128,2025-01-18,Diabetes Care,Care Plan Member,2844.77,62.16,1,3.4
+129,2025-01-18,Heart Care,One Time Buyer,2386.88,21.72,0,3.9
+130,2025-01-18,Pain Relief,Chronic Refill,3035.66,42.03,1,4.9
+131,2025-01-18,Pain Relief,Care Plan Member,1499.0,34.36,0,3.2
+132,2025-01-18,Vitamins,One Time Buyer,1620.63,42.21,1,4.5
+133,2025-01-18,Ayurveda,Chronic Refill,1505.97,45.27,0,4.5
+134,2025-01-19,Ayurveda,Chronic Refill,1793.67,11.8,0,4.4
+135,2025-01-19,Heart Care,Chronic Refill,2137.29,45.19,0,4.0
+136,2025-01-19,Heart Care,Chronic Refill,3108.41,63.74,1,4.2
+137,2025-01-19,Heart Care,Chronic Refill,2706.33,50.84,1,4.0
+138,2025-01-19,Ayurveda,One Time Buyer,2994.16,19.09,0,3.8
+139,2025-01-19,Pain Relief,One Time Buyer,5578.15,65.28,1,3.6
+140,2025-01-19,Skin Care,Care Plan Member,5020.68,79.2,1,4.6
+141,2025-01-19,Diabetes Care,One Time Buyer,2688.55,32.4,1,3.2
+142,2025-01-20,Ayurveda,One Time Buyer,949.49,41.74,1,4.3
+143,2025-01-20,Vitamins,Chronic Refill,1303.04,3.75,1,4.3
+144,2025-01-20,Diabetes Care,One Time Buyer,535.3,33.31,0,4.0
+145,2025-01-20,Ayurveda,Chronic Refill,4102.15,55.6,1,3.0
+146,2025-01-20,Skin Care,One Time Buyer,3153.74,44.81,1,5.0
+147,2025-01-21,Vitamins,One Time Buyer,3292.53,22.34,1,4.8
+148,2025-01-21,Diabetes Care,One Time Buyer,1354.24,39.19,1,5.0
+149,2025-01-21,Pain Relief,Care Plan Member,5413.39,49.51,0,3.5
+150,2025-01-21,Ayurveda,Care Plan Member,4731.24,36.89,1,4.9
+151,2025-01-22,Vitamins,Chronic Refill,2354.43,40.38,0,4.5
+152,2025-01-22,Skin Care,One Time Buyer,5233.89,51.37,0,3.9
+153,2025-01-22,Pain Relief,Chronic Refill,2760.92,12.82,1,4.4
+154,2025-01-23,Ayurveda,Chronic Refill,3248.56,16.82,1,3.9
+155,2025-01-23,Vitamins,Chronic Refill,5424.32,62.48,0,4.4
+156,2025-01-23,Ayurveda,Care Plan Member,4776.93,52.66,0,3.5
+157,2025-01-23,Ayurveda,Care Plan Member,2943.09,9.3,1,4.1
+158,2025-01-23,Diabetes Care,Chronic Refill,2204.54,35.06,1,3.7
+159,2025-01-23,Diabetes Care,Chronic Refill,2092.77,27.92,1,4.0
+160,2025-01-23,Skin Care,Care Plan Member,3823.37,32.97,1,4.9
+161,2025-01-24,Vitamins,One Time Buyer,4524.92,30.66,1,4.5
+162,2025-01-24,Skin Care,One Time Buyer,3626.49,60.19,1,4.3
+163,2025-01-24,Diabetes Care,Care Plan Member,1921.82,24.03,1,4.0
+164,2025-01-24,Pain Relief,Care Plan Member,3169.29,49.29,0,3.5
+165,2025-01-24,Diabetes Care,Care Plan Member,1057.86,11.86,1,3.8
+166,2025-01-25,Pain Relief,One Time Buyer,1723.74,39.85,1,5.0
+167,2025-01-25,Pain Relief,Chronic Refill,3258.93,58.85,0,4.5
+168,2025-01-25,Vitamins,One Time Buyer,1948.91,23.54,1,4.4
+169,2025-01-25,Skin Care,One Time Buyer,2150.88,3.8,0,4.3
+170,2025-01-25,Ayurveda,Care Plan Member,2780.26,30.62,1,4.6
+171,2025-01-25,Pain Relief,Chronic Refill,3858.56,45.16,1,4.4
+172,2025-01-25,Pain Relief,One Time Buyer,910.89,36.2,1,3.1
+173,2025-01-26,Heart Care,Chronic Refill,803.78,42.99,1,4.0
+174,2025-01-26,Heart Care,Chronic Refill,2726.47,25.48,0,4.0
+175,2025-01-26,Heart Care,One Time Buyer,1187.61,37.96,0,4.3
+176,2025-01-26,Ayurveda,Chronic Refill,3499.28,18.4,0,3.7
+177,2025-01-26,Diabetes Care,Care Plan Member,1456.12,43.03,1,4.7
+178,2025-01-27,Heart Care,One Time Buyer,2397.6,42.88,0,3.9
+179,2025-01-27,Vitamins,One Time Buyer,2066.64,48.73,1,4.0
+180,2025-01-27,Heart Care,One Time Buyer,3405.0,48.12,1,3.2
+181,2025-01-27,Vitamins,One Time Buyer,470.08,17.3,0,4.9
+182,2025-01-27,Ayurveda,Chronic Refill,5127.2,46.61,0,2.5
+183,2025-01-27,Heart Care,Care Plan Member,3580.61,41.44,1,4.7
+184,2025-01-27,Pain Relief,Chronic Refill,4732.17,44.37,1,4.0
+185,2025-01-28,Vitamins,One Time Buyer,2280.74,26.25,1,3.9
+186,2025-01-28,Pain Relief,Chronic Refill,4637.1,60.16,0,3.2
+187,2025-01-28,Diabetes Care,Care Plan Member,1242.26,32.21,1,3.8
+188,2025-01-29,Vitamins,Care Plan Member,4666.8,49.09,1,5.0
+189,2025-01-29,Pain Relief,Chronic Refill,3691.8,79.2,1,3.9
+190,2025-01-29,Diabetes Care,Care Plan Member,3677.53,44.92,0,3.0
+191,2025-01-29,Skin Care,One Time Buyer,4700.11,27.83,1,3.6
+192,2025-01-29,Diabetes Care,Chronic Refill,1782.66,43.07,1,3.3
+193,2025-01-29,Ayurveda,Chronic Refill,1402.97,38.47,1,3.7
+194,2025-01-29,Vitamins,One Time Buyer,2840.03,53.16,1,3.8
+195,2025-01-30,Heart Care,Care Plan Member,2507.22,61.57,1,3.9
+196,2025-01-30,Heart Care,Care Plan Member,2076.81,24.39,1,4.1
+197,2025-01-31,Diabetes Care,Care Plan Member,1102.45,14.19,1,4.3
+198,2025-01-31,Diabetes Care,Chronic Refill,1930.3,21.93,1,4.2
+199,2025-01-31,Skin Care,Care Plan Member,2234.76,32.21,1,3.6
+200,2025-01-31,Pain Relief,Care Plan Member,4215.94,31.33,0,3.6
+201,2025-01-31,Pain Relief,Chronic Refill,1437.64,17.83,1,4.9
+202,2025-01-31,Heart Care,Care Plan Member,3636.42,36.02,1,4.6
+203,2025-01-31,Heart Care,Chronic Refill,2086.97,43.8,1,3.3
+204,2025-01-31,Diabetes Care,Care Plan Member,882.37,58.64,1,5.0
+205,2025-02-01,Vitamins,One Time Buyer,1987.69,70.1,1,4.6
+206,2025-02-01,Diabetes Care,Chronic Refill,4341.89,60.28,1,2.4
+207,2025-02-01,Diabetes Care,Care Plan Member,3553.85,35.53,1,3.3
+208,2025-02-01,Skin Care,Chronic Refill,5645.35,29.29,1,3.8
+209,2025-02-01,Ayurveda,Chronic Refill,1960.29,16.9,1,4.9
+210,2025-02-02,Skin Care,Care Plan Member,4862.66,50.86,1,3.8
+211,2025-02-02,Pain Relief,Chronic Refill,2833.39,18.54,1,4.8
+212,2025-02-02,Ayurveda,One Time Buyer,2806.73,65.02,1,4.7
+213,2025-02-02,Ayurveda,One Time Buyer,2777.57,74.56,1,5.0
+214,2025-02-02,Heart Care,Care Plan Member,1477.01,38.13,1,4.2
+215,2025-02-02,Pain Relief,Care Plan Member,2650.54,32.6,1,5.0
+216,2025-02-03,Vitamins,One Time Buyer,1049.69,3.6,0,3.8
+217,2025-02-03,Ayurveda,Care Plan Member,3345.01,34.28,1,4.9
+218,2025-02-03,Heart Care,Chronic Refill,2556.89,45.93,1,4.1
+219,2025-02-03,Ayurveda,Chronic Refill,4459.85,37.48,1,4.5
+220,2025-02-03,Vitamins,One Time Buyer,3940.51,27.33,1,3.6
+221,2025-02-03,Diabetes Care,One Time Buyer,1984.39,15.88,1,4.2
+222,2025-02-03,Diabetes Care,Care Plan Member,1927.04,16.72,1,3.9
+223,2025-02-03,Pain Relief,Chronic Refill,2240.93,11.35,1,4.9
+224,2025-02-03,Vitamins,One Time Buyer,3453.61,40.89,1,2.8
+225,2025-02-04,Heart Care,One Time Buyer,1754.78,17.34,1,4.3
+226,2025-02-04,Pain Relief,Care Plan Member,954.12,28.38,1,2.0
+227,2025-02-04,Ayurveda,Care Plan Member,2673.36,20.97,1,3.7
+228,2025-02-04,Vitamins,One Time Buyer,2304.83,47.53,1,3.5
+229,2025-02-04,Pain Relief,Chronic Refill,2585.81,13.24,0,2.9
+230,2025-02-04,Skin Care,One Time Buyer,2605.06,19.82,0,3.5
+231,2025-02-04,Diabetes Care,One Time Buyer,2658.86,45.08,0,4.6
+232,2025-02-04,Pain Relief,One Time Buyer,1718.9,57.95,1,3.9
+233,2025-02-05,Diabetes Care,Care Plan Member,1525.52,22.74,0,3.5
+234,2025-02-05,Heart Care,Chronic Refill,2418.91,11.28,1,3.5
+235,2025-02-05,Heart Care,Care Plan Member,2969.02,35.1,1,5.0
+236,2025-02-05,Diabetes Care,Care Plan Member,2000.98,59.38,1,5.0
+237,2025-02-05,Ayurveda,Chronic Refill,2972.44,40.19,0,4.3
+238,2025-02-05,Pain Relief,Care Plan Member,2593.05,21.65,1,4.9
+239,2025-02-05,Diabetes Care,One Time Buyer,735.02,33.58,1,4.4
+240,2025-02-05,Skin Care,Care Plan Member,2550.04,62.99,1,3.9
+241,2025-02-06,Diabetes Care,Chronic Refill,2289.42,42.38,1,4.0
+242,2025-02-06,Ayurveda,One Time Buyer,5519.27,51.9,1,4.6
+243,2025-02-06,Pain Relief,One Time Buyer,2384.21,16.54,0,3.3
+244,2025-02-06,Ayurveda,Chronic Refill,5748.85,43.41,0,3.8
+245,2025-02-06,Vitamins,One Time Buyer,2433.13,18.96,1,4.0
+246,2025-02-06,Diabetes Care,Chronic Refill,2640.5,8.93,0,4.4
+247,2025-02-06,Heart Care,Care Plan Member,3432.83,56.09,1,3.3
+248,2025-02-06,Vitamins,Chronic Refill,2665.48,1.2,1,3.7
+249,2025-02-07,Heart Care,Care Plan Member,481.37,24.95,1,4.6
+250,2025-02-07,Vitamins,One Time Buyer,1212.74,27.03,0,3.4
+251,2025-02-07,Skin Care,Care Plan Member,4628.27,27.14,1,3.1
+252,2025-02-07,Skin Care,Chronic Refill,2846.92,22.21,1,3.5
+253,2025-02-07,Diabetes Care,Care Plan Member,2422.69,1.2,0,4.0
+254,2025-02-07,Ayurveda,One Time Buyer,2481.94,26.14,1,3.9
+255,2025-02-08,Diabetes Care,Chronic Refill,1501.43,27.63,0,3.2
+256,2025-02-08,Heart Care,Chronic Refill,1471.31,30.01,1,4.8
+257,2025-02-08,Ayurveda,One Time Buyer,4232.41,65.08,1,3.2
+258,2025-02-08,Pain Relief,Chronic Refill,2300.58,23.17,0,3.7
+259,2025-02-08,Diabetes Care,One Time Buyer,2535.2,12.51,1,5.0
+260,2025-02-09,Diabetes Care,One Time Buyer,1132.24,3.58,1,4.7
+261,2025-02-09,Pain Relief,One Time Buyer,1650.87,25.87,1,3.7
+262,2025-02-09,Vitamins,Chronic Refill,2817.08,24.3,1,4.9
+263,2025-02-09,Heart Care,Care Plan Member,4137.16,29.6,1,3.5
+264,2025-02-09,Vitamins,Chronic Refill,4120.02,50.59,0,5.0
+265,2025-02-09,Vitamins,Care Plan Member,1667.84,48.32,1,4.3
+266,2025-02-09,Ayurveda,One Time Buyer,5306.58,51.64,1,3.8
+267,2025-02-09,Skin Care,Care Plan Member,2490.37,26.82,1,2.9
+268,2025-02-09,Ayurveda,Care Plan Member,2361.31,32.28,1,5.0
+269,2025-02-09,Skin Care,One Time Buyer,2912.68,44.22,1,2.6
+270,2025-02-09,Diabetes Care,One Time Buyer,1236.27,37.55,1,4.3
+271,2025-02-09,Diabetes Care,Chronic Refill,1556.8,38.38,1,4.0
+272,2025-02-09,Pain Relief,One Time Buyer,3682.45,66.63,1,4.5
+273,2025-02-10,Heart Care,Care Plan Member,2576.28,30.5,1,3.0
+274,2025-02-10,Diabetes Care,Chronic Refill,951.91,26.35,0,4.5
+275,2025-02-10,Diabetes Care,One Time Buyer,1139.09,13.77,1,3.9
+276,2025-02-10,Heart Care,Care Plan Member,3643.88,29.92,1,4.8
+277,2025-02-10,Skin Care,Care Plan Member,2915.71,27.82,0,4.0
+278,2025-02-10,Vitamins,One Time Buyer,1820.81,40.65,1,4.6
+279,2025-02-10,Diabetes Care,One Time Buyer,2495.2,1.2,1,4.3
+280,2025-02-10,Diabetes Care,One Time Buyer,811.15,30.85,1,5.0
+281,2025-02-11,Heart Care,Care Plan Member,2816.62,33.9,0,3.5
+282,2025-02-11,Diabetes Care,Chronic Refill,2603.07,43.28,1,5.0
+283,2025-02-11,Vitamins,One Time Buyer,2683.43,53.11,0,4.6
+284,2025-02-11,Pain Relief,Chronic Refill,2481.31,33.05,0,3.7
+285,2025-02-11,Vitamins,Chronic Refill,2111.76,33.71,1,4.5
+286,2025-02-11,Vitamins,One Time Buyer,3893.99,61.05,0,2.8
+287,2025-02-11,Skin Care,Chronic Refill,3947.23,26.0,1,4.7
+288,2025-02-12,Diabetes Care,Care Plan Member,1181.42,38.69,0,4.6
+289,2025-02-12,Diabetes Care,One Time Buyer,1571.3,26.78,0,3.8
+290,2025-02-12,Vitamins,Chronic Refill,2885.49,42.79,1,4.0
+291,2025-02-12,Diabetes Care,Care Plan Member,1806.89,19.61,1,4.7
+292,2025-02-12,Skin Care,Care Plan Member,4139.79,71.08,1,3.3
+293,2025-02-12,Vitamins,Care Plan Member,2011.87,17.73,1,3.9
+294,2025-02-12,Heart Care,One Time Buyer,2093.11,41.71,1,4.2
+295,2025-02-13,Pain Relief,Chronic Refill,3547.44,43.41,1,3.7
+296,2025-02-13,Pain Relief,Care Plan Member,2220.13,19.18,1,5.0
+297,2025-02-13,Vitamins,Care Plan Member,2868.47,53.72,0,3.8
+298,2025-02-13,Ayurveda,Chronic Refill,3670.66,49.08,1,3.1
+299,2025-02-13,Vitamins,Care Plan Member,3663.35,51.91,1,3.7
+300,2025-02-13,Heart Care,Care Plan Member,1897.3,37.57,1,3.5
+301,2025-02-13,Ayurveda,Care Plan Member,4131.15,52.9,1,4.6
+302,2025-02-13,Heart Care,One Time Buyer,1639.13,28.59,1,3.3
+303,2025-02-14,Skin Care,Chronic Refill,5149.0,47.37,1,3.2
+304,2025-02-14,Ayurveda,Care Plan Member,3533.98,29.43,1,4.6
+305,2025-02-14,Heart Care,Care Plan Member,2292.97,60.81,1,4.8
+306,2025-02-14,Vitamins,Chronic Refill,1580.76,12.78,1,4.1
+307,2025-02-14,Diabetes Care,Care Plan Member,3199.17,46.17,1,5.0
+308,2025-02-14,Pain Relief,Care Plan Member,4076.32,21.44,1,3.9
+309,2025-02-14,Pain Relief,Chronic Refill,3514.75,64.03,1,4.8
+310,2025-02-14,Skin Care,One Time Buyer,2041.24,42.27,1,4.2
+311,2025-02-14,Heart Care,One Time Buyer,3456.11,14.12,0,3.9
+312,2025-02-14,Diabetes Care,Care Plan Member,1325.96,23.28,0,2.9
+313,2025-02-15,Vitamins,Care Plan Member,3211.21,46.3,1,5.0
+314,2025-02-15,Vitamins,Chronic Refill,3451.08,33.32,1,4.9
+315,2025-02-15,Skin Care,One Time Buyer,4357.94,32.65,1,4.9
+316,2025-02-15,Diabetes Care,Chronic Refill,1286.27,4.16,0,3.6
+317,2025-02-15,Diabetes Care,One Time Buyer,2365.33,30.64,1,3.9
+318,2025-02-15,Diabetes Care,Chronic Refill,2867.64,41.64,0,4.7
+319,2025-02-15,Skin Care,One Time Buyer,3744.72,64.15,1,3.4
+320,2025-02-15,Ayurveda,Care Plan Member,5748.85,57.47,1,3.4
+321,2025-02-15,Heart Care,One Time Buyer,1585.51,20.2,1,4.8
+322,2025-02-15,Skin Care,Chronic Refill,4427.61,42.86,1,3.1
+323,2025-02-16,Ayurveda,Chronic Refill,5390.48,53.96,1,3.7
+324,2025-02-16,Diabetes Care,One Time Buyer,2803.82,8.84,0,4.3
+325,2025-02-16,Diabetes Care,Care Plan Member,1454.7,54.0,0,3.8
+326,2025-02-16,Vitamins,Chronic Refill,2472.36,39.07,1,4.1
+327,2025-02-16,Pain Relief,One Time Buyer,5674.28,44.2,1,4.5
+328,2025-02-16,Pain Relief,Care Plan Member,1753.78,42.58,1,3.1
+329,2025-02-16,Ayurveda,Care Plan Member,4059.36,38.88,0,3.9
+330,2025-02-16,Skin Care,One Time Buyer,4287.48,59.31,1,4.0
+331,2025-02-16,Diabetes Care,Chronic Refill,2261.4,34.05,0,3.7
+332,2025-02-17,Diabetes Care,Care Plan Member,2979.46,6.08,0,2.5
+333,2025-02-17,Vitamins,Care Plan Member,1824.82,31.74,0,3.9
+334,2025-02-17,Vitamins,One Time Buyer,2536.42,49.84,0,3.1
+335,2025-02-17,Ayurveda,Care Plan Member,1595.04,17.03,1,4.5
+336,2025-02-17,Vitamins,Care Plan Member,3071.13,27.18,1,4.3
+337,2025-02-17,Diabetes Care,Chronic Refill,1144.0,54.7,0,3.6
+338,2025-02-18,Ayurveda,Care Plan Member,3301.31,16.53,0,4.1
+339,2025-02-18,Diabetes Care,Chronic Refill,2144.18,39.93,0,3.2
+340,2025-02-18,Ayurveda,One Time Buyer,5748.85,39.44,1,4.2
+341,2025-02-19,Diabetes Care,One Time Buyer,2413.82,47.03,1,4.0
+342,2025-02-19,Diabetes Care,One Time Buyer,2268.48,38.7,1,4.1
+343,2025-02-19,Skin Care,Care Plan Member,5012.93,61.78,1,2.8
+344,2025-02-19,Skin Care,Chronic Refill,3962.35,37.63,1,3.4
+345,2025-02-19,Pain Relief,Care Plan Member,2726.64,33.37,0,4.0
+346,2025-02-19,Heart Care,Care Plan Member,859.75,42.44,1,3.1
+347,2025-02-19,Ayurveda,Care Plan Member,5748.85,23.45,1,4.0
+348,2025-02-19,Skin Care,Care Plan Member,5065.78,40.36,1,5.0
+349,2025-02-19,Vitamins,One Time Buyer,2950.91,36.1,1,3.8
+350,2025-02-19,Heart Care,Chronic Refill,1760.18,44.51,0,4.5
+351,2025-02-19,Skin Care,Chronic Refill,3429.89,55.75,0,5.0
+352,2025-02-19,Vitamins,Care Plan Member,3044.85,22.38,1,4.1
+353,2025-02-19,Ayurveda,Care Plan Member,3709.65,51.95,0,3.4
+354,2025-02-20,Diabetes Care,Chronic Refill,2260.46,57.55,1,3.4
+355,2025-02-20,Vitamins,Chronic Refill,1784.68,5.62,0,3.8
+356,2025-02-20,Pain Relief,Chronic Refill,4573.57,41.57,0,3.9
+357,2025-02-20,Skin Care,One Time Buyer,3782.96,79.2,0,3.9
+358,2025-02-20,Diabetes Care,Care Plan Member,3690.76,47.72,1,3.7
+359,2025-02-20,Skin Care,One Time Buyer,5211.34,43.69,0,5.0
+360,2025-02-20,Diabetes Care,One Time Buyer,1676.32,18.26,1,3.5
+361,2025-02-20,Vitamins,One Time Buyer,3356.26,45.23,1,3.1
+362,2025-02-20,Skin Care,One Time Buyer,4428.03,24.38,0,2.7
+363,2025-02-21,Skin Care,Care Plan Member,3541.87,41.57,0,4.0
+364,2025-02-21,Diabetes Care,Care Plan Member,2275.01,20.64,1,4.1
+365,2025-02-21,Diabetes Care,Chronic Refill,1499.74,26.82,1,3.3
+366,2025-02-21,Ayurveda,One Time Buyer,4037.57,59.73,1,3.8
+367,2025-02-21,Vitamins,Chronic Refill,1391.85,6.13,0,2.7
+368,2025-02-21,Diabetes Care,Chronic Refill,2670.73,44.96,1,3.1
+369,2025-02-21,Pain Relief,One Time Buyer,2749.76,38.36,1,3.5
+370,2025-02-22,Pain Relief,Care Plan Member,3858.25,35.85,1,3.6
+371,2025-02-22,Skin Care,Chronic Refill,2552.98,40.78,1,3.4
+372,2025-02-22,Ayurveda,One Time Buyer,4686.53,33.6,1,4.2
+373,2025-02-22,Pain Relief,Chronic Refill,2871.47,31.07,0,5.0
+374,2025-02-22,Vitamins,Chronic Refill,1809.53,18.03,1,3.9
+375,2025-02-22,Heart Care,Chronic Refill,1448.37,36.68,1,4.8
+376,2025-02-22,Diabetes Care,Chronic Refill,1712.38,25.18,0,4.3
+377,2025-02-22,Vitamins,Chronic Refill,3540.39,34.25,0,4.0
+378,2025-02-22,Vitamins,Chronic Refill,2135.17,49.34,1,4.3
+379,2025-02-23,Diabetes Care,One Time Buyer,3459.62,34.79,0,2.8
+380,2025-02-23,Skin Care,One Time Buyer,5031.6,37.48,1,3.9
+381,2025-02-23,Pain Relief,One Time Buyer,2477.41,32.86,1,4.7
+382,2025-02-23,Skin Care,Chronic Refill,4213.26,29.34,1,5.0
+383,2025-02-23,Diabetes Care,Chronic Refill,1952.83,38.96,0,4.5
+384,2025-02-24,Pain Relief,One Time Buyer,3540.12,56.68,0,3.9
+385,2025-02-24,Vitamins,Care Plan Member,3629.25,55.69,0,4.4
+386,2025-02-24,Diabetes Care,Care Plan Member,401.18,14.92,1,4.2
+387,2025-02-24,Diabetes Care,Chronic Refill,1746.56,31.76,1,3.8
+388,2025-02-24,Ayurveda,Care Plan Member,4189.97,38.76,1,3.3
+389,2025-02-24,Diabetes Care,Care Plan Member,1356.94,20.52,1,4.4
+390,2025-02-24,Ayurveda,Chronic Refill,3262.81,44.18,1,4.0
+391,2025-02-24,Diabetes Care,One Time Buyer,3328.04,59.23,1,4.3
+392,2025-02-25,Pain Relief,Chronic Refill,4386.44,44.95,1,4.6
+393,2025-02-25,Diabetes Care,Care Plan Member,1608.6,29.4,1,3.9
+394,2025-02-25,Heart Care,Care Plan Member,2671.65,23.91,1,3.6
+395,2025-02-25,Diabetes Care,Chronic Refill,2163.98,24.25,0,4.7
+396,2025-02-25,Ayurveda,One Time Buyer,3643.16,42.26,1,4.4
+397,2025-02-25,Heart Care,One Time Buyer,3514.43,38.74,0,3.0
+398,2025-02-25,Heart Care,Care Plan Member,2369.15,28.31,1,2.9
+399,2025-02-25,Skin Care,Care Plan Member,2461.89,30.08,1,4.2
+400,2025-02-26,Vitamins,Care Plan Member,2549.31,22.39,0,4.1
+401,2025-02-26,Vitamins,One Time Buyer,1895.4,17.42,0,5.0
+402,2025-02-26,Pain Relief,Chronic Refill,3629.21,46.69,0,4.7
+403,2025-02-26,Heart Care,One Time Buyer,869.91,1.2,1,4.4
+404,2025-02-26,Ayurveda,Chronic Refill,3435.07,6.5,0,3.4
+405,2025-02-27,Diabetes Care,One Time Buyer,1595.64,19.94,0,3.7
+406,2025-02-27,Heart Care,Chronic Refill,2693.2,5.29,1,3.7
+407,2025-02-27,Vitamins,One Time Buyer,2058.06,48.64,1,4.1
+408,2025-02-27,Diabetes Care,Care Plan Member,1249.04,48.07,1,4.6
+409,2025-02-27,Diabetes Care,Chronic Refill,2278.31,42.55,1,3.9
+410,2025-02-27,Ayurveda,One Time Buyer,5314.03,58.94,1,4.9
+411,2025-02-27,Heart Care,Care Plan Member,2535.86,16.56,1,4.5
+412,2025-02-27,Skin Care,Care Plan Member,3050.62,61.73,1,4.2
+413,2025-02-27,Diabetes Care,One Time Buyer,1814.62,4.62,1,3.7
+414,2025-02-28,Pain Relief,Chronic Refill,2628.0,56.34,1,4.2
+415,2025-02-28,Diabetes Care,One Time Buyer,1339.0,31.61,0,4.5
+416,2025-02-28,Vitamins,Care Plan Member,4355.98,50.93,0,4.2
+417,2025-02-28,Diabetes Care,Care Plan Member,2459.1,27.92,1,4.4
+418,2025-02-28,Skin Care,Chronic Refill,4663.11,52.65,1,4.4
+419,2025-02-28,Diabetes Care,Chronic Refill,2435.55,32.76,1,3.4
+420,2025-03-01,Diabetes Care,Chronic Refill,2884.58,23.04,1,3.9
+421,2025-03-01,Diabetes Care,Chronic Refill,3109.18,7.82,1,4.3
+422,2025-03-01,Pain Relief,Chronic Refill,4353.63,46.44,1,3.4
+423,2025-03-01,Heart Care,Care Plan Member,772.72,11.37,1,4.0
+424,2025-03-01,Diabetes Care,Care Plan Member,2821.78,34.56,0,4.0
+425,2025-03-01,Pain Relief,Care Plan Member,1764.61,43.12,1,5.0
+426,2025-03-01,Heart Care,Chronic Refill,2536.82,49.94,0,3.3
+427,2025-03-02,Pain Relief,Chronic Refill,3118.62,17.69,1,4.8
+428,2025-03-02,Pain Relief,One Time Buyer,5748.85,66.16,1,4.8
+429,2025-03-02,Vitamins,Chronic Refill,2903.3,50.75,1,3.8
+430,2025-03-02,Pain Relief,Care Plan Member,4854.67,55.47,1,4.7
+431,2025-03-02,Heart Care,Care Plan Member,2217.92,33.6,1,5.0
+432,2025-03-02,Heart Care,One Time Buyer,3373.49,38.89,1,4.0
+433,2025-03-02,Pain Relief,Care Plan Member,3657.53,50.66,0,3.2
+434,2025-03-02,Ayurveda,Care Plan Member,4983.84,57.9,1,4.9
+435,2025-03-02,Heart Care,Chronic Refill,3569.8,49.69,0,3.7
+436,2025-03-02,Vitamins,Chronic Refill,4001.26,41.4,0,5.0
+437,2025-03-02,Ayurveda,Chronic Refill,2967.67,37.33,1,5.0
+438,2025-03-03,Vitamins,Care Plan Member,4267.56,53.69,1,5.0
+439,2025-03-03,Diabetes Care,Chronic Refill,2461.04,56.1,1,4.0
+440,2025-03-03,Skin Care,One Time Buyer,1690.78,41.94,1,4.2
+441,2025-03-03,Skin Care,Chronic Refill,3701.22,56.37,0,3.5
+442,2025-03-03,Skin Care,Chronic Refill,2074.37,46.67,1,4.7
+443,2025-03-03,Heart Care,Chronic Refill,1657.98,23.15,1,4.5
+444,2025-03-03,Skin Care,Chronic Refill,3486.75,46.38,1,5.0
+445,2025-03-03,Diabetes Care,Care Plan Member,2639.65,64.83,1,3.4
+446,2025-03-03,Pain Relief,Chronic Refill,1637.41,37.12,0,2.9
+447,2025-03-04,Vitamins,Care Plan Member,3270.18,30.05,1,4.9
+448,2025-03-04,Pain Relief,One Time Buyer,3956.46,78.22,0,4.7
+449,2025-03-04,Heart Care,Chronic Refill,2004.73,20.26,1,4.3
+450,2025-03-04,Skin Care,One Time Buyer,3450.1,42.2,0,3.7
+451,2025-03-04,Pain Relief,Care Plan Member,1934.66,35.49,1,5.0
+452,2025-03-04,Pain Relief,One Time Buyer,4143.42,43.48,1,4.7
+453,2025-03-04,Pain Relief,Care Plan Member,3018.0,38.99,1,5.0
+454,2025-03-05,Pain Relief,One Time Buyer,3436.97,39.79,0,3.2
+455,2025-03-05,Vitamins,One Time Buyer,3324.43,37.23,0,4.5
+456,2025-03-05,Diabetes Care,One Time Buyer,2235.0,2.37,1,3.8
+457,2025-03-05,Ayurveda,One Time Buyer,3346.46,60.87,0,5.0
+458,2025-03-05,Vitamins,Care Plan Member,1568.39,41.29,1,4.0
+459,2025-03-05,Skin Care,Care Plan Member,3790.55,35.0,1,3.5
+460,2025-03-05,Ayurveda,Care Plan Member,4217.61,50.75,1,4.8
+461,2025-03-05,Vitamins,Chronic Refill,2162.13,36.11,0,3.0
+462,2025-03-05,Skin Care,One Time Buyer,5424.94,51.19,0,4.1
+463,2025-03-06,Heart Care,Chronic Refill,3520.61,43.31,1,4.5
+464,2025-03-06,Ayurveda,Care Plan Member,3247.56,44.67,1,2.0
+465,2025-03-06,Pain Relief,Care Plan Member,2508.76,31.91,0,4.7
+466,2025-03-06,Ayurveda,Chronic Refill,5162.85,70.23,1,2.6
+467,2025-03-06,Skin Care,Chronic Refill,3396.37,61.67,1,4.2
+468,2025-03-06,Ayurveda,Care Plan Member,2199.31,46.16,1,4.3
+469,2025-03-06,Diabetes Care,Care Plan Member,1541.78,33.08,0,2.3
+470,2025-03-07,Pain Relief,One Time Buyer,4802.82,65.56,1,4.1
+471,2025-03-07,Diabetes Care,One Time Buyer,1317.1,29.81,0,3.3
+472,2025-03-07,Skin Care,One Time Buyer,3765.51,61.98,1,4.0
+473,2025-03-08,Diabetes Care,One Time Buyer,2420.82,59.15,1,3.7
+474,2025-03-08,Heart Care,Care Plan Member,1689.09,39.5,0,3.7
+475,2025-03-08,Pain Relief,One Time Buyer,1520.7,1.2,1,4.2
+476,2025-03-08,Skin Care,Care Plan Member,4051.95,33.63,1,4.2
+477,2025-03-08,Pain Relief,One Time Buyer,2977.72,26.97,0,4.0
+478,2025-03-08,Heart Care,One Time Buyer,2948.43,58.26,1,3.8
+479,2025-03-09,Diabetes Care,One Time Buyer,1864.58,30.4,1,4.2
+480,2025-03-09,Diabetes Care,Chronic Refill,2840.98,33.07,1,4.5
+481,2025-03-09,Vitamins,Care Plan Member,2026.86,43.08,0,4.4
+482,2025-03-09,Skin Care,Care Plan Member,5748.85,58.78,1,4.0
+483,2025-03-09,Vitamins,Chronic Refill,2118.0,52.57,0,4.6
+484,2025-03-09,Skin Care,Chronic Refill,4137.38,30.72,0,3.2
+485,2025-03-09,Ayurveda,Chronic Refill,4138.44,51.07,1,4.3
+486,2025-03-09,Heart Care,One Time Buyer,2619.89,54.67,0,4.6
+487,2025-03-10,Ayurveda,Chronic Refill,4935.43,36.94,0,3.4
+488,2025-03-10,Pain Relief,Care Plan Member,4540.93,37.62,1,4.4
+489,2025-03-10,Vitamins,One Time Buyer,2264.81,52.95,1,4.2
+490,2025-03-10,Ayurveda,One Time Buyer,2233.18,18.34,0,4.5
+491,2025-03-10,Diabetes Care,One Time Buyer,1815.67,60.61,0,2.9
+492,2025-03-10,Pain Relief,One Time Buyer,2259.78,50.12,1,3.3
+493,2025-03-10,Heart Care,One Time Buyer,1162.88,36.51,0,3.8
+494,2025-03-10,Vitamins,Care Plan Member,1705.5,32.86,0,4.5
+495,2025-03-10,Pain Relief,One Time Buyer,3136.4,27.02,1,4.5
+496,2025-03-11,Diabetes Care,One Time Buyer,1369.26,29.92,0,3.7
+497,2025-03-11,Ayurveda,Chronic Refill,4665.66,34.58,0,4.5
+498,2025-03-11,Ayurveda,One Time Buyer,3462.8,2.15,1,5.0
+499,2025-03-11,Diabetes Care,Chronic Refill,1488.74,34.6,0,3.7
+500,2025-03-11,Vitamins,Chronic Refill,1417.5,34.77,0,3.3
+501,2025-03-11,Ayurveda,Chronic Refill,5153.11,47.73,1,3.1
+502,2025-03-12,Diabetes Care,Care Plan Member,2063.72,9.94,0,4.3
+503,2025-03-12,Skin Care,Care Plan Member,1933.96,11.01,1,3.5
+504,2025-03-12,Skin Care,Chronic Refill,4273.45,61.17,1,3.4
+505,2025-03-12,Vitamins,Care Plan Member,2173.64,61.36,0,3.1
+506,2025-03-12,Ayurveda,Care Plan Member,4174.77,56.5,1,4.2
+507,2025-03-12,Ayurveda,Care Plan Member,3629.24,34.44,0,5.0
+508,2025-03-12,Vitamins,One Time Buyer,2464.25,54.9,0,4.1
+509,2025-03-12,Vitamins,Care Plan Member,2814.9,31.48,1,3.8
+510,2025-03-12,Ayurveda,Chronic Refill,4171.84,45.54,1,4.5
+511,2025-03-12,Heart Care,Care Plan Member,2216.67,9.58,0,3.9
+512,2025-03-12,Diabetes Care,One Time Buyer,2501.25,37.2,1,5.0
+513,2025-03-12,Ayurveda,Chronic Refill,5736.18,48.06,0,4.3
+514,2025-03-12,Pain Relief,Chronic Refill,3626.82,43.73,0,4.1
+515,2025-03-13,Diabetes Care,Chronic Refill,1381.22,24.79,1,3.8
+516,2025-03-13,Skin Care,Chronic Refill,3766.13,48.18,1,4.2
+517,2025-03-13,Skin Care,Care Plan Member,5080.21,50.55,0,3.7
+518,2025-03-13,Heart Care,Chronic Refill,3245.77,44.83,1,4.1
+519,2025-03-13,Ayurveda,Chronic Refill,3295.09,36.62,1,4.3
+520,2025-03-13,Skin Care,One Time Buyer,2973.43,37.1,0,5.0
+521,2025-03-13,Ayurveda,Care Plan Member,971.07,35.04,0,3.6
+522,2025-03-14,Diabetes Care,Care Plan Member,2087.86,29.48,1,4.8
+523,2025-03-14,Skin Care,Chronic Refill,5748.85,52.49,1,5.0
+524,2025-03-14,Vitamins,One Time Buyer,1884.2,19.79,0,4.2
+525,2025-03-15,Skin Care,Chronic Refill,3598.62,57.15,1,4.2
+526,2025-03-15,Heart Care,One Time Buyer,2336.68,43.92,1,5.0
+527,2025-03-15,Skin Care,Chronic Refill,4698.95,30.06,0,4.3
+528,2025-03-15,Vitamins,Care Plan Member,1023.89,28.52,1,3.6
+529,2025-03-15,Skin Care,Chronic Refill,4986.64,36.12,0,3.7
+530,2025-03-15,Vitamins,One Time Buyer,2964.08,43.15,1,4.0
+531,2025-03-15,Skin Care,Chronic Refill,3923.55,49.02,1,3.8
+532,2025-03-16,Diabetes Care,Care Plan Member,2574.49,46.26,1,4.2
+533,2025-03-16,Pain Relief,Care Plan Member,2500.88,57.45,1,4.4
+534,2025-03-16,Diabetes Care,Care Plan Member,189.76,38.38,1,4.2
+535,2025-03-16,Ayurveda,Chronic Refill,3771.95,35.17,0,3.4
+536,2025-03-16,Vitamins,Care Plan Member,2312.19,26.05,1,4.2
+537,2025-03-16,Vitamins,One Time Buyer,1167.18,39.57,1,4.5
+538,2025-03-17,Heart Care,Chronic Refill,2091.28,29.91,0,4.0
+539,2025-03-17,Vitamins,Care Plan Member,2277.6,30.27,1,4.2
+540,2025-03-17,Heart Care,One Time Buyer,3116.83,22.36,0,4.6
+541,2025-03-17,Pain Relief,One Time Buyer,4682.15,41.53,1,2.9
+542,2025-03-17,Pain Relief,One Time Buyer,3584.85,48.03,1,3.8
+543,2025-03-17,Vitamins,One Time Buyer,2155.53,18.78,0,3.4
+544,2025-03-17,Vitamins,One Time Buyer,3048.21,18.29,0,4.8
+545,2025-03-17,Pain Relief,One Time Buyer,3632.12,53.01,1,3.7
+546,2025-03-17,Pain Relief,Care Plan Member,2846.36,27.11,1,5.0
+547,2025-03-17,Heart Care,Chronic Refill,1628.66,21.65,0,3.2
+548,2025-03-18,Ayurveda,One Time Buyer,2937.09,33.18,0,3.4
+549,2025-03-18,Ayurveda,One Time Buyer,4155.89,59.75,1,3.7
+550,2025-03-18,Pain Relief,One Time Buyer,3827.87,34.68,1,4.0
+551,2025-03-18,Diabetes Care,Care Plan Member,1958.88,25.2,1,3.5
+552,2025-03-19,Pain Relief,Care Plan Member,2476.51,1.2,1,4.9
+553,2025-03-19,Heart Care,One Time Buyer,2064.46,36.24,1,4.0
+554,2025-03-19,Diabetes Care,One Time Buyer,1515.25,9.02,1,4.4
+555,2025-03-19,Diabetes Care,Care Plan Member,2801.65,70.27,1,4.2
+556,2025-03-19,Vitamins,One Time Buyer,3190.75,40.66,1,4.7
+557,2025-03-19,Skin Care,Chronic Refill,4245.81,49.12,1,4.4
+558,2025-03-19,Diabetes Care,Chronic Refill,2600.06,1.2,1,4.1
+559,2025-03-19,Pain Relief,Care Plan Member,4158.73,19.92,0,3.9
+560,2025-03-19,Ayurveda,Chronic Refill,1107.23,42.73,1,4.8
+561,2025-03-19,Diabetes Care,One Time Buyer,1569.04,34.7,1,4.9
+562,2025-03-19,Vitamins,Chronic Refill,768.01,25.49,0,3.6
+563,2025-03-19,Heart Care,Care Plan Member,3099.68,31.01,1,3.5
+564,2025-03-19,Ayurveda,One Time Buyer,2567.48,62.03,1,4.4
+565,2025-03-19,Heart Care,One Time Buyer,4680.57,47.64,0,3.3
+566,2025-03-20,Pain Relief,Chronic Refill,3109.62,25.23,1,4.8
+567,2025-03-20,Ayurveda,Care Plan Member,2825.31,33.43,1,3.5
+568,2025-03-20,Ayurveda,Care Plan Member,4690.98,79.2,1,5.0
+569,2025-03-20,Diabetes Care,One Time Buyer,2717.86,53.82,1,4.0
+570,2025-03-21,Pain Relief,One Time Buyer,4191.55,59.65,0,3.6
+571,2025-03-21,Heart Care,One Time Buyer,2007.09,40.02,1,4.3
+572,2025-03-21,Vitamins,Care Plan Member,2595.57,18.63,0,4.7
+573,2025-03-21,Heart Care,Care Plan Member,2246.18,13.78,1,4.3
+574,2025-03-21,Vitamins,Chronic Refill,4090.93,62.02,0,4.1
+575,2025-03-22,Skin Care,One Time Buyer,2908.13,27.51,0,2.9
+576,2025-03-22,Diabetes Care,Care Plan Member,1522.26,1.2,0,4.9
+577,2025-03-22,Ayurveda,Care Plan Member,4903.87,77.21,1,4.4
+578,2025-03-22,Diabetes Care,Chronic Refill,2584.73,21.15,1,3.3
+579,2025-03-22,Pain Relief,Chronic Refill,1094.2,6.81,0,4.1
+580,2025-03-22,Diabetes Care,Chronic Refill,1730.34,38.43,0,3.5
+581,2025-03-22,Heart Care,One Time Buyer,1690.83,68.75,1,5.0
+582,2025-03-22,Pain Relief,Care Plan Member,1732.69,24.39,1,4.7
+583,2025-03-22,Diabetes Care,One Time Buyer,846.98,13.39,1,3.1
+584,2025-03-23,Pain Relief,Chronic Refill,2719.91,54.57,1,3.4
+585,2025-03-23,Diabetes Care,One Time Buyer,2173.44,37.04,1,4.8
+586,2025-03-23,Diabetes Care,One Time Buyer,1906.17,37.5,1,5.0
+587,2025-03-23,Diabetes Care,Care Plan Member,2383.04,8.97,1,5.0
+588,2025-03-23,Diabetes Care,Chronic Refill,2540.17,18.3,1,4.4
+589,2025-03-23,Pain Relief,One Time Buyer,3679.79,61.56,1,4.2
+590,2025-03-23,Heart Care,Care Plan Member,2209.87,11.58,1,5.0
+591,2025-03-23,Pain Relief,One Time Buyer,2545.09,24.95,1,5.0
+592,2025-03-23,Pain Relief,Care Plan Member,2415.87,5.94,0,2.7
+593,2025-03-23,Diabetes Care,Chronic Refill,2181.14,1.2,0,2.5
+594,2025-03-24,Pain Relief,One Time Buyer,3825.47,53.06,0,4.5
+595,2025-03-24,Ayurveda,Chronic Refill,3804.83,66.18,1,4.4
+596,2025-03-25,Skin Care,One Time Buyer,4749.37,49.87,1,4.8
+597,2025-03-25,Heart Care,Care Plan Member,3881.36,14.46,0,3.4
+598,2025-03-25,Pain Relief,Care Plan Member,2761.27,26.75,1,4.2
+599,2025-03-25,Heart Care,One Time Buyer,2918.16,45.31,1,5.0
+600,2025-03-25,Vitamins,Chronic Refill,2490.46,21.76,0,3.1
+601,2025-03-25,Diabetes Care,Chronic Refill,2173.77,37.79,1,4.7
+602,2025-03-25,Pain Relief,Care Plan Member,2671.88,15.16,0,3.5
+603,2025-03-25,Vitamins,Care Plan Member,3638.3,53.86,1,5.0
+604,2025-03-25,Ayurveda,Chronic Refill,3169.94,61.19,1,4.3
+605,2025-03-26,Pain Relief,One Time Buyer,3956.45,22.19,1,3.7
+606,2025-03-26,Ayurveda,Chronic Refill,2427.23,32.77,0,4.8
+607,2025-03-26,Ayurveda,Chronic Refill,2779.31,39.35,1,5.0
+608,2025-03-26,Diabetes Care,Chronic Refill,1014.91,9.99,1,4.5
+609,2025-03-26,Pain Relief,Chronic Refill,1707.34,27.21,0,4.2
+610,2025-03-27,Diabetes Care,Care Plan Member,754.34,4.3,0,3.3
+611,2025-03-27,Skin Care,One Time Buyer,5386.56,52.93,1,3.2
+612,2025-03-27,Diabetes Care,One Time Buyer,1989.19,1.21,0,4.4
+613,2025-03-27,Diabetes Care,Care Plan Member,2553.42,37.95,1,5.0
+614,2025-03-27,Heart Care,One Time Buyer,3312.38,42.08,1,4.1
+615,2025-03-27,Heart Care,Chronic Refill,2091.52,31.64,0,4.3
+616,2025-03-27,Vitamins,Care Plan Member,2600.87,42.22,1,4.4
+617,2025-03-28,Skin Care,Care Plan Member,5453.52,38.78,0,2.9
+618,2025-03-28,Ayurveda,One Time Buyer,5104.04,41.66,1,4.5
+619,2025-03-28,Heart Care,Care Plan Member,702.69,34.39,0,4.5
+620,2025-03-28,Diabetes Care,Care Plan Member,1758.99,55.05,0,3.8
+621,2025-03-28,Skin Care,One Time Buyer,5164.98,39.78,0,4.4
+622,2025-03-28,Skin Care,Chronic Refill,2325.72,51.83,1,3.6
+623,2025-03-29,Pain Relief,One Time Buyer,4621.29,19.69,1,5.0
+624,2025-03-29,Pain Relief,Chronic Refill,3266.58,14.56,0,2.7
+625,2025-03-29,Heart Care,Chronic Refill,2283.95,12.17,1,3.9
+626,2025-03-30,Ayurveda,Chronic Refill,3517.34,32.34,1,5.0
+627,2025-03-30,Heart Care,One Time Buyer,4410.92,62.82,1,4.3
+628,2025-03-30,Ayurveda,Care Plan Member,5748.85,23.68,0,3.2
+629,2025-03-30,Diabetes Care,Chronic Refill,1630.16,1.2,0,3.4
+630,2025-03-31,Diabetes Care,Chronic Refill,2002.07,24.78,1,4.5
+631,2025-03-31,Skin Care,Chronic Refill,2437.85,62.22,1,2.3
+632,2025-03-31,Skin Care,Care Plan Member,1554.02,51.62,1,5.0
+633,2025-03-31,Diabetes Care,One Time Buyer,1704.74,12.87,1,4.1
+634,2025-03-31,Diabetes Care,Care Plan Member,2263.02,51.71,0,3.9
+635,2025-03-31,Heart Care,Care Plan Member,1957.25,48.47,1,3.1
+636,2025-03-31,Heart Care,One Time Buyer,1473.03,39.25,0,2.9
+637,2025-03-31,Heart Care,Care Plan Member,4097.61,38.63,0,4.1
+638,2025-03-31,Diabetes Care,One Time Buyer,2856.81,61.2,0,4.3
+639,2025-03-31,Diabetes Care,Chronic Refill,2702.17,38.62,1,3.5
+640,2025-04-01,Heart Care,One Time Buyer,3325.0,35.33,1,4.6
+641,2025-04-01,Diabetes Care,One Time Buyer,2518.51,25.88,0,4.1
+642,2025-04-02,Vitamins,One Time Buyer,4027.78,56.07,0,4.1
+643,2025-04-02,Vitamins,Care Plan Member,2239.03,27.51,0,2.6
+644,2025-04-02,Ayurveda,Care Plan Member,4411.47,37.63,1,4.4
+645,2025-04-02,Heart Care,Chronic Refill,2188.76,44.97,1,5.0
+646,2025-04-02,Skin Care,Chronic Refill,3542.97,46.32,1,4.4
+647,2025-04-02,Diabetes Care,One Time Buyer,2741.82,28.88,1,4.1
+648,2025-04-03,Vitamins,Care Plan Member,109.45,45.55,1,3.4
+649,2025-04-03,Ayurveda,Chronic Refill,3301.95,54.96,0,5.0
+650,2025-04-03,Diabetes Care,One Time Buyer,507.07,30.93,1,4.4
+651,2025-04-03,Skin Care,Chronic Refill,5726.95,52.82,0,4.2
+652,2025-04-04,Pain Relief,Care Plan Member,3655.01,37.78,1,3.0
+653,2025-04-04,Ayurveda,One Time Buyer,5726.56,45.07,1,4.0
+654,2025-04-04,Skin Care,Chronic Refill,3306.8,32.65,1,4.3
+655,2025-04-04,Skin Care,Care Plan Member,3162.53,30.57,1,5.0
+656,2025-04-04,Ayurveda,One Time Buyer,2600.58,37.57,1,4.1
+657,2025-04-04,Heart Care,Care Plan Member,1833.72,46.31,1,4.0
+658,2025-04-04,Diabetes Care,Chronic Refill,1220.4,34.37,1,3.7
+659,2025-04-04,Diabetes Care,Chronic Refill,2466.67,24.36,0,4.8
+660,2025-04-04,Diabetes Care,Care Plan Member,2833.76,45.67,0,5.0
+661,2025-04-04,Diabetes Care,Chronic Refill,2721.88,17.14,0,3.2
+662,2025-04-05,Vitamins,One Time Buyer,4011.23,15.77,0,4.6
+663,2025-04-05,Ayurveda,Care Plan Member,2170.29,52.92,1,4.2
+664,2025-04-05,Skin Care,Chronic Refill,4325.78,34.13,1,3.4
+665,2025-04-05,Skin Care,Chronic Refill,3086.79,56.53,1,4.6
+666,2025-04-05,Diabetes Care,Chronic Refill,1129.34,61.38,1,5.0
+667,2025-04-05,Pain Relief,Chronic Refill,2645.71,44.41,1,3.9
+668,2025-04-05,Pain Relief,Care Plan Member,3942.97,42.31,0,4.4
+669,2025-04-06,Heart Care,Chronic Refill,766.5,11.23,0,3.0
+670,2025-04-06,Skin Care,Chronic Refill,1421.13,10.76,1,3.5
+671,2025-04-06,Pain Relief,Chronic Refill,2512.16,10.75,0,4.7
+672,2025-04-07,Vitamins,Chronic Refill,3251.13,56.39,1,4.2
+673,2025-04-07,Ayurveda,Care Plan Member,2785.79,24.92,1,4.4
+674,2025-04-07,Heart Care,Care Plan Member,2783.89,17.87,1,3.6
+675,2025-04-07,Heart Care,Care Plan Member,3128.65,43.14,1,4.8
+676,2025-04-07,Diabetes Care,Chronic Refill,2316.61,14.16,1,2.5
+677,2025-04-07,Pain Relief,Care Plan Member,4613.23,61.97,0,3.8
+678,2025-04-07,Skin Care,Care Plan Member,5748.85,23.8,1,3.8
+679,2025-04-07,Pain Relief,Care Plan Member,4733.1,34.76,1,5.0
+680,2025-04-07,Ayurveda,Chronic Refill,3348.89,67.95,1,4.4
+681,2025-04-07,Diabetes Care,Chronic Refill,2806.47,39.89,1,3.4
+682,2025-04-08,Diabetes Care,Chronic Refill,2600.93,29.9,1,4.0
+683,2025-04-08,Ayurveda,Care Plan Member,2805.95,42.59,0,4.6
+684,2025-04-08,Diabetes Care,One Time Buyer,1840.63,34.55,0,4.0
+685,2025-04-08,Heart Care,Chronic Refill,1786.18,14.77,0,4.2
+686,2025-04-08,Pain Relief,Chronic Refill,3862.4,42.48,1,3.8
+687,2025-04-08,Pain Relief,One Time Buyer,1901.22,12.33,1,3.4
+688,2025-04-08,Ayurveda,Care Plan Member,4090.25,38.54,0,4.5
+689,2025-04-08,Ayurveda,Chronic Refill,3196.42,41.67,1,3.7
+690,2025-04-08,Ayurveda,Care Plan Member,1390.37,38.73,1,4.2
+691,2025-04-08,Skin Care,Care Plan Member,1258.16,47.33,1,3.4
+692,2025-04-09,Heart Care,Care Plan Member,1832.45,15.11,0,3.7
+693,2025-04-09,Pain Relief,One Time Buyer,3813.07,46.5,0,4.7
+694,2025-04-09,Heart Care,One Time Buyer,2194.77,37.75,1,4.2
+695,2025-04-09,Vitamins,Care Plan Member,3894.31,27.08,1,3.3
+696,2025-04-09,Ayurveda,Chronic Refill,5748.85,46.36,1,3.4
+697,2025-04-09,Diabetes Care,Care Plan Member,858.0,15.45,1,3.1
+698,2025-04-10,Pain Relief,One Time Buyer,2257.05,51.35,1,4.2
+699,2025-04-10,Heart Care,One Time Buyer,3093.2,65.37,0,4.1
+700,2025-04-10,Vitamins,Chronic Refill,3829.27,40.18,1,4.3
+701,2025-04-10,Pain Relief,One Time Buyer,3502.56,53.43,1,3.4
+702,2025-04-11,Diabetes Care,One Time Buyer,2656.75,33.62,0,3.3
+703,2025-04-11,Pain Relief,Care Plan Member,3736.21,31.32,1,4.1
+704,2025-04-11,Ayurveda,One Time Buyer,1031.07,50.86,1,3.9
+705,2025-04-11,Skin Care,Care Plan Member,1806.66,25.07,1,4.2
+706,2025-04-11,Vitamins,Care Plan Member,1977.65,23.81,0,3.4
+707,2025-04-11,Vitamins,Care Plan Member,871.03,10.22,0,3.6
+708,2025-04-11,Vitamins,One Time Buyer,2934.12,67.87,1,5.0
+709,2025-04-11,Ayurveda,Care Plan Member,4105.94,38.05,0,4.2
+710,2025-04-12,Skin Care,One Time Buyer,4234.37,45.94,1,3.0
+711,2025-04-12,Ayurveda,Care Plan Member,3169.2,50.07,1,4.1
+712,2025-04-12,Pain Relief,Care Plan Member,3123.46,25.42,1,4.3
+713,2025-04-12,Diabetes Care,Chronic Refill,2245.63,30.23,1,4.3
+714,2025-04-12,Vitamins,One Time Buyer,3535.09,56.52,0,4.4
+715,2025-04-12,Ayurveda,Chronic Refill,2342.7,45.18,1,5.0
+716,2025-04-12,Diabetes Care,One Time Buyer,1793.84,14.24,1,3.6
+717,2025-04-12,Vitamins,One Time Buyer,2155.03,52.35,0,5.0
+718,2025-04-12,Diabetes Care,Care Plan Member,1742.16,31.52,0,4.6
+719,2025-04-13,Ayurveda,Chronic Refill,3560.73,33.11,1,3.4
+720,2025-04-13,Vitamins,Chronic Refill,2187.76,49.43,0,4.5
+721,2025-04-13,Heart Care,Care Plan Member,4036.31,23.92,1,5.0
+722,2025-04-13,Diabetes Care,One Time Buyer,2254.23,22.3,1,4.4
+723,2025-04-13,Skin Care,Chronic Refill,4327.16,57.33,1,4.9
+724,2025-04-14,Diabetes Care,Care Plan Member,1980.05,58.4,1,3.3
+725,2025-04-14,Pain Relief,Chronic Refill,3876.76,47.81,1,4.8
+726,2025-04-14,Diabetes Care,Chronic Refill,1807.01,6.94,0,4.7
+727,2025-04-14,Ayurveda,One Time Buyer,5460.53,52.16,1,5.0
+728,2025-04-14,Pain Relief,Care Plan Member,2942.45,15.23,0,3.4
+729,2025-04-14,Skin Care,One Time Buyer,1944.73,12.25,0,3.9
+730,2025-04-15,Skin Care,Care Plan Member,2289.21,40.12,0,3.5
+731,2025-04-15,Vitamins,Chronic Refill,2610.05,58.47,1,2.6
+732,2025-04-15,Diabetes Care,Chronic Refill,1827.06,28.12,1,4.0
+733,2025-04-15,Ayurveda,One Time Buyer,3404.06,47.95,1,3.6
+734,2025-04-15,Skin Care,Care Plan Member,5748.85,74.5,1,2.1
+735,2025-04-15,Vitamins,Chronic Refill,3159.98,50.36,1,4.0
+736,2025-04-15,Heart Care,One Time Buyer,3396.3,65.72,1,4.9
+737,2025-04-15,Pain Relief,Chronic Refill,4063.39,62.91,1,3.4
+738,2025-04-16,Skin Care,Chronic Refill,3673.71,12.25,1,3.1
+739,2025-04-16,Diabetes Care,Care Plan Member,686.99,36.24,0,4.4
+740,2025-04-16,Heart Care,Care Plan Member,3854.24,34.61,0,4.4
+741,2025-04-16,Diabetes Care,Chronic Refill,2938.68,46.53,1,3.9
+742,2025-04-16,Vitamins,Chronic Refill,3139.22,70.44,1,2.8
+743,2025-04-17,Heart Care,Chronic Refill,3147.87,48.22,1,4.4
+744,2025-04-17,Skin Care,One Time Buyer,3583.77,26.24,1,4.7
+745,2025-04-17,Heart Care,Care Plan Member,568.34,36.77,1,5.0
+746,2025-04-17,Ayurveda,Care Plan Member,5414.96,27.04,1,3.7
+747,2025-04-17,Skin Care,One Time Buyer,5133.81,63.86,1,3.7
+748,2025-04-17,Vitamins,Chronic Refill,2064.09,34.89,0,4.0
+749,2025-04-17,Heart Care,Care Plan Member,2413.54,64.12,1,3.9
+750,2025-04-17,Skin Care,One Time Buyer,3538.22,30.67,0,4.1
+751,2025-04-17,Skin Care,One Time Buyer,2869.56,36.42,0,3.4
+752,2025-04-18,Diabetes Care,Chronic Refill,1134.13,39.21,0,4.0
+753,2025-04-18,Skin Care,Chronic Refill,5059.83,44.31,0,2.5
+754,2025-04-18,Pain Relief,Chronic Refill,2295.16,13.34,0,3.8
+755,2025-04-18,Diabetes Care,One Time Buyer,1435.95,21.77,0,3.8
+756,2025-04-18,Diabetes Care,Care Plan Member,1900.96,19.42,0,3.5
+757,2025-04-18,Heart Care,One Time Buyer,2136.92,1.2,1,2.9
+758,2025-04-18,Vitamins,Care Plan Member,2672.39,72.22,1,4.6
+759,2025-04-18,Heart Care,One Time Buyer,3101.73,32.58,1,5.0
+760,2025-04-18,Diabetes Care,Chronic Refill,2362.13,27.21,0,3.3
+761,2025-04-18,Diabetes Care,One Time Buyer,2162.56,53.1,1,4.1
+762,2025-04-19,Vitamins,Care Plan Member,4285.72,42.3,0,4.5
+763,2025-04-19,Ayurveda,Care Plan Member,5748.85,48.15,1,4.3
+764,2025-04-19,Diabetes Care,One Time Buyer,1243.12,33.42,1,3.9
+765,2025-04-20,Diabetes Care,Chronic Refill,1471.95,12.25,1,3.3
+766,2025-04-20,Diabetes Care,Chronic Refill,2319.43,34.74,0,4.6
+767,2025-04-20,Ayurveda,Chronic Refill,4212.95,46.69,1,3.1
+768,2025-04-20,Vitamins,Care Plan Member,3799.58,4.57,1,3.9
+769,2025-04-20,Skin Care,Chronic Refill,1951.22,52.13,1,3.2
+770,2025-04-20,Skin Care,Care Plan Member,3386.08,37.94,1,3.4
+771,2025-04-21,Skin Care,Care Plan Member,4323.54,39.77,1,4.5
+772,2025-04-21,Diabetes Care,Chronic Refill,2188.44,1.2,1,4.1
+773,2025-04-21,Heart Care,One Time Buyer,2879.56,28.21,1,3.1
+774,2025-04-21,Diabetes Care,One Time Buyer,1272.33,31.83,1,2.9
+775,2025-04-21,Diabetes Care,Chronic Refill,2620.18,33.97,1,3.7
+776,2025-04-21,Diabetes Care,Care Plan Member,2831.99,54.3,1,4.4
+777,2025-04-21,Diabetes Care,One Time Buyer,1105.98,34.8,1,4.7
+778,2025-04-22,Heart Care,Care Plan Member,1694.22,33.46,1,4.8
+779,2025-04-22,Diabetes Care,One Time Buyer,2769.53,46.81,1,5.0
+780,2025-04-22,Pain Relief,Chronic Refill,2313.87,33.92,1,4.0
+781,2025-04-22,Diabetes Care,Chronic Refill,1717.84,47.16,1,4.8
+782,2025-04-22,Ayurveda,Chronic Refill,3419.01,56.03,0,4.1
+783,2025-04-22,Heart Care,Chronic Refill,3471.44,12.02,1,5.0
+784,2025-04-22,Vitamins,Chronic Refill,3895.71,26.09,1,3.8
+785,2025-04-22,Ayurveda,Chronic Refill,3854.29,29.79,1,4.5
+786,2025-04-23,Ayurveda,Chronic Refill,3257.32,29.43,1,5.0
+787,2025-04-23,Skin Care,Care Plan Member,2133.78,79.2,1,4.9
+788,2025-04-23,Diabetes Care,Chronic Refill,2481.62,52.97,0,3.4
+789,2025-04-23,Pain Relief,Care Plan Member,2943.87,18.73,1,4.3
+790,2025-04-23,Skin Care,One Time Buyer,1653.08,38.62,0,3.9
+791,2025-04-23,Diabetes Care,Chronic Refill,3106.94,27.59,1,4.2
+792,2025-04-23,Diabetes Care,Chronic Refill,2977.37,15.73,1,4.4
+793,2025-04-23,Pain Relief,Chronic Refill,1779.03,23.03,1,4.3
+794,2025-04-23,Diabetes Care,Chronic Refill,1403.1,14.07,0,4.0
+795,2025-04-23,Heart Care,Care Plan Member,1656.29,8.68,1,2.7
+796,2025-04-23,Vitamins,Care Plan Member,1476.18,24.34,0,4.2
+797,2025-04-24,Diabetes Care,Chronic Refill,2157.03,40.45,1,3.7
+798,2025-04-24,Skin Care,One Time Buyer,4077.1,51.72,1,3.5
+799,2025-04-24,Diabetes Care,One Time Buyer,1428.08,19.15,0,3.5
+800,2025-04-24,Heart Care,Chronic Refill,3218.85,53.49,1,4.5
+801,2025-04-24,Heart Care,Chronic Refill,2669.83,38.66,1,4.1
+802,2025-04-24,Diabetes Care,One Time Buyer,1166.62,39.0,1,3.2
+803,2025-04-24,Vitamins,Chronic Refill,4065.79,43.94,1,5.0
+804,2025-04-24,Vitamins,One Time Buyer,3616.21,55.68,0,3.9
+805,2025-04-24,Diabetes Care,One Time Buyer,3110.52,64.01,1,4.3
+806,2025-04-25,Ayurveda,Care Plan Member,5702.23,31.21,1,4.1
+807,2025-04-25,Pain Relief,Care Plan Member,4234.41,58.55,1,4.0
+808,2025-04-26,Skin Care,Chronic Refill,5748.85,33.05,1,3.4
+809,2025-04-26,Skin Care,One Time Buyer,4485.05,46.87,0,4.0
+810,2025-04-26,Vitamins,Care Plan Member,3069.92,67.6,1,3.0
+811,2025-04-26,Pain Relief,Care Plan Member,2687.83,69.07,1,3.1
+812,2025-04-26,Heart Care,One Time Buyer,1996.36,1.2,1,3.7
+813,2025-04-26,Heart Care,One Time Buyer,2558.14,27.95,1,4.3
+814,2025-04-26,Skin Care,One Time Buyer,2183.34,30.14,1,4.4
+815,2025-04-26,Diabetes Care,One Time Buyer,4088.58,64.32,1,5.0
+816,2025-04-26,Ayurveda,Care Plan Member,1562.46,10.13,1,4.5
+817,2025-04-26,Skin Care,One Time Buyer,4778.19,55.52,1,4.6
+818,2025-04-26,Vitamins,One Time Buyer,1483.42,1.2,0,4.6
+819,2025-04-27,Diabetes Care,Chronic Refill,949.49,28.57,1,5.0
+820,2025-04-27,Vitamins,One Time Buyer,3292.75,17.15,1,4.2
+821,2025-04-27,Diabetes Care,Care Plan Member,1375.1,49.84,0,3.5
+822,2025-04-27,Diabetes Care,Care Plan Member,2138.8,30.12,0,4.8
+823,2025-04-27,Ayurveda,Care Plan Member,242.27,13.15,1,4.6
+824,2025-04-27,Skin Care,Chronic Refill,1340.68,16.45,0,2.7
+825,2025-04-27,Skin Care,Care Plan Member,5062.69,59.77,1,3.1
+826,2025-04-27,Vitamins,One Time Buyer,2951.13,53.38,1,3.9
+827,2025-04-27,Vitamins,One Time Buyer,1768.23,32.22,0,4.2
+828,2025-04-27,Diabetes Care,Care Plan Member,2043.15,8.51,0,4.6
+829,2025-04-27,Skin Care,One Time Buyer,4377.38,34.67,1,4.9
+830,2025-04-28,Vitamins,Care Plan Member,4343.07,30.62,1,4.8
+831,2025-04-28,Diabetes Care,Chronic Refill,2515.7,49.0,0,4.3
+832,2025-04-28,Ayurveda,One Time Buyer,5748.85,57.95,1,4.2
+833,2025-04-28,Pain Relief,Care Plan Member,2938.23,28.55,1,4.6
+834,2025-04-28,Ayurveda,Care Plan Member,5748.85,32.88,1,4.5
+835,2025-04-28,Vitamins,Care Plan Member,1897.47,1.36,0,3.3
+836,2025-04-28,Diabetes Care,One Time Buyer,1405.05,20.61,0,3.9
+837,2025-04-28,Diabetes Care,Care Plan Member,2471.16,21.92,1,3.8
+838,2025-04-28,Diabetes Care,One Time Buyer,395.1,47.8,1,3.6
+839,2025-04-29,Diabetes Care,Chronic Refill,2232.93,36.16,1,4.1
+840,2025-04-29,Skin Care,One Time Buyer,3138.92,42.63,1,5.0
+841,2025-04-29,Skin Care,Care Plan Member,3409.09,14.17,0,5.0
+842,2025-04-29,Vitamins,One Time Buyer,1812.29,40.15,1,3.4
+843,2025-04-29,Heart Care,Chronic Refill,1747.21,25.83,1,3.5
+844,2025-04-30,Vitamins,Care Plan Member,2074.32,49.7,1,3.2
+845,2025-04-30,Ayurveda,Chronic Refill,4869.72,53.47,1,4.8
+846,2025-04-30,Diabetes Care,Care Plan Member,2370.33,13.43,1,4.1
+847,2025-04-30,Heart Care,Chronic Refill,1700.17,39.28,1,3.5
+848,2025-04-30,Heart Care,One Time Buyer,2579.18,19.86,0,4.3
+849,2025-04-30,Skin Care,Chronic Refill,4101.57,59.26,1,5.0
+850,2025-05-01,Diabetes Care,Care Plan Member,2199.16,45.49,0,4.1
+851,2025-05-01,Diabetes Care,One Time Buyer,2741.34,21.25,1,3.6
+852,2025-05-01,Skin Care,One Time Buyer,3303.74,35.99,0,4.0
+853,2025-05-01,Diabetes Care,One Time Buyer,721.3,28.16,0,4.3
+854,2025-05-01,Pain Relief,Chronic Refill,2820.13,37.19,1,5.0
+855,2025-05-01,Heart Care,Chronic Refill,401.98,28.75,1,4.0
+856,2025-05-01,Skin Care,Care Plan Member,4742.32,27.83,1,4.1
+857,2025-05-01,Pain Relief,Care Plan Member,3006.43,41.27,1,3.4
+858,2025-05-01,Ayurveda,Chronic Refill,4310.11,64.15,1,4.5
+859,2025-05-01,Ayurveda,One Time Buyer,4508.48,56.08,1,4.1
+860,2025-05-01,Diabetes Care,Chronic Refill,1753.22,25.43,1,5.0
+861,2025-05-01,Diabetes Care,Care Plan Member,936.88,1.2,1,4.2
+862,2025-05-02,Diabetes Care,One Time Buyer,2024.0,21.97,0,4.4
+863,2025-05-02,Heart Care,Chronic Refill,3060.24,57.79,1,4.2
+864,2025-05-02,Diabetes Care,One Time Buyer,3266.85,30.09,1,3.3
+865,2025-05-02,Ayurveda,One Time Buyer,5692.32,62.93,0,3.1
+866,2025-05-02,Vitamins,Chronic Refill,2219.6,37.52,1,4.3
+867,2025-05-02,Pain Relief,Care Plan Member,1026.26,17.02,1,4.0
+868,2025-05-02,Heart Care,One Time Buyer,2962.47,20.89,1,4.2
+869,2025-05-02,Heart Care,Care Plan Member,2959.62,56.61,1,4.3
+870,2025-05-02,Skin Care,Chronic Refill,2201.02,21.68,0,3.0
+871,2025-05-02,Pain Relief,Chronic Refill,4552.55,26.23,0,3.0
+872,2025-05-03,Vitamins,One Time Buyer,3217.6,47.1,1,4.9
+873,2025-05-03,Skin Care,One Time Buyer,5281.43,59.58,1,4.3
+874,2025-05-03,Vitamins,Chronic Refill,2603.16,20.03,0,3.7
+875,2025-05-03,Diabetes Care,One Time Buyer,1919.24,19.09,1,5.0
+876,2025-05-03,Vitamins,Chronic Refill,2673.47,51.87,1,4.5
+877,2025-05-03,Vitamins,Care Plan Member,3405.98,40.42,1,4.6
+878,2025-05-03,Diabetes Care,Care Plan Member,2876.16,36.07,0,3.0
+879,2025-05-04,Pain Relief,Chronic Refill,3736.98,40.3,1,2.9
+880,2025-05-04,Pain Relief,Care Plan Member,2140.32,13.07,0,4.5
+881,2025-05-04,Heart Care,Care Plan Member,2044.02,11.42,0,3.5
+882,2025-05-04,Skin Care,Chronic Refill,3490.59,30.59,0,5.0
+883,2025-05-04,Diabetes Care,Chronic Refill,2552.82,47.48,1,5.0
+884,2025-05-05,Ayurveda,One Time Buyer,3202.47,27.56,1,3.9
+885,2025-05-05,Ayurveda,Care Plan Member,4354.13,30.78,0,3.5
+886,2025-05-05,Diabetes Care,Chronic Refill,1462.01,52.51,0,3.8
+887,2025-05-05,Diabetes Care,One Time Buyer,3000.06,26.51,0,3.7
+888,2025-05-05,Diabetes Care,Chronic Refill,1860.99,17.66,1,4.4
+889,2025-05-05,Skin Care,One Time Buyer,3351.66,50.83,0,4.0
+890,2025-05-05,Heart Care,One Time Buyer,2933.47,44.98,1,4.8
+891,2025-05-05,Vitamins,Care Plan Member,2636.95,28.7,1,4.0
+892,2025-05-05,Skin Care,Chronic Refill,3596.41,24.84,1,4.5
+893,2025-05-06,Vitamins,Chronic Refill,3146.55,29.13,0,3.4
+894,2025-05-06,Skin Care,Chronic Refill,4931.06,25.25,0,3.5
+895,2025-05-06,Diabetes Care,Chronic Refill,2671.46,36.98,1,3.9
+896,2025-05-06,Ayurveda,Chronic Refill,4144.97,48.48,1,3.3
+897,2025-05-06,Vitamins,Care Plan Member,1905.61,4.51,0,4.7
+898,2025-05-06,Heart Care,Care Plan Member,4083.42,46.94,0,3.1
+899,2025-05-06,Pain Relief,Chronic Refill,2802.17,76.0,0,3.5
+900,2025-05-07,Vitamins,Chronic Refill,2827.77,3.27,0,4.4
+901,2025-05-07,Pain Relief,Chronic Refill,4113.56,42.34,1,3.4
+902,2025-05-07,Ayurveda,Chronic Refill,5047.03,42.94,1,5.0
+903,2025-05-07,Pain Relief,One Time Buyer,3768.59,39.29,0,3.2
+904,2025-05-07,Diabetes Care,One Time Buyer,2105.96,61.25,1,3.3
+905,2025-05-08,Pain Relief,Chronic Refill,4598.01,42.51,1,3.4
+906,2025-05-08,Heart Care,Care Plan Member,1706.17,39.23,1,4.4
+907,2025-05-08,Ayurveda,Care Plan Member,4266.36,59.23,1,4.3
+908,2025-05-08,Diabetes Care,Care Plan Member,1627.27,7.97,0,4.9
+909,2025-05-08,Heart Care,Care Plan Member,1549.21,32.08,1,3.3
+910,2025-05-09,Vitamins,One Time Buyer,2647.73,48.84,0,4.3
+911,2025-05-09,Heart Care,One Time Buyer,1655.43,7.98,1,4.9
+912,2025-05-09,Diabetes Care,Chronic Refill,1734.61,28.14,1,3.6
+913,2025-05-09,Skin Care,One Time Buyer,4530.24,47.17,1,3.4
+914,2025-05-09,Heart Care,One Time Buyer,3159.5,29.51,1,3.2
+915,2025-05-10,Diabetes Care,One Time Buyer,2490.8,43.9,1,5.0
+916,2025-05-10,Diabetes Care,One Time Buyer,2315.63,39.78,1,3.8
+917,2025-05-10,Ayurveda,One Time Buyer,4009.27,50.28,0,4.8
+918,2025-05-10,Diabetes Care,One Time Buyer,1272.15,27.32,1,4.1
+919,2025-05-10,Vitamins,One Time Buyer,1191.54,35.24,1,4.9
+920,2025-05-10,Skin Care,Care Plan Member,3134.3,26.06,0,4.3
+921,2025-05-10,Diabetes Care,Chronic Refill,1717.8,54.77,1,3.3
+922,2025-05-10,Skin Care,Chronic Refill,2643.42,48.52,1,3.8
+923,2025-05-11,Diabetes Care,Chronic Refill,1393.28,45.65,1,4.1
+924,2025-05-11,Skin Care,One Time Buyer,5331.21,49.5,1,4.5
+925,2025-05-11,Diabetes Care,Chronic Refill,2442.0,29.36,0,4.0
+926,2025-05-11,Skin Care,Chronic Refill,3567.31,58.63,1,3.9
+927,2025-05-12,Pain Relief,Chronic Refill,1524.3,46.14,1,5.0
+928,2025-05-12,Vitamins,Care Plan Member,1714.03,18.1,1,3.3
+929,2025-05-12,Vitamins,Care Plan Member,2236.84,6.34,1,4.6
+930,2025-05-12,Ayurveda,Care Plan Member,5748.85,48.37,1,4.3
+931,2025-05-12,Pain Relief,Chronic Refill,4790.82,29.07,1,4.4
+932,2025-05-13,Diabetes Care,Chronic Refill,826.79,29.76,1,4.1
+933,2025-05-13,Vitamins,Care Plan Member,4530.76,43.66,0,3.7
+934,2025-05-13,Heart Care,One Time Buyer,1143.87,31.15,1,4.5
+935,2025-05-13,Ayurveda,Care Plan Member,1811.77,18.01,1,3.5
+936,2025-05-13,Vitamins,One Time Buyer,3021.02,30.05,1,4.2
+937,2025-05-14,Ayurveda,Chronic Refill,5552.95,42.06,1,4.2
+938,2025-05-14,Diabetes Care,Chronic Refill,1147.34,43.91,1,3.8
+939,2025-05-14,Ayurveda,One Time Buyer,4554.47,68.02,1,3.3
+940,2025-05-14,Skin Care,One Time Buyer,3532.12,18.64,1,3.5
+941,2025-05-14,Pain Relief,One Time Buyer,3081.62,24.64,1,4.8
+942,2025-05-14,Diabetes Care,One Time Buyer,891.0,28.33,1,4.8
+943,2025-05-14,Skin Care,Chronic Refill,4282.28,35.89,1,3.8
+944,2025-05-14,Heart Care,Care Plan Member,2092.66,24.36,1,3.6
+945,2025-05-14,Vitamins,One Time Buyer,3606.82,46.2,1,3.9
+946,2025-05-15,Ayurveda,One Time Buyer,4447.58,28.34,1,3.5
+947,2025-05-15,Ayurveda,Care Plan Member,5315.24,41.55,1,4.9
+948,2025-05-15,Diabetes Care,One Time Buyer,1836.33,22.38,0,4.9
+949,2025-05-15,Ayurveda,Care Plan Member,4282.77,66.41,1,5.0
+950,2025-05-15,Heart Care,One Time Buyer,3036.47,23.79,1,5.0
+951,2025-05-16,Heart Care,One Time Buyer,4200.03,65.83,1,4.4
+952,2025-05-16,Diabetes Care,One Time Buyer,1716.75,59.86,0,3.7
+953,2025-05-16,Diabetes Care,One Time Buyer,1400.92,11.15,1,3.2
+954,2025-05-16,Pain Relief,Chronic Refill,2917.12,36.46,1,5.0
+955,2025-05-16,Skin Care,Chronic Refill,3140.83,4.11,1,5.0
+956,2025-05-16,Heart Care,One Time Buyer,3005.1,56.73,0,4.5
+957,2025-05-16,Diabetes Care,Chronic Refill,1733.74,16.33,1,3.4
+958,2025-05-16,Vitamins,One Time Buyer,2920.75,66.38,1,3.6
+959,2025-05-17,Pain Relief,One Time Buyer,3790.02,75.24,1,4.1
+960,2025-05-17,Diabetes Care,One Time Buyer,2031.56,46.52,1,4.2
+961,2025-05-17,Diabetes Care,Chronic Refill,2264.47,35.0,0,3.9
+962,2025-05-17,Diabetes Care,Care Plan Member,1979.99,70.76,1,5.0
+963,2025-05-17,Vitamins,Care Plan Member,4130.42,10.88,0,4.1
+964,2025-05-17,Skin Care,Care Plan Member,3974.53,35.05,0,4.2
+965,2025-05-17,Diabetes Care,One Time Buyer,1209.08,9.3,0,4.2
+966,2025-05-17,Skin Care,One Time Buyer,1834.09,54.99,0,3.9
+967,2025-05-17,Pain Relief,One Time Buyer,2367.32,43.28,0,3.4
+968,2025-05-17,Pain Relief,Chronic Refill,1439.88,42.94,0,4.0
+969,2025-05-17,Skin Care,Chronic Refill,4070.09,26.66,1,4.1
+970,2025-05-17,Ayurveda,Chronic Refill,2523.87,40.89,1,5.0
+971,2025-05-17,Diabetes Care,Chronic Refill,1601.41,19.5,1,2.5
+972,2025-05-17,Diabetes Care,Chronic Refill,2222.91,41.85,0,3.9
+973,2025-05-18,Skin Care,Care Plan Member,3190.48,56.35,1,2.6
+974,2025-05-18,Vitamins,Care Plan Member,1085.22,32.98,0,4.2
+975,2025-05-18,Ayurveda,One Time Buyer,5206.97,56.19,0,3.7
+976,2025-05-18,Vitamins,Care Plan Member,2526.66,29.91,1,4.8
+977,2025-05-18,Vitamins,Chronic Refill,1420.05,16.19,1,3.7
+978,2025-05-19,Pain Relief,Chronic Refill,3819.4,36.11,0,4.0
+979,2025-05-19,Diabetes Care,Care Plan Member,1212.31,79.2,0,4.3
+980,2025-05-19,Diabetes Care,Care Plan Member,1850.53,8.82,0,3.0
+981,2025-05-19,Ayurveda,One Time Buyer,5748.85,42.32,1,4.5
+982,2025-05-19,Pain Relief,One Time Buyer,2813.37,15.41,0,3.9
+983,2025-05-19,Heart Care,One Time Buyer,1750.19,34.11,0,4.6
+984,2025-05-19,Diabetes Care,Care Plan Member,958.29,15.41,0,3.8
+985,2025-05-19,Vitamins,Care Plan Member,1797.35,18.26,0,3.7
+986,2025-05-19,Skin Care,Chronic Refill,5748.85,48.07,1,4.5
+987,2025-05-20,Skin Care,Care Plan Member,5364.63,58.2,1,2.2
+988,2025-05-20,Heart Care,One Time Buyer,2445.96,34.37,1,4.7
+989,2025-05-20,Diabetes Care,One Time Buyer,2333.47,30.21,0,5.0
+990,2025-05-20,Diabetes Care,Care Plan Member,1880.9,36.4,0,3.9
+991,2025-05-20,Vitamins,Chronic Refill,2835.42,23.79,1,4.7
+992,2025-05-20,Ayurveda,One Time Buyer,1595.55,23.16,1,4.1
+993,2025-05-20,Heart Care,Chronic Refill,1528.6,32.7,1,4.6
+994,2025-05-20,Diabetes Care,Care Plan Member,678.56,25.71,1,2.5
+995,2025-05-21,Ayurveda,One Time Buyer,4082.67,60.93,0,4.3
+996,2025-05-21,Ayurveda,Chronic Refill,5748.85,31.2,1,5.0
+997,2025-05-21,Ayurveda,Chronic Refill,5748.85,56.88,1,4.9
+998,2025-05-21,Diabetes Care,Chronic Refill,1837.31,53.04,0,3.3
+999,2025-05-21,Diabetes Care,Chronic Refill,3920.07,51.22,0,3.6
+1000,2025-05-21,Ayurveda,Chronic Refill,778.88,33.09,1,3.9
+1001,2025-05-21,Diabetes Care,One Time Buyer,2088.46,30.8,1,3.0
+1002,2025-05-21,Diabetes Care,Chronic Refill,2185.2,42.46,0,3.9
+1003,2025-05-21,Vitamins,One Time Buyer,3608.08,48.79,0,3.8
+1004,2025-05-21,Pain Relief,One Time Buyer,2961.6,49.58,0,2.2
+1005,2025-05-21,Skin Care,Chronic Refill,2692.83,12.59,1,4.1
+1006,2025-05-21,Pain Relief,One Time Buyer,2692.25,33.53,0,4.2
+1007,2025-05-22,Heart Care,Chronic Refill,2399.56,32.55,1,3.6
+1008,2025-05-22,Ayurveda,One Time Buyer,1904.67,22.07,1,5.0
+1009,2025-05-22,Skin Care,Care Plan Member,4739.04,33.1,0,4.9
+1010,2025-05-22,Ayurveda,One Time Buyer,4635.77,44.81,1,2.6
+1011,2025-05-22,Ayurveda,Care Plan Member,4469.35,43.1,1,3.5
+1012,2025-05-22,Ayurveda,Care Plan Member,2647.9,28.34,1,4.5
+1013,2025-05-22,Diabetes Care,One Time Buyer,2762.83,39.41,1,4.7
+1014,2025-05-22,Heart Care,Care Plan Member,1996.38,1.2,0,2.2
+1015,2025-05-22,Vitamins,Chronic Refill,4479.62,57.85,1,4.4
+1016,2025-05-22,Ayurveda,Chronic Refill,2551.59,31.81,1,3.8
+1017,2025-05-22,Diabetes Care,Chronic Refill,1347.14,29.66,1,4.4
+1018,2025-05-22,Diabetes Care,Chronic Refill,1231.68,22.03,1,5.0
+1019,2025-05-23,Ayurveda,Care Plan Member,5748.85,56.04,1,3.8
+1020,2025-05-23,Diabetes Care,Care Plan Member,774.85,8.54,1,2.8
+1021,2025-05-23,Diabetes Care,Chronic Refill,1834.62,39.32,1,5.0
+1022,2025-05-24,Vitamins,Chronic Refill,3257.41,38.05,1,3.5
+1023,2025-05-25,Ayurveda,One Time Buyer,3942.31,51.5,1,3.8
+1024,2025-05-25,Diabetes Care,Care Plan Member,1378.44,33.25,0,4.8
+1025,2025-05-25,Skin Care,Chronic Refill,4810.7,51.46,1,4.7
+1026,2025-05-25,Heart Care,Chronic Refill,1733.9,11.04,1,3.9
+1027,2025-05-25,Pain Relief,One Time Buyer,4693.48,55.98,1,3.9
+1028,2025-05-25,Diabetes Care,Chronic Refill,2972.59,17.41,1,3.4
+1029,2025-05-25,Diabetes Care,Chronic Refill,2377.11,27.67,1,3.7
+1030,2025-05-25,Vitamins,Chronic Refill,3959.73,25.86,1,4.5
+1031,2025-05-26,Heart Care,Care Plan Member,2910.01,54.35,1,4.8
+1032,2025-05-26,Vitamins,One Time Buyer,3518.99,24.8,1,4.9
+1033,2025-05-26,Vitamins,One Time Buyer,2098.15,41.56,0,4.0
+1034,2025-05-26,Skin Care,Chronic Refill,2618.34,27.87,1,3.9
+1035,2025-05-26,Diabetes Care,Care Plan Member,1847.25,16.04,0,3.6
+1036,2025-05-26,Skin Care,Care Plan Member,3782.59,35.04,1,5.0
+1037,2025-05-27,Pain Relief,One Time Buyer,2416.09,17.02,1,3.2
+1038,2025-05-27,Pain Relief,Chronic Refill,1545.92,27.19,1,3.1
+1039,2025-05-27,Pain Relief,One Time Buyer,4966.19,76.29,0,4.0
+1040,2025-05-27,Heart Care,Care Plan Member,3000.69,44.01,1,4.1
+1041,2025-05-27,Vitamins,Care Plan Member,1589.77,10.53,0,2.3
+1042,2025-05-27,Vitamins,One Time Buyer,1828.97,39.24,1,3.5
+1043,2025-05-27,Pain Relief,Care Plan Member,3199.92,1.2,0,4.9
+1044,2025-05-27,Heart Care,One Time Buyer,2316.46,23.14,0,4.8
+1045,2025-05-27,Heart Care,Chronic Refill,2380.1,47.76,1,4.9
+1046,2025-05-27,Skin Care,Chronic Refill,3149.82,22.04,1,3.6
+1047,2025-05-28,Pain Relief,One Time Buyer,1340.15,46.02,1,3.4
+1048,2025-05-28,Diabetes Care,One Time Buyer,592.75,16.96,0,5.0
+1049,2025-05-28,Diabetes Care,Care Plan Member,1837.12,26.73,0,4.2
+1050,2025-05-28,Vitamins,One Time Buyer,2806.81,30.17,1,4.0
+1051,2025-05-28,Skin Care,One Time Buyer,4096.96,44.63,1,4.6
+1052,2025-05-28,Heart Care,Chronic Refill,2517.9,66.17,0,3.9
+1053,2025-05-28,Vitamins,Care Plan Member,3141.09,24.24,1,5.0
+1054,2025-05-28,Diabetes Care,One Time Buyer,340.03,1.2,1,3.6
+1055,2025-05-28,Vitamins,Care Plan Member,1845.46,19.04,1,2.7
+1056,2025-05-29,Pain Relief,Chronic Refill,2623.5,40.24,0,4.9
+1057,2025-05-29,Diabetes Care,Care Plan Member,2116.18,42.87,1,4.2
+1058,2025-05-29,Diabetes Care,Care Plan Member,2427.6,35.02,0,3.0
+1059,2025-05-29,Pain Relief,Chronic Refill,1557.42,32.56,0,4.9
+1060,2025-05-29,Pain Relief,One Time Buyer,2716.59,52.79,1,4.8
+1061,2025-05-29,Diabetes Care,Chronic Refill,1518.64,30.82,0,3.5
+1062,2025-05-30,Heart Care,One Time Buyer,1781.52,63.87,0,4.3
+1063,2025-05-30,Diabetes Care,One Time Buyer,1408.73,20.52,1,4.3
+1064,2025-05-30,Ayurveda,One Time Buyer,5527.23,48.73,0,4.3
+1065,2025-05-30,Vitamins,Chronic Refill,2086.32,55.49,0,3.1
+1066,2025-05-30,Skin Care,Care Plan Member,4834.87,32.52,1,3.2
+1067,2025-05-30,Skin Care,One Time Buyer,3956.94,48.68,1,5.0
+1068,2025-05-30,Heart Care,One Time Buyer,1892.42,46.35,1,4.2
+1069,2025-05-30,Ayurveda,Care Plan Member,3621.36,33.39,1,4.6
+1070,2025-05-30,Diabetes Care,Care Plan Member,356.82,25.07,0,4.4
+1071,2025-05-30,Skin Care,One Time Buyer,1401.83,25.95,1,5.0
+1072,2025-05-31,Heart Care,Care Plan Member,2973.15,54.83,0,3.4
+1073,2025-05-31,Heart Care,Care Plan Member,2773.2,34.58,1,5.0
+1074,2025-05-31,Skin Care,One Time Buyer,3374.49,47.93,1,4.2
+1075,2025-05-31,Skin Care,Care Plan Member,4137.53,61.82,1,3.0
+1076,2025-05-31,Skin Care,Care Plan Member,5030.62,51.36,1,4.4
+1077,2025-05-31,Skin Care,Care Plan Member,2401.85,60.11,1,3.9
+1078,2025-06-01,Skin Care,Care Plan Member,3567.78,42.39,1,4.1
+1079,2025-06-01,Vitamins,One Time Buyer,4022.6,45.51,1,4.0
+1080,2025-06-01,Vitamins,Care Plan Member,109.45,11.57,0,3.7
+1081,2025-06-01,Pain Relief,One Time Buyer,1688.27,35.61,1,3.8
+1082,2025-06-01,Heart Care,One Time Buyer,2628.4,1.2,1,3.8
+1083,2025-06-01,Heart Care,Care Plan Member,1263.36,14.29,0,3.6
+1084,2025-06-01,Pain Relief,One Time Buyer,2874.14,40.82,1,3.6
+1085,2025-06-01,Diabetes Care,One Time Buyer,1170.23,36.18,0,3.5
+1086,2025-06-02,Skin Care,One Time Buyer,2764.93,52.51,0,4.0
+1087,2025-06-02,Vitamins,One Time Buyer,3278.69,38.08,0,4.6
+1088,2025-06-02,Vitamins,Chronic Refill,3137.03,70.93,1,4.8
+1089,2025-06-03,Diabetes Care,One Time Buyer,1846.67,66.65,0,4.1
+1090,2025-06-03,Vitamins,Care Plan Member,3084.89,34.8,1,4.0
+1091,2025-06-03,Ayurveda,One Time Buyer,3505.13,46.62,1,3.7
+1092,2025-06-03,Skin Care,Care Plan Member,3286.73,48.23,0,3.4
+1093,2025-06-03,Diabetes Care,One Time Buyer,1774.5,19.52,0,3.6
+1094,2025-06-04,Heart Care,Care Plan Member,3481.45,31.25,1,3.6
+1095,2025-06-04,Vitamins,Chronic Refill,2093.68,36.9,0,4.4
+1096,2025-06-04,Diabetes Care,Chronic Refill,2310.47,29.91,1,4.6
+1097,2025-06-04,Heart Care,Care Plan Member,4285.3,22.06,1,4.5
+1098,2025-06-04,Vitamins,One Time Buyer,2981.77,38.95,1,3.7
+1099,2025-06-04,Pain Relief,Chronic Refill,2042.34,33.24,1,4.8
+1100,2025-06-04,Diabetes Care,Chronic Refill,1611.48,35.0,1,3.0
+1101,2025-06-05,Pain Relief,One Time Buyer,3646.68,31.19,1,3.9
+1102,2025-06-05,Ayurveda,Chronic Refill,2944.65,40.08,1,4.4
+1103,2025-06-05,Skin Care,One Time Buyer,4428.44,51.6,1,4.1
+1104,2025-06-05,Diabetes Care,Chronic Refill,2439.94,38.26,1,4.6
+1105,2025-06-05,Diabetes Care,Chronic Refill,679.62,21.1,0,3.0
+1106,2025-06-05,Heart Care,One Time Buyer,2797.75,47.13,0,5.0
+1107,2025-06-05,Vitamins,Chronic Refill,4805.16,44.17,1,4.1
+1108,2025-06-05,Vitamins,Chronic Refill,2361.83,24.61,0,5.0
+1109,2025-06-05,Diabetes Care,Chronic Refill,2948.04,56.64,1,4.9
+1110,2025-06-06,Heart Care,One Time Buyer,2601.26,23.13,1,3.5
+1111,2025-06-06,Diabetes Care,Chronic Refill,1216.41,21.33,0,4.0
+1112,2025-06-06,Skin Care,Care Plan Member,3046.41,40.58,1,3.6
+1113,2025-06-06,Skin Care,One Time Buyer,3415.37,33.47,0,4.4
+1114,2025-06-06,Diabetes Care,Care Plan Member,1359.9,55.03,1,4.9
+1115,2025-06-07,Vitamins,Chronic Refill,2445.12,15.61,0,2.9
+1116,2025-06-07,Skin Care,Care Plan Member,2297.71,40.53,0,4.3
+1117,2025-06-07,Diabetes Care,One Time Buyer,1942.76,38.11,1,4.1
+1118,2025-06-07,Pain Relief,Care Plan Member,4368.2,49.1,1,4.0
+1119,2025-06-07,Vitamins,One Time Buyer,2207.3,46.24,1,4.1
+1120,2025-06-08,Skin Care,One Time Buyer,3675.77,27.77,1,3.7
+1121,2025-06-08,Diabetes Care,One Time Buyer,2146.84,33.55,1,4.2
+1122,2025-06-08,Diabetes Care,One Time Buyer,3328.48,51.73,1,3.8
+1123,2025-06-08,Diabetes Care,Chronic Refill,2877.73,53.88,0,4.7
+1124,2025-06-08,Ayurveda,Chronic Refill,4434.98,34.47,0,3.1
+1125,2025-06-08,Skin Care,Chronic Refill,3306.32,63.93,1,3.6
+1126,2025-06-08,Vitamins,Chronic Refill,2795.87,24.51,1,3.5
+1127,2025-06-09,Vitamins,Care Plan Member,2021.17,16.94,1,4.9
+1128,2025-06-09,Pain Relief,Care Plan Member,1813.53,25.99,0,3.7
+1129,2025-06-09,Diabetes Care,Care Plan Member,1979.34,40.83,1,3.8
+1130,2025-06-09,Diabetes Care,Care Plan Member,2009.49,40.46,1,4.4
+1131,2025-06-09,Pain Relief,Care Plan Member,2688.5,33.47,1,3.7
+1132,2025-06-09,Vitamins,Care Plan Member,1298.2,12.19,0,4.2
+1133,2025-06-09,Pain Relief,One Time Buyer,1790.86,25.2,0,3.7
+1134,2025-06-09,Ayurveda,One Time Buyer,4271.15,38.62,1,3.7
+1135,2025-06-09,Vitamins,One Time Buyer,4794.75,52.72,1,4.1
+1136,2025-06-09,Pain Relief,One Time Buyer,3662.95,47.27,1,5.0
+1137,2025-06-10,Heart Care,Chronic Refill,1181.74,1.2,1,4.6
+1138,2025-06-10,Diabetes Care,One Time Buyer,2141.64,24.41,1,2.9
+1139,2025-06-10,Pain Relief,Care Plan Member,5306.48,33.23,1,3.4
+1140,2025-06-10,Diabetes Care,One Time Buyer,1327.19,69.54,1,4.9
+1141,2025-06-10,Diabetes Care,Chronic Refill,2032.6,28.11,1,3.2
+1142,2025-06-10,Vitamins,Chronic Refill,1991.5,23.6,1,4.6
+1143,2025-06-10,Diabetes Care,One Time Buyer,1993.44,36.15,1,4.4
+1144,2025-06-11,Diabetes Care,One Time Buyer,1849.23,6.91,0,4.5
+1145,2025-06-11,Vitamins,One Time Buyer,2861.46,50.32,1,4.2
+1146,2025-06-11,Diabetes Care,Chronic Refill,2265.72,26.86,1,4.2
+1147,2025-06-11,Vitamins,Care Plan Member,3542.77,41.18,0,3.1
+1148,2025-06-11,Ayurveda,Care Plan Member,3075.18,62.11,1,3.0
+1149,2025-06-11,Heart Care,Chronic Refill,4260.66,59.38,1,4.7
+1150,2025-06-11,Heart Care,Care Plan Member,1767.72,42.59,1,4.0
+1151,2025-06-11,Diabetes Care,One Time Buyer,2065.66,39.24,0,4.2
+1152,2025-06-11,Diabetes Care,Chronic Refill,2012.27,17.91,1,3.3
+1153,2025-06-11,Skin Care,Care Plan Member,3819.35,29.52,1,5.0
+1154,2025-06-11,Diabetes Care,One Time Buyer,964.14,34.86,1,3.7
+1155,2025-06-11,Ayurveda,One Time Buyer,5748.85,29.18,0,3.2
+1156,2025-06-11,Ayurveda,One Time Buyer,3286.0,9.9,1,3.0
+1157,2025-06-11,Vitamins,Chronic Refill,4531.87,53.38,1,3.9
+1158,2025-06-12,Vitamins,Care Plan Member,3283.63,39.87,0,3.8
+1159,2025-06-12,Skin Care,One Time Buyer,2654.44,40.0,1,3.7
+1160,2025-06-12,Pain Relief,Care Plan Member,5268.55,45.54,0,3.3
+1161,2025-06-12,Ayurveda,Chronic Refill,5538.18,49.76,1,4.7
+1162,2025-06-12,Diabetes Care,Chronic Refill,1077.78,38.01,0,4.1
+1163,2025-06-12,Diabetes Care,Care Plan Member,1458.97,36.9,0,4.5
+1164,2025-06-12,Ayurveda,One Time Buyer,2597.72,43.77,1,4.5
+1165,2025-06-12,Diabetes Care,Chronic Refill,2696.67,48.8,1,3.2
+1166,2025-06-12,Ayurveda,One Time Buyer,3247.69,58.45,1,4.7
+1167,2025-06-13,Pain Relief,Chronic Refill,3803.23,21.48,0,3.9
+1168,2025-06-13,Vitamins,Chronic Refill,2893.94,17.31,1,5.0
+1169,2025-06-13,Pain Relief,One Time Buyer,2396.23,28.04,1,4.3
+1170,2025-06-13,Heart Care,One Time Buyer,2877.44,52.89,0,3.6
+1171,2025-06-13,Ayurveda,Care Plan Member,2700.52,18.48,1,3.8
+1172,2025-06-13,Diabetes Care,Care Plan Member,2364.22,16.7,1,3.7
+1173,2025-06-13,Pain Relief,Chronic Refill,2975.27,43.42,1,5.0
+1174,2025-06-14,Diabetes Care,One Time Buyer,2039.0,41.17,1,4.5
+1175,2025-06-14,Pain Relief,Care Plan Member,1848.09,25.73,1,4.3
+1176,2025-06-14,Diabetes Care,Chronic Refill,557.18,47.68,1,4.4
+1177,2025-06-14,Pain Relief,One Time Buyer,4749.1,72.4,1,3.0
+1178,2025-06-14,Skin Care,Care Plan Member,3214.8,35.96,1,4.3
+1179,2025-06-14,Pain Relief,Care Plan Member,4261.86,32.35,0,3.6
+1180,2025-06-14,Ayurveda,One Time Buyer,3193.7,54.68,1,4.3
+1181,2025-06-14,Skin Care,One Time Buyer,4923.32,39.27,1,3.7
+1182,2025-06-14,Skin Care,Chronic Refill,149.0,15.59,0,3.9
+1183,2025-06-14,Pain Relief,Chronic Refill,2236.7,54.68,1,5.0
+1184,2025-06-14,Pain Relief,Chronic Refill,4208.03,29.67,0,3.2
+1185,2025-06-15,Vitamins,One Time Buyer,2805.66,57.77,0,3.4
+1186,2025-06-15,Skin Care,Chronic Refill,3334.53,35.47,1,4.8
+1187,2025-06-15,Skin Care,One Time Buyer,3656.82,43.35,0,3.0
+1188,2025-06-15,Heart Care,Care Plan Member,3000.19,32.04,0,3.0
+1189,2025-06-15,Diabetes Care,One Time Buyer,1675.88,41.92,1,3.9
+1190,2025-06-16,Heart Care,One Time Buyer,3530.83,23.64,0,4.0
+1191,2025-06-16,Diabetes Care,Chronic Refill,1705.13,23.47,1,3.3
+1192,2025-06-16,Diabetes Care,One Time Buyer,2241.66,38.12,1,3.1
+1193,2025-06-16,Diabetes Care,Chronic Refill,1760.33,38.81,1,3.8
+1194,2025-06-16,Ayurveda,Chronic Refill,4032.98,32.99,1,3.6
+1195,2025-06-17,Skin Care,Care Plan Member,1361.44,19.54,0,2.4
+1196,2025-06-17,Diabetes Care,One Time Buyer,1407.13,15.95,1,4.0
+1197,2025-06-17,Heart Care,One Time Buyer,2174.23,11.27,1,5.0
+1198,2025-06-17,Diabetes Care,Chronic Refill,1802.45,21.15,0,2.8
+1199,2025-06-17,Diabetes Care,One Time Buyer,1377.25,54.46,0,4.2
+1200,2025-06-17,Ayurveda,Chronic Refill,2569.52,14.48,1,4.2
+1201,2025-06-17,Heart Care,Chronic Refill,3429.9,44.34,1,5.0
+1202,2025-06-17,Diabetes Care,One Time Buyer,1992.14,31.64,1,4.5
+1203,2025-06-17,Pain Relief,One Time Buyer,3359.85,22.69,1,5.0
+1204,2025-06-17,Heart Care,Chronic Refill,2624.0,31.65,1,4.8
+1205,2025-06-18,Pain Relief,Care Plan Member,3041.21,56.55,1,4.0
+1206,2025-06-18,Diabetes Care,Chronic Refill,3283.77,11.53,1,4.4
+1207,2025-06-18,Heart Care,Care Plan Member,2515.68,48.4,1,3.9
+1208,2025-06-18,Pain Relief,Care Plan Member,2651.65,7.51,1,3.8
+1209,2025-06-18,Pain Relief,Care Plan Member,3800.47,51.95,0,2.9
+1210,2025-06-18,Diabetes Care,One Time Buyer,1400.87,18.13,1,5.0
+1211,2025-06-18,Skin Care,One Time Buyer,1656.02,45.15,1,4.4
+1212,2025-06-18,Diabetes Care,Care Plan Member,3197.71,47.4,1,4.1
+1213,2025-06-19,Heart Care,Chronic Refill,1403.69,37.87,1,3.4
+1214,2025-06-19,Diabetes Care,Chronic Refill,2158.97,56.4,1,4.2
+1215,2025-06-19,Heart Care,Care Plan Member,1870.52,33.47,0,4.1
+1216,2025-06-20,Ayurveda,Care Plan Member,4796.72,79.2,1,5.0
+1217,2025-06-20,Ayurveda,Chronic Refill,3516.06,23.81,1,3.4
+1218,2025-06-20,Heart Care,One Time Buyer,2742.0,25.04,1,4.0
+1219,2025-06-20,Ayurveda,One Time Buyer,2862.6,35.38,1,3.9
+1220,2025-06-20,Diabetes Care,Care Plan Member,2701.41,47.98,1,5.0
+1221,2025-06-21,Skin Care,Chronic Refill,1912.31,14.04,1,4.0
+1222,2025-06-21,Vitamins,Care Plan Member,3386.62,19.94,1,4.4
+1223,2025-06-21,Skin Care,Care Plan Member,3628.29,32.68,1,5.0
+1224,2025-06-21,Diabetes Care,Care Plan Member,1997.93,34.74,1,3.3
+1225,2025-06-21,Diabetes Care,Chronic Refill,1989.51,11.22,1,3.1
+1226,2025-06-21,Ayurveda,Chronic Refill,2951.86,35.65,0,4.5
+1227,2025-06-21,Diabetes Care,Care Plan Member,2360.49,23.0,0,4.4
+1228,2025-06-21,Pain Relief,Chronic Refill,3089.29,27.64,1,3.4
+1229,2025-06-22,Vitamins,Chronic Refill,1368.58,56.15,1,4.6
+1230,2025-06-22,Heart Care,Care Plan Member,3602.89,43.45,1,3.9
+1231,2025-06-22,Vitamins,One Time Buyer,1662.23,45.38,1,3.3
+1232,2025-06-22,Diabetes Care,Chronic Refill,2386.76,6.31,1,4.6
+1233,2025-06-22,Skin Care,One Time Buyer,1508.87,46.27,0,4.6
+1234,2025-06-22,Ayurveda,Care Plan Member,5748.85,71.56,1,3.0
+1235,2025-06-22,Diabetes Care,Chronic Refill,1663.54,22.47,1,4.5
+1236,2025-06-22,Pain Relief,One Time Buyer,2498.97,68.21,1,3.6
+1237,2025-06-22,Vitamins,Chronic Refill,3852.01,32.17,0,3.1
+1238,2025-06-22,Vitamins,One Time Buyer,2272.17,27.85,1,3.4
+1239,2025-06-22,Diabetes Care,One Time Buyer,3121.27,64.45,1,3.9
+1240,2025-06-23,Pain Relief,Chronic Refill,3785.44,40.13,1,4.1
+1241,2025-06-23,Pain Relief,One Time Buyer,4453.88,37.05,0,4.1
+1242,2025-06-23,Diabetes Care,One Time Buyer,2454.53,54.55,1,4.3
+1243,2025-06-23,Diabetes Care,Chronic Refill,2397.89,32.18,1,4.7
+1244,2025-06-23,Pain Relief,Chronic Refill,3868.4,79.2,1,4.4
+1245,2025-06-23,Diabetes Care,Chronic Refill,2339.11,34.34,1,5.0
+1246,2025-06-23,Heart Care,One Time Buyer,3215.33,48.55,1,4.6
+1247,2025-06-23,Diabetes Care,Care Plan Member,2275.1,32.84,0,3.6
+1248,2025-06-24,Heart Care,Care Plan Member,2536.14,32.15,0,3.8
+1249,2025-06-24,Diabetes Care,One Time Buyer,1693.11,5.9,1,4.9
+1250,2025-06-24,Heart Care,One Time Buyer,2326.86,43.57,1,4.7
+1251,2025-06-24,Vitamins,Care Plan Member,4042.5,40.5,1,4.6
+1252,2025-06-24,Skin Care,One Time Buyer,3631.69,74.49,1,3.7
+1253,2025-06-24,Diabetes Care,Care Plan Member,3448.73,39.0,1,4.0
+1254,2025-06-25,Ayurveda,Chronic Refill,1667.66,51.78,1,4.5
+1255,2025-06-25,Diabetes Care,Care Plan Member,2490.68,37.24,1,4.3
+1256,2025-06-25,Ayurveda,Chronic Refill,3901.45,52.85,1,3.3
+1257,2025-06-25,Vitamins,One Time Buyer,4372.82,56.71,1,4.6
+1258,2025-06-25,Ayurveda,Chronic Refill,5748.85,21.1,0,4.2
+1259,2025-06-25,Pain Relief,One Time Buyer,2271.51,42.67,0,5.0
+1260,2025-06-26,Diabetes Care,Care Plan Member,2027.0,34.06,1,4.2
+1261,2025-06-26,Skin Care,Chronic Refill,3631.55,45.96,0,3.2
+1262,2025-06-26,Heart Care,One Time Buyer,1871.71,20.99,0,3.8
+1263,2025-06-26,Ayurveda,Care Plan Member,2461.4,45.59,1,4.7
+1264,2025-06-26,Pain Relief,One Time Buyer,4256.03,33.32,1,4.1
+1265,2025-06-26,Heart Care,Chronic Refill,2865.98,10.58,0,4.1
+1266,2025-06-26,Heart Care,Chronic Refill,2645.49,22.44,1,4.1
+1267,2025-06-27,Diabetes Care,Chronic Refill,1199.75,23.86,1,3.6
+1268,2025-06-27,Skin Care,Chronic Refill,3892.14,56.28,1,4.5
+1269,2025-06-27,Heart Care,Chronic Refill,3061.36,47.41,1,3.8
+1270,2025-06-27,Diabetes Care,One Time Buyer,1118.07,27.93,1,3.8
+1271,2025-06-27,Ayurveda,Chronic Refill,2182.89,19.2,1,3.4
+1272,2025-06-27,Heart Care,One Time Buyer,2303.11,27.71,0,3.7
+1273,2025-06-27,Vitamins,Chronic Refill,2794.18,32.26,1,3.9
+1274,2025-06-28,Heart Care,Chronic Refill,1104.26,63.4,1,5.0
+1275,2025-06-28,Diabetes Care,Care Plan Member,1365.43,9.69,1,4.2
+1276,2025-06-28,Skin Care,One Time Buyer,4900.47,48.81,0,3.1
+1277,2025-06-28,Vitamins,One Time Buyer,1312.52,48.14,1,3.5
+1278,2025-06-28,Diabetes Care,One Time Buyer,219.3,50.55,1,5.0
+1279,2025-06-29,Diabetes Care,Chronic Refill,2463.77,22.07,1,4.6
+1280,2025-06-29,Ayurveda,One Time Buyer,3866.41,17.78,1,5.0
+1281,2025-06-29,Heart Care,Care Plan Member,2319.87,50.3,1,4.2
+1282,2025-06-29,Heart Care,One Time Buyer,938.27,33.83,1,3.2
+1283,2025-06-29,Ayurveda,One Time Buyer,994.15,26.01,1,5.0
+1284,2025-06-29,Diabetes Care,Chronic Refill,3051.69,28.34,0,3.9
+1285,2025-06-29,Diabetes Care,One Time Buyer,2696.96,34.78,0,4.4
+1286,2025-06-29,Ayurveda,One Time Buyer,338.11,29.37,0,3.3
+1287,2025-06-30,Skin Care,Chronic Refill,2949.63,17.0,1,4.7
+1288,2025-06-30,Diabetes Care,One Time Buyer,1704.21,19.23,1,4.6
+1289,2025-06-30,Vitamins,Care Plan Member,1837.4,35.71,1,3.7
+1290,2025-06-30,Vitamins,Care Plan Member,2879.84,36.59,1,3.6
+1291,2025-06-30,Heart Care,Care Plan Member,244.31,14.8,1,3.7
+1292,2025-06-30,Pain Relief,One Time Buyer,2378.8,44.43,1,4.2
+1293,2025-06-30,Vitamins,Chronic Refill,2576.03,46.36,1,3.6
+1294,2025-06-30,Vitamins,Care Plan Member,1921.96,20.66,1,5.0
+1295,2025-06-30,Diabetes Care,Chronic Refill,1761.83,31.86,0,3.5
+1296,2025-07-01,Ayurveda,Chronic Refill,3841.54,29.91,1,3.8
+1297,2025-07-01,Diabetes Care,Care Plan Member,1272.51,45.82,0,5.0
+1298,2025-07-01,Ayurveda,Chronic Refill,5748.85,30.57,0,3.5
+1299,2025-07-01,Vitamins,One Time Buyer,2294.59,24.32,1,4.4
+1300,2025-07-02,Diabetes Care,One Time Buyer,1897.09,28.15,0,4.7
+1301,2025-07-02,Diabetes Care,One Time Buyer,2694.36,12.55,0,4.1
+1302,2025-07-02,Pain Relief,Care Plan Member,1015.24,30.65,0,3.6
+1303,2025-07-02,Ayurveda,Chronic Refill,4113.52,37.62,0,2.7
+1304,2025-07-02,Diabetes Care,Care Plan Member,2926.24,45.75,0,3.9
+1305,2025-07-02,Ayurveda,Care Plan Member,1015.69,38.26,1,4.2
+1306,2025-07-02,Ayurveda,Chronic Refill,3953.58,18.29,0,4.1
+1307,2025-07-02,Pain Relief,One Time Buyer,3922.11,39.28,0,4.3
+1308,2025-07-03,Pain Relief,One Time Buyer,3267.09,50.29,1,4.5
+1309,2025-07-03,Diabetes Care,Care Plan Member,3109.36,29.55,1,4.4
+1310,2025-07-03,Heart Care,Care Plan Member,1559.86,32.53,1,3.4
+1311,2025-07-03,Ayurveda,Chronic Refill,4187.06,14.65,0,4.6
+1312,2025-07-03,Vitamins,One Time Buyer,2860.11,47.73,0,4.4
+1313,2025-07-03,Ayurveda,Chronic Refill,4924.24,76.85,1,4.6
+1314,2025-07-04,Vitamins,Chronic Refill,2857.35,46.95,0,3.7
+1315,2025-07-04,Diabetes Care,One Time Buyer,2719.78,49.76,1,3.9
+1316,2025-07-04,Heart Care,Chronic Refill,3462.99,52.99,1,3.9
+1317,2025-07-04,Vitamins,Chronic Refill,1472.27,35.88,1,5.0
+1318,2025-07-05,Skin Care,Care Plan Member,395.69,38.29,1,4.4
+1319,2025-07-05,Heart Care,Chronic Refill,1897.46,20.23,1,5.0
+1320,2025-07-05,Diabetes Care,One Time Buyer,576.53,11.9,1,4.5
+1321,2025-07-05,Pain Relief,Care Plan Member,3204.39,48.36,0,3.2
+1322,2025-07-05,Pain Relief,Chronic Refill,3727.71,52.63,1,3.7
+1323,2025-07-05,Vitamins,Chronic Refill,1170.9,17.47,0,5.0
+1324,2025-07-06,Skin Care,One Time Buyer,3571.23,38.61,0,3.5
+1325,2025-07-06,Ayurveda,One Time Buyer,3407.22,40.25,1,3.8
+1326,2025-07-06,Heart Care,Care Plan Member,2146.4,63.65,1,3.7
+1327,2025-07-06,Ayurveda,Chronic Refill,775.59,21.7,1,4.1
+1328,2025-07-06,Skin Care,Chronic Refill,3364.49,37.63,0,4.4
+1329,2025-07-07,Heart Care,One Time Buyer,2056.34,31.52,1,3.9
+1330,2025-07-07,Vitamins,One Time Buyer,3925.94,25.1,1,3.0
+1331,2025-07-08,Diabetes Care,Chronic Refill,2657.92,27.37,0,3.1
+1332,2025-07-08,Diabetes Care,Chronic Refill,1621.8,1.2,0,3.7
+1333,2025-07-08,Skin Care,One Time Buyer,3209.47,41.7,1,4.3
+1334,2025-07-08,Diabetes Care,One Time Buyer,512.11,57.02,0,3.4
+1335,2025-07-08,Skin Care,Chronic Refill,3588.77,61.97,1,2.6
+1336,2025-07-08,Diabetes Care,Care Plan Member,2672.76,45.56,1,3.3
+1337,2025-07-08,Skin Care,Chronic Refill,4153.77,54.58,1,3.8
+1338,2025-07-08,Heart Care,Chronic Refill,3019.95,35.85,1,3.3
+1339,2025-07-08,Heart Care,Care Plan Member,2405.06,26.03,1,3.9
+1340,2025-07-09,Pain Relief,One Time Buyer,3478.35,35.56,0,3.4
+1341,2025-07-09,Diabetes Care,Chronic Refill,3119.33,30.85,1,4.1
+1342,2025-07-09,Diabetes Care,Care Plan Member,1178.69,16.95,0,4.0
+1343,2025-07-09,Heart Care,Chronic Refill,1928.11,31.51,1,3.7
+1344,2025-07-09,Pain Relief,Care Plan Member,3479.83,18.38,1,4.0
+1345,2025-07-10,Pain Relief,One Time Buyer,2713.55,17.85,1,5.0
+1346,2025-07-10,Diabetes Care,Care Plan Member,1805.36,62.79,1,5.0
+1347,2025-07-10,Pain Relief,Care Plan Member,2458.37,31.89,1,4.4
+1348,2025-07-11,Ayurveda,One Time Buyer,5748.85,33.85,1,3.8
+1349,2025-07-11,Heart Care,One Time Buyer,3926.88,38.1,1,4.0
+1350,2025-07-11,Vitamins,One Time Buyer,2843.85,45.25,1,2.8
+1351,2025-07-11,Heart Care,Chronic Refill,2632.33,40.73,1,5.0
+1352,2025-07-11,Diabetes Care,Care Plan Member,1737.5,19.81,0,3.9
+1353,2025-07-11,Vitamins,Care Plan Member,1131.85,38.52,0,4.2
+1354,2025-07-11,Diabetes Care,Care Plan Member,1465.1,26.07,1,4.2
+1355,2025-07-11,Ayurveda,Care Plan Member,1822.25,45.05,1,3.5
+1356,2025-07-12,Skin Care,Chronic Refill,5525.85,43.66,1,3.8
+1357,2025-07-12,Heart Care,Care Plan Member,1865.4,29.73,1,3.2
+1358,2025-07-12,Vitamins,Chronic Refill,2091.83,36.92,1,2.6
+1359,2025-07-12,Ayurveda,Chronic Refill,4030.2,62.67,1,3.3
+1360,2025-07-12,Vitamins,One Time Buyer,2835.73,29.53,1,4.7
+1361,2025-07-12,Diabetes Care,One Time Buyer,2359.35,6.37,1,4.5
+1362,2025-07-13,Ayurveda,One Time Buyer,5541.14,46.79,1,4.4
+1363,2025-07-13,Pain Relief,One Time Buyer,2186.44,28.02,1,4.8
+1364,2025-07-13,Diabetes Care,Chronic Refill,1402.76,22.59,0,3.6
+1365,2025-07-13,Skin Care,Chronic Refill,1942.57,36.51,1,4.9
+1366,2025-07-13,Vitamins,Chronic Refill,1460.71,36.14,1,4.5
+1367,2025-07-13,Skin Care,One Time Buyer,2208.27,37.33,0,5.0
+1368,2025-07-13,Ayurveda,One Time Buyer,1283.88,29.43,1,4.0
+1369,2025-07-14,Skin Care,Chronic Refill,5150.73,30.54,1,3.9
+1370,2025-07-14,Skin Care,One Time Buyer,4798.7,51.23,1,2.9
+1371,2025-07-14,Vitamins,Chronic Refill,1621.63,21.68,1,4.1
+1372,2025-07-14,Skin Care,Care Plan Member,3134.29,20.19,1,4.4
+1373,2025-07-14,Ayurveda,One Time Buyer,5748.85,54.68,1,4.0
+1374,2025-07-14,Diabetes Care,One Time Buyer,2738.51,34.86,1,3.1
+1375,2025-07-14,Ayurveda,Chronic Refill,4790.5,67.55,1,3.4
+1376,2025-07-14,Pain Relief,Chronic Refill,2183.93,34.05,0,4.4
+1377,2025-07-14,Ayurveda,Care Plan Member,3228.21,35.28,1,4.6
+1378,2025-07-15,Heart Care,Chronic Refill,2149.27,30.77,1,5.0
+1379,2025-07-15,Heart Care,One Time Buyer,2433.63,38.34,0,3.2
+1380,2025-07-15,Ayurveda,Chronic Refill,3032.04,48.26,1,4.3
+1381,2025-07-15,Skin Care,Chronic Refill,3235.83,38.08,0,4.2
+1382,2025-07-16,Vitamins,Chronic Refill,2651.63,44.74,1,4.6
+1383,2025-07-16,Diabetes Care,Chronic Refill,1670.37,34.88,1,4.7
+1384,2025-07-16,Skin Care,One Time Buyer,2333.61,25.88,0,2.6
+1385,2025-07-16,Diabetes Care,Chronic Refill,1991.95,15.43,1,3.1
+1386,2025-07-16,Diabetes Care,Care Plan Member,1791.67,15.22,1,4.1
+1387,2025-07-16,Diabetes Care,One Time Buyer,2378.89,44.5,1,3.6
+1388,2025-07-16,Diabetes Care,Care Plan Member,2518.27,35.46,1,4.6
+1389,2025-07-16,Diabetes Care,Chronic Refill,2494.16,26.22,1,4.2
+1390,2025-07-16,Heart Care,Care Plan Member,1319.54,2.69,1,4.1
+1391,2025-07-16,Ayurveda,Chronic Refill,4571.15,51.23,0,4.1
+1392,2025-07-17,Pain Relief,Care Plan Member,3214.07,41.39,1,4.1
+1393,2025-07-17,Ayurveda,One Time Buyer,5748.85,65.09,1,4.6
+1394,2025-07-17,Skin Care,Chronic Refill,4585.33,55.44,1,4.3
+1395,2025-07-17,Diabetes Care,Chronic Refill,2613.46,30.82,1,4.2
+1396,2025-07-17,Vitamins,One Time Buyer,2981.91,52.69,0,4.4
+1397,2025-07-17,Heart Care,Chronic Refill,2915.86,39.91,0,3.5
+1398,2025-07-18,Diabetes Care,Care Plan Member,2519.46,16.33,1,4.2
+1399,2025-07-18,Diabetes Care,One Time Buyer,1998.85,33.03,0,3.9
+1400,2025-07-18,Heart Care,Chronic Refill,2503.55,46.62,0,4.7
+1401,2025-07-18,Vitamins,Care Plan Member,2001.33,39.51,0,4.7
+1402,2025-07-18,Diabetes Care,Chronic Refill,1203.9,24.0,0,3.9
+1403,2025-07-18,Diabetes Care,Chronic Refill,2185.55,46.19,1,3.8
+1404,2025-07-18,Heart Care,Chronic Refill,2965.71,27.25,1,3.2
+1405,2025-07-18,Pain Relief,Chronic Refill,1890.64,26.82,0,3.9
+1406,2025-07-18,Skin Care,Chronic Refill,5601.04,74.03,1,3.1
+1407,2025-07-18,Ayurveda,Care Plan Member,4536.68,19.93,0,3.3
+1408,2025-07-18,Heart Care,Chronic Refill,3354.15,34.84,0,4.3
+1409,2025-07-19,Skin Care,Chronic Refill,3617.16,40.78,1,3.4
+1410,2025-07-19,Heart Care,Care Plan Member,2159.39,39.32,1,4.1
+1411,2025-07-19,Ayurveda,One Time Buyer,4824.69,57.25,1,4.7
+1412,2025-07-19,Pain Relief,Chronic Refill,2515.49,56.09,1,4.2
+1413,2025-07-19,Pain Relief,Care Plan Member,5422.46,54.35,1,4.4
+1414,2025-07-19,Heart Care,Care Plan Member,2160.29,29.9,1,4.6
+1415,2025-07-20,Ayurveda,Chronic Refill,3998.71,40.55,1,3.8
+1416,2025-07-20,Heart Care,Care Plan Member,1879.96,44.34,1,4.3
+1417,2025-07-20,Diabetes Care,Care Plan Member,1754.64,40.27,1,4.9
+1418,2025-07-20,Pain Relief,One Time Buyer,1090.04,1.2,1,4.9
+1419,2025-07-20,Vitamins,Chronic Refill,3819.36,50.27,0,3.8
+1420,2025-07-20,Diabetes Care,Care Plan Member,1587.4,1.2,0,3.3
+1421,2025-07-20,Vitamins,Chronic Refill,2696.7,56.18,1,4.5
+1422,2025-07-21,Skin Care,Care Plan Member,3076.37,46.13,1,3.6
+1423,2025-07-21,Diabetes Care,Chronic Refill,1607.92,15.73,1,3.8
+1424,2025-07-21,Ayurveda,One Time Buyer,3489.99,19.51,1,4.3
+1425,2025-07-21,Ayurveda,Care Plan Member,5048.19,22.79,1,4.1
+1426,2025-07-21,Diabetes Care,One Time Buyer,2171.65,41.38,1,4.6
+1427,2025-07-22,Diabetes Care,Chronic Refill,2672.22,9.88,1,4.0
+1428,2025-07-22,Pain Relief,Chronic Refill,2778.02,26.69,0,3.1
+1429,2025-07-22,Heart Care,Chronic Refill,2674.68,49.46,1,3.2
+1430,2025-07-23,Vitamins,Chronic Refill,2622.21,39.98,1,4.7
+1431,2025-07-23,Heart Care,Care Plan Member,2099.86,49.58,0,4.4
+1432,2025-07-23,Diabetes Care,Care Plan Member,1434.44,42.41,1,4.3
+1433,2025-07-23,Diabetes Care,Care Plan Member,1407.76,16.25,1,5.0
+1434,2025-07-23,Vitamins,Chronic Refill,1237.94,43.32,0,3.3
+1435,2025-07-23,Diabetes Care,One Time Buyer,2397.8,11.49,0,3.8
+1436,2025-07-23,Diabetes Care,Care Plan Member,3026.32,60.33,1,4.5
+1437,2025-07-23,Heart Care,Chronic Refill,3537.74,32.99,0,4.0
+1438,2025-07-23,Vitamins,One Time Buyer,4130.24,50.07,1,4.1
+1439,2025-07-24,Diabetes Care,One Time Buyer,2905.21,30.9,1,3.6
+1440,2025-07-24,Ayurveda,Care Plan Member,3910.52,27.58,1,3.8
+1441,2025-07-24,Skin Care,Chronic Refill,3206.3,41.63,0,4.4
+1442,2025-07-24,Diabetes Care,Care Plan Member,3035.74,34.35,1,3.5
+1443,2025-07-24,Heart Care,Chronic Refill,1864.85,35.26,1,2.7
+1444,2025-07-24,Vitamins,Chronic Refill,3311.99,27.97,1,4.5
+1445,2025-07-24,Vitamins,Chronic Refill,2697.05,29.3,0,4.0
+1446,2025-07-24,Vitamins,Care Plan Member,5132.19,49.04,1,4.8
+1447,2025-07-24,Diabetes Care,Care Plan Member,2236.59,36.57,1,4.3
+1448,2025-07-25,Pain Relief,Care Plan Member,4349.24,43.49,0,2.7
+1449,2025-07-25,Ayurveda,One Time Buyer,5559.16,57.54,1,4.7
+1450,2025-07-25,Pain Relief,Care Plan Member,2425.31,33.65,1,5.0
+1451,2025-07-25,Vitamins,One Time Buyer,2962.44,37.48,1,5.0
+1452,2025-07-25,Heart Care,Care Plan Member,2361.28,38.68,1,5.0
+1453,2025-07-25,Heart Care,Care Plan Member,3164.5,30.37,0,4.0
+1454,2025-07-25,Vitamins,One Time Buyer,1275.73,8.35,1,4.5
+1455,2025-07-25,Pain Relief,Chronic Refill,2734.36,50.82,1,4.3
+1456,2025-07-26,Heart Care,One Time Buyer,1597.63,60.74,1,4.7
+1457,2025-07-26,Heart Care,One Time Buyer,3568.85,44.33,0,4.3
+1458,2025-07-26,Skin Care,Care Plan Member,2638.91,33.53,1,2.7
+1459,2025-07-26,Skin Care,Chronic Refill,3595.44,40.47,1,3.1
+1460,2025-07-26,Vitamins,Chronic Refill,1543.73,26.6,0,3.6
+1461,2025-07-26,Heart Care,One Time Buyer,2303.21,4.54,1,4.1
+1462,2025-07-26,Vitamins,Chronic Refill,4314.74,45.53,1,3.4
+1463,2025-07-27,Vitamins,Care Plan Member,2537.22,29.59,1,4.5
+1464,2025-07-27,Diabetes Care,Care Plan Member,3456.6,30.12,0,3.8
+1465,2025-07-27,Heart Care,One Time Buyer,3029.2,39.02,1,3.2
+1466,2025-07-27,Heart Care,One Time Buyer,1445.75,48.56,1,3.0
+1467,2025-07-27,Ayurveda,Chronic Refill,5748.85,46.38,0,3.2
+1468,2025-07-27,Pain Relief,One Time Buyer,4220.9,27.2,1,4.0
+1469,2025-07-27,Skin Care,One Time Buyer,5509.46,1.23,0,4.0
+1470,2025-07-27,Pain Relief,Care Plan Member,3051.05,30.17,0,4.5
+1471,2025-07-27,Ayurveda,Chronic Refill,3464.54,14.88,0,3.0
+1472,2025-07-27,Pain Relief,One Time Buyer,2485.3,23.81,1,4.4
+1473,2025-07-27,Skin Care,One Time Buyer,3533.99,47.2,1,5.0
+1474,2025-07-27,Skin Care,Care Plan Member,3501.86,38.52,1,4.7
+1475,2025-07-27,Vitamins,Care Plan Member,3045.54,34.24,0,4.2
+1476,2025-07-27,Vitamins,Chronic Refill,2132.58,56.57,0,4.0
+1477,2025-07-27,Heart Care,Chronic Refill,2842.28,18.5,1,3.4
+1478,2025-07-27,Ayurveda,One Time Buyer,2648.97,37.55,1,5.0
+1479,2025-07-27,Diabetes Care,One Time Buyer,1898.78,49.02,1,4.2
+1480,2025-07-28,Ayurveda,Care Plan Member,3732.3,57.31,1,4.6
+1481,2025-07-28,Vitamins,Chronic Refill,3754.47,46.44,1,4.8
+1482,2025-07-28,Skin Care,Chronic Refill,2921.04,41.3,0,4.3
+1483,2025-07-28,Vitamins,Care Plan Member,2811.28,21.61,0,4.2
+1484,2025-07-28,Heart Care,One Time Buyer,2915.18,54.93,0,2.9
+1485,2025-07-28,Ayurveda,One Time Buyer,4262.7,29.27,1,4.7
+1486,2025-07-28,Vitamins,One Time Buyer,2688.99,33.43,1,3.8
+1487,2025-07-29,Pain Relief,One Time Buyer,2136.32,45.41,0,3.9
+1488,2025-07-29,Diabetes Care,Care Plan Member,1924.31,6.81,1,3.8
+1489,2025-07-29,Skin Care,Care Plan Member,3055.94,7.98,1,3.4
+1490,2025-07-29,Vitamins,Chronic Refill,3921.23,52.81,0,3.6
+1491,2025-07-29,Skin Care,Chronic Refill,1674.62,61.2,0,3.4
+1492,2025-07-29,Skin Care,One Time Buyer,1166.69,21.55,1,4.8
+1493,2025-07-29,Pain Relief,Care Plan Member,2587.17,26.22,0,3.5
+1494,2025-07-29,Diabetes Care,One Time Buyer,3041.33,51.43,1,5.0
+1495,2025-07-30,Pain Relief,One Time Buyer,4448.47,35.35,1,4.8
+1496,2025-07-30,Heart Care,Care Plan Member,1091.47,59.42,0,2.3
+1497,2025-07-30,Skin Care,Chronic Refill,2859.06,6.05,1,4.4
+1498,2025-07-30,Pain Relief,Care Plan Member,2252.99,31.27,1,3.3
+1499,2025-07-30,Diabetes Care,One Time Buyer,1728.78,40.95,1,3.4
+1500,2025-07-30,Diabetes Care,Chronic Refill,1535.74,10.98,0,4.8
+1501,2025-07-30,Vitamins,One Time Buyer,2460.53,17.85,1,5.0
+1502,2025-07-31,Ayurveda,One Time Buyer,5387.93,53.87,0,4.3
+1503,2025-07-31,Diabetes Care,Care Plan Member,2092.78,35.83,1,4.8
+1504,2025-07-31,Vitamins,One Time Buyer,3136.88,23.01,1,4.2
+1505,2025-07-31,Ayurveda,Care Plan Member,4290.62,44.47,1,4.4
+1506,2025-08-01,Heart Care,One Time Buyer,867.3,12.31,1,5.0
+1507,2025-08-01,Diabetes Care,Chronic Refill,1564.53,17.11,1,3.5
+1508,2025-08-01,Ayurveda,Chronic Refill,5748.85,63.54,1,3.6
+1509,2025-08-01,Skin Care,Chronic Refill,3800.67,63.35,1,4.7
+1510,2025-08-01,Ayurveda,One Time Buyer,109.45,14.05,1,3.7
+1511,2025-08-01,Pain Relief,Chronic Refill,2968.7,60.11,0,5.0
+1512,2025-08-01,Diabetes Care,Chronic Refill,3178.26,16.18,1,3.9
+1513,2025-08-01,Diabetes Care,Chronic Refill,1400.08,38.19,1,3.3
+1514,2025-08-01,Vitamins,Care Plan Member,3431.17,17.4,0,4.7
+1515,2025-08-02,Ayurveda,Chronic Refill,4590.25,63.34,1,3.6
+1516,2025-08-02,Diabetes Care,Chronic Refill,1803.21,39.67,1,4.5
+1517,2025-08-02,Heart Care,Chronic Refill,2841.19,46.69,1,5.0
+1518,2025-08-02,Vitamins,Chronic Refill,2946.79,45.44,1,3.6
+1519,2025-08-02,Skin Care,Care Plan Member,4017.75,52.66,0,3.7
+1520,2025-08-02,Heart Care,Care Plan Member,1938.6,16.26,0,2.1
+1521,2025-08-03,Heart Care,Care Plan Member,1267.0,15.46,0,4.3
+1522,2025-08-03,Heart Care,One Time Buyer,2803.76,18.04,0,4.8
+1523,2025-08-03,Vitamins,One Time Buyer,5012.87,28.58,1,3.3
+1524,2025-08-03,Diabetes Care,Chronic Refill,1392.36,48.3,0,3.8
+1525,2025-08-04,Diabetes Care,One Time Buyer,1271.78,38.76,1,3.1
+1526,2025-08-04,Vitamins,Care Plan Member,4275.79,52.43,0,4.6
+1527,2025-08-04,Pain Relief,Care Plan Member,3362.94,45.04,0,4.1
+1528,2025-08-04,Pain Relief,Chronic Refill,2263.8,3.46,1,4.1
+1529,2025-08-04,Vitamins,One Time Buyer,3625.26,18.67,1,4.2
+1530,2025-08-04,Diabetes Care,One Time Buyer,1460.73,23.88,1,4.3
+1531,2025-08-04,Diabetes Care,Care Plan Member,1206.5,24.72,1,5.0
+1532,2025-08-04,Vitamins,Care Plan Member,1584.65,44.72,0,3.9
+1533,2025-08-05,Heart Care,One Time Buyer,1748.42,27.66,0,3.5
+1534,2025-08-05,Pain Relief,Care Plan Member,2370.7,29.86,0,2.3
+1535,2025-08-05,Vitamins,Care Plan Member,1534.87,18.06,1,4.0
+1536,2025-08-05,Skin Care,Care Plan Member,5384.07,50.4,0,4.1
+1537,2025-08-05,Diabetes Care,One Time Buyer,2172.28,26.71,1,3.7
+1538,2025-08-06,Vitamins,One Time Buyer,1389.47,47.1,1,4.0
+1539,2025-08-06,Vitamins,One Time Buyer,2513.42,63.71,1,4.4
+1540,2025-08-06,Diabetes Care,Care Plan Member,3061.12,48.42,1,4.1
+1541,2025-08-06,Diabetes Care,Care Plan Member,1561.82,19.63,0,3.9
+1542,2025-08-06,Diabetes Care,Chronic Refill,1829.52,37.26,1,4.0
+1543,2025-08-06,Vitamins,Chronic Refill,3702.89,56.34,1,3.2
+1544,2025-08-06,Ayurveda,Chronic Refill,4716.49,54.06,0,3.5
+1545,2025-08-06,Vitamins,Chronic Refill,2725.74,25.31,1,4.5
+1546,2025-08-06,Diabetes Care,Chronic Refill,196.05,6.55,1,5.0
+1547,2025-08-07,Diabetes Care,One Time Buyer,2011.66,13.05,1,4.4
+1548,2025-08-07,Vitamins,Care Plan Member,2128.01,52.87,1,4.8
+1549,2025-08-07,Vitamins,Care Plan Member,3811.37,39.86,0,3.0
+1550,2025-08-07,Diabetes Care,Chronic Refill,1139.18,26.35,0,3.3
+1551,2025-08-07,Diabetes Care,Care Plan Member,2519.38,19.63,1,4.4
+1552,2025-08-08,Ayurveda,Care Plan Member,4501.27,51.5,1,3.9
+1553,2025-08-08,Vitamins,Chronic Refill,2863.8,62.27,1,4.1
+1554,2025-08-08,Diabetes Care,Care Plan Member,851.42,8.12,1,4.2
+1555,2025-08-08,Heart Care,Care Plan Member,1878.86,33.56,1,4.1
+1556,2025-08-08,Ayurveda,Chronic Refill,3863.47,23.02,1,3.1
+1557,2025-08-09,Diabetes Care,One Time Buyer,1761.6,30.72,1,5.0
+1558,2025-08-09,Skin Care,Chronic Refill,5269.53,42.05,1,4.3
+1559,2025-08-09,Ayurveda,Care Plan Member,3436.58,27.38,0,3.8
+1560,2025-08-09,Diabetes Care,Chronic Refill,1904.03,33.02,0,4.5
+1561,2025-08-09,Ayurveda,One Time Buyer,4577.26,62.92,0,4.1
+1562,2025-08-09,Pain Relief,One Time Buyer,3382.2,38.61,0,3.7
+1563,2025-08-09,Pain Relief,Care Plan Member,998.15,18.92,0,3.6
+1564,2025-08-10,Ayurveda,Chronic Refill,4213.13,47.91,0,4.5
+1565,2025-08-10,Ayurveda,Care Plan Member,1153.53,28.95,1,3.6
+1566,2025-08-10,Heart Care,Chronic Refill,1498.44,19.94,1,3.0
+1567,2025-08-10,Diabetes Care,Care Plan Member,2445.02,38.67,1,3.9
+1568,2025-08-11,Heart Care,Care Plan Member,2740.05,35.2,1,4.9
+1569,2025-08-11,Vitamins,Care Plan Member,2236.59,41.66,0,2.9
+1570,2025-08-11,Diabetes Care,Chronic Refill,2523.32,14.41,0,4.6
+1571,2025-08-11,Diabetes Care,Chronic Refill,782.03,27.69,0,4.1
+1572,2025-08-11,Heart Care,Care Plan Member,2318.16,1.2,0,3.3
+1573,2025-08-11,Diabetes Care,Chronic Refill,1772.32,61.81,0,3.2
+1574,2025-08-11,Vitamins,Chronic Refill,4005.09,53.82,1,3.3
+1575,2025-08-11,Skin Care,Chronic Refill,5748.85,53.73,1,5.0
+1576,2025-08-11,Diabetes Care,One Time Buyer,2775.22,47.64,1,4.4
+1577,2025-08-11,Diabetes Care,One Time Buyer,1942.8,44.22,1,4.3
+1578,2025-08-12,Skin Care,One Time Buyer,4814.07,31.25,1,4.5
+1579,2025-08-12,Ayurveda,One Time Buyer,4426.24,41.27,1,4.0
+1580,2025-08-12,Diabetes Care,Chronic Refill,2024.76,39.29,1,4.6
+1581,2025-08-12,Vitamins,One Time Buyer,2965.99,32.94,1,4.2
+1582,2025-08-12,Skin Care,Care Plan Member,2921.12,40.54,1,4.1
+1583,2025-08-12,Diabetes Care,One Time Buyer,2186.83,47.77,1,4.8
+1584,2025-08-12,Skin Care,Chronic Refill,3226.33,30.05,1,4.8
+1585,2025-08-12,Pain Relief,Chronic Refill,2838.2,30.49,0,5.0
+1586,2025-08-12,Ayurveda,Care Plan Member,4030.34,57.14,1,4.0
+1587,2025-08-13,Heart Care,Chronic Refill,2114.28,47.6,1,5.0
+1588,2025-08-13,Vitamins,One Time Buyer,2285.56,40.4,1,4.5
+1589,2025-08-13,Diabetes Care,Chronic Refill,1732.02,24.44,0,2.8
+1590,2025-08-13,Vitamins,Chronic Refill,1288.86,46.6,1,2.9
+1591,2025-08-13,Heart Care,Care Plan Member,1308.64,37.34,1,4.2
+1592,2025-08-14,Ayurveda,Care Plan Member,3767.88,30.23,0,3.1
+1593,2025-08-14,Heart Care,One Time Buyer,2959.53,36.11,0,4.7
+1594,2025-08-14,Pain Relief,Chronic Refill,2361.78,73.98,1,3.9
+1595,2025-08-14,Diabetes Care,Care Plan Member,1484.24,22.02,1,4.5
+1596,2025-08-14,Heart Care,Chronic Refill,2403.6,34.55,0,4.2
+1597,2025-08-14,Heart Care,One Time Buyer,1155.0,9.58,0,3.6
+1598,2025-08-14,Vitamins,One Time Buyer,4477.28,43.16,0,3.2
+1599,2025-08-14,Diabetes Care,One Time Buyer,1470.78,27.38,0,4.4
+1600,2025-08-14,Heart Care,Chronic Refill,1339.61,50.6,0,3.2
+1601,2025-08-14,Vitamins,Care Plan Member,2187.58,59.14,1,5.0
+1602,2025-08-14,Vitamins,Chronic Refill,3634.8,27.13,1,5.0
+1603,2025-08-14,Skin Care,One Time Buyer,3147.47,34.52,1,3.7
+1604,2025-08-14,Pain Relief,Care Plan Member,109.45,28.52,1,3.7
+1605,2025-08-15,Vitamins,Care Plan Member,4220.17,48.6,1,3.4
+1606,2025-08-15,Heart Care,Care Plan Member,2083.28,47.08,1,5.0
+1607,2025-08-15,Skin Care,Chronic Refill,5170.05,79.2,1,4.1
+1608,2025-08-15,Heart Care,Care Plan Member,1602.67,13.22,1,5.0
+1609,2025-08-16,Skin Care,Care Plan Member,4452.68,41.85,1,5.0
+1610,2025-08-16,Diabetes Care,Chronic Refill,790.02,9.98,0,3.9
+1611,2025-08-16,Diabetes Care,One Time Buyer,3206.72,58.65,0,5.0
+1612,2025-08-16,Skin Care,One Time Buyer,4144.33,43.9,1,3.9
+1613,2025-08-16,Heart Care,Chronic Refill,2099.69,24.02,1,4.2
+1614,2025-08-16,Pain Relief,Chronic Refill,3440.9,33.88,1,3.2
+1615,2025-08-16,Pain Relief,Care Plan Member,2751.12,37.98,1,4.7
+1616,2025-08-17,Heart Care,Care Plan Member,2645.92,37.83,1,4.6
+1617,2025-08-17,Pain Relief,Chronic Refill,5748.85,72.16,1,5.0
+1618,2025-08-17,Ayurveda,Chronic Refill,4704.7,66.94,1,4.7
+1619,2025-08-17,Pain Relief,One Time Buyer,2334.77,16.1,0,3.3
+1620,2025-08-17,Ayurveda,Chronic Refill,5046.49,49.49,0,3.8
+1621,2025-08-17,Ayurveda,One Time Buyer,2313.2,36.7,1,4.5
+1622,2025-08-17,Diabetes Care,One Time Buyer,3025.18,50.8,1,3.7
+1623,2025-08-17,Skin Care,Care Plan Member,2501.16,48.94,1,4.6
+1624,2025-08-18,Diabetes Care,Care Plan Member,2055.92,19.22,1,4.6
+1625,2025-08-18,Heart Care,One Time Buyer,4129.38,69.05,1,4.3
+1626,2025-08-18,Diabetes Care,Chronic Refill,1392.55,61.14,1,3.8
+1627,2025-08-18,Diabetes Care,One Time Buyer,3109.17,79.2,1,4.8
+1628,2025-08-18,Skin Care,Chronic Refill,4380.45,53.47,0,3.2
+1629,2025-08-18,Diabetes Care,Care Plan Member,2640.24,29.62,1,4.5
+1630,2025-08-18,Vitamins,Chronic Refill,4403.2,10.13,1,4.2
+1631,2025-08-18,Pain Relief,Chronic Refill,2968.7,37.73,0,3.4
+1632,2025-08-18,Vitamins,Chronic Refill,3684.74,41.8,1,4.0
+1633,2025-08-18,Pain Relief,Chronic Refill,3991.15,34.85,1,4.5
+1634,2025-08-18,Ayurveda,Care Plan Member,1956.24,46.13,1,3.6
+1635,2025-08-18,Diabetes Care,Chronic Refill,1174.76,70.56,1,4.0
+1636,2025-08-18,Skin Care,One Time Buyer,3844.42,35.92,0,4.4
+1637,2025-08-18,Vitamins,Care Plan Member,1234.42,10.26,1,4.3
+1638,2025-08-18,Heart Care,Chronic Refill,2919.52,31.03,1,5.0
+1639,2025-08-18,Heart Care,One Time Buyer,2494.01,42.35,1,3.8
+1640,2025-08-18,Ayurveda,Chronic Refill,3591.68,32.08,1,4.9
+1641,2025-08-19,Diabetes Care,Chronic Refill,637.85,22.12,0,4.2
+1642,2025-08-19,Skin Care,One Time Buyer,4568.27,57.37,1,3.7
+1643,2025-08-19,Pain Relief,One Time Buyer,3324.18,69.57,0,3.4
+1644,2025-08-19,Ayurveda,One Time Buyer,5748.85,37.38,1,4.0
+1645,2025-08-19,Skin Care,One Time Buyer,1620.33,43.22,1,3.9
+1646,2025-08-20,Skin Care,Care Plan Member,3800.6,54.61,1,3.0
+1647,2025-08-20,Ayurveda,Care Plan Member,4483.09,24.45,1,3.9
+1648,2025-08-20,Ayurveda,Chronic Refill,2808.44,25.79,1,3.7
+1649,2025-08-20,Skin Care,Chronic Refill,4712.14,31.63,0,3.6
+1650,2025-08-21,Vitamins,Chronic Refill,2842.7,26.41,0,3.2
+1651,2025-08-21,Ayurveda,Chronic Refill,3626.26,37.02,0,3.0
+1652,2025-08-21,Heart Care,Care Plan Member,2461.24,52.41,1,4.7
+1653,2025-08-21,Pain Relief,Care Plan Member,4318.78,35.39,0,4.7
+1654,2025-08-21,Pain Relief,One Time Buyer,1564.03,16.9,1,4.9
+1655,2025-08-21,Ayurveda,One Time Buyer,3079.22,3.68,1,4.2
+1656,2025-08-21,Ayurveda,Care Plan Member,2052.46,30.09,1,4.8
+1657,2025-08-21,Ayurveda,Care Plan Member,2761.2,42.76,1,4.6
+1658,2025-08-22,Diabetes Care,Chronic Refill,2431.45,28.81,1,3.6
+1659,2025-08-22,Skin Care,Chronic Refill,5086.27,60.28,0,4.4
+1660,2025-08-22,Pain Relief,Chronic Refill,2833.34,31.36,1,4.1
+1661,2025-08-22,Ayurveda,Care Plan Member,3104.97,44.23,0,4.3
+1662,2025-08-22,Pain Relief,Chronic Refill,4060.64,31.04,1,3.9
+1663,2025-08-22,Diabetes Care,Care Plan Member,1661.31,23.74,0,3.9
+1664,2025-08-22,Skin Care,Care Plan Member,3776.47,34.99,1,4.8
+1665,2025-08-22,Vitamins,Chronic Refill,2333.85,43.66,0,4.0
+1666,2025-08-23,Heart Care,One Time Buyer,2599.41,40.98,1,5.0
+1667,2025-08-23,Vitamins,Chronic Refill,3264.16,29.69,0,3.9
+1668,2025-08-23,Diabetes Care,Care Plan Member,1184.36,32.25,0,5.0
+1669,2025-08-23,Pain Relief,One Time Buyer,2977.66,34.6,0,4.7
+1670,2025-08-23,Diabetes Care,One Time Buyer,2700.73,29.82,1,4.7
+1671,2025-08-23,Heart Care,Chronic Refill,2001.6,51.28,1,4.2
+1672,2025-08-23,Ayurveda,One Time Buyer,4156.59,38.59,0,4.8
+1673,2025-08-24,Vitamins,Chronic Refill,1004.59,14.98,1,4.5
+1674,2025-08-24,Vitamins,One Time Buyer,4908.07,62.83,1,2.7
+1675,2025-08-24,Pain Relief,Chronic Refill,3009.85,1.2,1,5.0
+1676,2025-08-24,Pain Relief,One Time Buyer,1868.01,11.74,0,4.1
+1677,2025-08-24,Diabetes Care,Chronic Refill,2918.67,26.46,1,4.5
+1678,2025-08-25,Diabetes Care,Care Plan Member,1125.23,28.48,1,5.0
+1679,2025-08-25,Diabetes Care,Chronic Refill,2329.01,25.86,1,4.8
+1680,2025-08-25,Vitamins,Chronic Refill,2334.52,42.57,0,3.6
+1681,2025-08-25,Skin Care,Care Plan Member,2349.86,15.74,0,3.8
+1682,2025-08-25,Diabetes Care,One Time Buyer,2528.95,14.95,0,2.8
+1683,2025-08-25,Skin Care,One Time Buyer,4408.55,49.64,0,2.0
+1684,2025-08-25,Heart Care,One Time Buyer,2340.18,25.66,0,3.5
+1685,2025-08-25,Diabetes Care,Care Plan Member,2158.85,13.93,0,3.5
+1686,2025-08-26,Heart Care,Care Plan Member,1051.72,21.53,1,3.6
+1687,2025-08-26,Diabetes Care,One Time Buyer,1991.23,35.46,1,4.1
+1688,2025-08-26,Skin Care,One Time Buyer,4322.74,56.28,1,3.9
+1689,2025-08-26,Ayurveda,One Time Buyer,3934.22,39.59,0,4.8
+1690,2025-08-26,Heart Care,Chronic Refill,1306.48,38.6,1,4.7
+1691,2025-08-26,Heart Care,Care Plan Member,2375.81,41.09,0,2.9
+1692,2025-08-26,Diabetes Care,One Time Buyer,950.63,36.32,1,4.6
+1693,2025-08-26,Ayurveda,One Time Buyer,5748.85,63.9,1,4.4
+1694,2025-08-26,Pain Relief,Chronic Refill,4727.27,57.3,1,4.5
+1695,2025-08-27,Diabetes Care,One Time Buyer,2739.27,19.04,0,3.8
+1696,2025-08-27,Heart Care,One Time Buyer,2543.37,12.67,0,3.7
+1697,2025-08-27,Ayurveda,Chronic Refill,2419.93,50.97,1,4.1
+1698,2025-08-27,Vitamins,Care Plan Member,3555.32,50.49,0,3.9
+1699,2025-08-28,Heart Care,Care Plan Member,1982.99,29.04,1,4.0
+1700,2025-08-28,Diabetes Care,One Time Buyer,2303.99,19.33,1,3.8
+1701,2025-08-28,Diabetes Care,One Time Buyer,1769.36,39.39,1,4.7
+1702,2025-08-28,Pain Relief,One Time Buyer,2672.53,57.13,1,4.2
+1703,2025-08-28,Diabetes Care,Care Plan Member,2088.85,33.94,1,3.5
+1704,2025-08-28,Skin Care,Care Plan Member,5748.85,31.75,0,3.5
+1705,2025-08-28,Skin Care,Chronic Refill,2936.25,46.78,1,3.9
+1706,2025-08-29,Heart Care,One Time Buyer,1477.29,4.87,0,4.3
+1707,2025-08-29,Skin Care,Chronic Refill,4608.7,22.81,1,5.0
+1708,2025-08-29,Pain Relief,One Time Buyer,3588.38,22.39,1,4.5
+1709,2025-08-29,Pain Relief,Chronic Refill,4036.79,70.73,0,4.4
+1710,2025-08-29,Diabetes Care,Chronic Refill,2387.87,30.9,0,4.4
+1711,2025-08-29,Diabetes Care,Chronic Refill,1793.81,47.38,1,4.5
+1712,2025-08-30,Skin Care,One Time Buyer,3070.82,33.8,0,4.0
+1713,2025-08-30,Ayurveda,Chronic Refill,5406.04,62.17,1,5.0
+1714,2025-08-30,Pain Relief,Chronic Refill,4064.82,43.72,1,3.7
+1715,2025-08-30,Ayurveda,One Time Buyer,3469.91,65.15,1,4.3
+1716,2025-08-30,Vitamins,One Time Buyer,1689.72,47.98,0,4.6
+1717,2025-08-30,Vitamins,Care Plan Member,4243.07,28.75,0,4.7
+1718,2025-08-30,Heart Care,One Time Buyer,2351.76,17.98,1,3.5
+1719,2025-08-31,Ayurveda,One Time Buyer,4806.5,41.17,1,5.0
+1720,2025-08-31,Diabetes Care,Chronic Refill,2454.26,20.13,1,3.5
+1721,2025-08-31,Ayurveda,One Time Buyer,4474.52,70.91,1,3.7
+1722,2025-08-31,Skin Care,Chronic Refill,3018.52,28.44,0,4.1
+1723,2025-08-31,Skin Care,Chronic Refill,3343.18,52.16,0,4.2
+1724,2025-08-31,Ayurveda,One Time Buyer,5748.85,28.51,1,4.7
+1725,2025-08-31,Pain Relief,Care Plan Member,3371.04,65.66,0,4.6
+1726,2025-09-01,Ayurveda,Chronic Refill,5748.85,48.99,0,2.6
+1727,2025-09-01,Pain Relief,One Time Buyer,2237.28,21.75,1,4.5
+1728,2025-09-01,Vitamins,One Time Buyer,3108.67,45.68,1,5.0
+1729,2025-09-01,Vitamins,Care Plan Member,1445.87,24.92,1,4.7
+1730,2025-09-01,Ayurveda,Chronic Refill,3531.24,19.89,0,3.7
+1731,2025-09-01,Diabetes Care,Care Plan Member,1519.47,19.83,0,3.4
+1732,2025-09-02,Vitamins,Chronic Refill,1254.99,25.18,0,2.8
+1733,2025-09-02,Pain Relief,Chronic Refill,4813.71,43.89,1,4.4
+1734,2025-09-02,Pain Relief,Care Plan Member,2999.74,53.68,1,5.0
+1735,2025-09-02,Skin Care,One Time Buyer,3385.72,53.88,1,4.1
+1736,2025-09-02,Pain Relief,Care Plan Member,3723.36,57.31,1,3.1
+1737,2025-09-02,Diabetes Care,One Time Buyer,1569.4,51.47,0,3.3
+1738,2025-09-02,Ayurveda,One Time Buyer,4635.03,62.09,1,3.9
+1739,2025-09-02,Ayurveda,Chronic Refill,5748.85,55.28,1,5.0
+1740,2025-09-02,Vitamins,Chronic Refill,3137.9,25.97,0,3.2
+1741,2025-09-02,Pain Relief,Chronic Refill,2935.37,26.14,1,3.4
+1742,2025-09-03,Diabetes Care,One Time Buyer,1858.3,1.2,0,3.7
+1743,2025-09-03,Vitamins,One Time Buyer,3231.39,57.5,1,3.7
+1744,2025-09-03,Ayurveda,Chronic Refill,4776.84,38.66,1,4.8
+1745,2025-09-03,Ayurveda,One Time Buyer,2578.84,44.82,0,3.9
+1746,2025-09-03,Pain Relief,Care Plan Member,4062.81,55.5,0,4.4
+1747,2025-09-03,Vitamins,Care Plan Member,2787.2,37.29,1,4.6
+1748,2025-09-03,Heart Care,Chronic Refill,2554.69,42.83,0,3.9
+1749,2025-09-04,Diabetes Care,Care Plan Member,1428.21,40.59,1,4.5
+1750,2025-09-04,Diabetes Care,One Time Buyer,3320.73,39.5,1,5.0
+1751,2025-09-04,Pain Relief,Chronic Refill,5631.95,65.41,1,4.4
+1752,2025-09-04,Pain Relief,One Time Buyer,2684.69,40.08,1,4.2
+1753,2025-09-04,Vitamins,One Time Buyer,3647.0,62.11,1,3.8
+1754,2025-09-04,Skin Care,Care Plan Member,1325.47,46.4,0,3.7
+1755,2025-09-04,Diabetes Care,One Time Buyer,2657.79,60.92,1,3.4
+1756,2025-09-04,Vitamins,Care Plan Member,2183.05,30.13,1,4.1
+1757,2025-09-04,Skin Care,Chronic Refill,4590.54,40.65,0,3.8
+1758,2025-09-04,Heart Care,Chronic Refill,1531.05,3.41,0,3.9
+1759,2025-09-04,Heart Care,Chronic Refill,3009.41,1.2,0,3.7
+1760,2025-09-04,Heart Care,One Time Buyer,4085.45,39.02,0,4.0
+1761,2025-09-05,Ayurveda,One Time Buyer,3912.49,18.28,1,4.7
+1762,2025-09-05,Diabetes Care,Care Plan Member,1935.79,18.84,1,4.3
+1763,2025-09-05,Skin Care,Chronic Refill,3199.87,44.07,1,5.0
+1764,2025-09-05,Ayurveda,Care Plan Member,2355.39,33.46,1,4.3
+1765,2025-09-05,Pain Relief,One Time Buyer,225.21,23.09,0,3.7
+1766,2025-09-05,Ayurveda,Chronic Refill,5217.28,56.91,1,4.0
+1767,2025-09-05,Diabetes Care,Care Plan Member,1551.17,15.16,1,3.1
+1768,2025-09-05,Vitamins,Care Plan Member,2752.71,48.53,1,4.7
+1769,2025-09-05,Vitamins,One Time Buyer,1558.43,34.35,1,3.0
+1770,2025-09-06,Diabetes Care,Chronic Refill,1489.74,37.53,0,4.7
+1771,2025-09-06,Ayurveda,One Time Buyer,1544.63,14.77,1,4.6
+1772,2025-09-06,Ayurveda,One Time Buyer,4245.87,46.89,1,4.2
+1773,2025-09-06,Ayurveda,One Time Buyer,3448.42,41.5,1,4.5
+1774,2025-09-06,Ayurveda,Chronic Refill,4649.71,59.79,1,4.3
+1775,2025-09-06,Ayurveda,One Time Buyer,3407.96,41.83,1,5.0
+1776,2025-09-06,Ayurveda,Chronic Refill,4120.13,34.28,1,5.0
+1777,2025-09-06,Heart Care,One Time Buyer,2318.97,35.28,0,3.6
+1778,2025-09-07,Skin Care,Care Plan Member,4790.65,66.65,1,4.1
+1779,2025-09-07,Pain Relief,Care Plan Member,3851.93,78.09,1,5.0
+1780,2025-09-07,Ayurveda,Chronic Refill,3172.49,44.07,1,2.4
+1781,2025-09-07,Heart Care,One Time Buyer,2015.01,61.68,1,4.2
+1782,2025-09-08,Skin Care,Chronic Refill,2419.07,29.98,0,3.3
+1783,2025-09-08,Heart Care,Care Plan Member,2482.05,32.71,1,4.5
+1784,2025-09-08,Vitamins,Chronic Refill,2391.71,9.14,0,2.5
+1785,2025-09-08,Skin Care,Care Plan Member,5676.28,51.59,1,4.6
+1786,2025-09-08,Skin Care,Chronic Refill,3725.48,34.1,1,4.0
+1787,2025-09-08,Ayurveda,One Time Buyer,2488.71,59.09,1,3.6
+1788,2025-09-08,Ayurveda,One Time Buyer,5748.85,31.34,1,3.4
+1789,2025-09-08,Skin Care,Care Plan Member,134.11,32.21,1,4.3
+1790,2025-09-08,Diabetes Care,Care Plan Member,1480.97,16.08,1,4.5
+1791,2025-09-09,Heart Care,Chronic Refill,4019.95,77.15,1,4.4
+1792,2025-09-09,Ayurveda,Care Plan Member,3508.95,22.45,1,4.6
+1793,2025-09-09,Ayurveda,Chronic Refill,3287.75,57.05,0,3.4
+1794,2025-09-09,Vitamins,One Time Buyer,2977.4,18.72,0,5.0
+1795,2025-09-10,Diabetes Care,One Time Buyer,2910.13,45.31,0,4.1
+1796,2025-09-10,Heart Care,One Time Buyer,2873.11,34.71,1,4.6
+1797,2025-09-10,Pain Relief,One Time Buyer,4619.14,54.14,0,4.3
+1798,2025-09-10,Vitamins,Chronic Refill,3548.3,48.41,0,4.3
+1799,2025-09-10,Heart Care,Chronic Refill,2099.87,26.63,0,5.0
+1800,2025-09-10,Pain Relief,Care Plan Member,1646.29,28.52,1,4.2
+1801,2025-09-10,Vitamins,Chronic Refill,646.06,21.81,1,3.4
+1802,2025-09-10,Skin Care,Chronic Refill,2484.44,56.28,1,4.1
+1803,2025-09-10,Ayurveda,Chronic Refill,1684.93,47.22,1,3.4
+1804,2025-09-10,Vitamins,One Time Buyer,3995.24,31.55,0,5.0
+1805,2025-09-11,Heart Care,One Time Buyer,1892.91,19.66,0,2.3
+1806,2025-09-11,Vitamins,One Time Buyer,3653.43,77.16,0,4.2
+1807,2025-09-11,Skin Care,One Time Buyer,4807.45,40.4,0,3.6
+1808,2025-09-11,Pain Relief,One Time Buyer,4393.17,40.73,0,3.4
+1809,2025-09-11,Vitamins,Care Plan Member,2582.28,41.07,1,3.4
+1810,2025-09-11,Diabetes Care,Care Plan Member,1702.08,39.9,0,3.8
+1811,2025-09-11,Diabetes Care,Chronic Refill,1820.19,12.91,1,3.8
+1812,2025-09-12,Pain Relief,Care Plan Member,1233.33,1.2,0,3.7
+1813,2025-09-12,Ayurveda,Care Plan Member,1263.78,45.11,0,4.4
+1814,2025-09-12,Heart Care,Care Plan Member,1783.13,41.16,1,3.9
+1815,2025-09-12,Pain Relief,Care Plan Member,2209.92,10.84,1,2.7
+1816,2025-09-12,Heart Care,Care Plan Member,2221.57,46.74,1,4.3
+1817,2025-09-12,Vitamins,Care Plan Member,3283.23,34.46,1,2.8
+1818,2025-09-12,Vitamins,Chronic Refill,1216.76,34.65,0,4.4
+1819,2025-09-12,Vitamins,Care Plan Member,2776.09,44.71,0,3.7
+1820,2025-09-12,Skin Care,Chronic Refill,5366.38,57.89,1,3.6
+1821,2025-09-12,Skin Care,Chronic Refill,2988.81,62.09,0,3.9
+1822,2025-09-13,Ayurveda,Chronic Refill,5427.38,34.11,1,4.1
+1823,2025-09-13,Vitamins,One Time Buyer,1822.81,31.66,0,4.5
+1824,2025-09-13,Diabetes Care,One Time Buyer,1934.16,24.04,0,5.0
+1825,2025-09-13,Heart Care,One Time Buyer,1945.5,50.34,1,4.7
+1826,2025-09-13,Pain Relief,One Time Buyer,4251.89,13.11,1,3.7
+1827,2025-09-13,Vitamins,Care Plan Member,2292.47,4.24,1,4.6
+1828,2025-09-13,Pain Relief,One Time Buyer,1719.05,47.31,1,3.7
+1829,2025-09-13,Heart Care,One Time Buyer,3656.5,26.54,1,3.9
+1830,2025-09-13,Ayurveda,Chronic Refill,5171.44,36.24,1,4.0
+1831,2025-09-14,Diabetes Care,Care Plan Member,2353.46,34.41,1,3.6
+1832,2025-09-14,Heart Care,One Time Buyer,2225.98,34.42,0,4.5
+1833,2025-09-14,Vitamins,One Time Buyer,3734.93,40.67,1,3.2
+1834,2025-09-14,Diabetes Care,Chronic Refill,1701.71,63.02,1,5.0
+1835,2025-09-14,Pain Relief,Chronic Refill,3631.32,27.66,1,3.8
+1836,2025-09-15,Skin Care,Chronic Refill,938.86,22.42,1,5.0
+1837,2025-09-15,Diabetes Care,Care Plan Member,3028.3,28.44,1,3.6
+1838,2025-09-15,Skin Care,Care Plan Member,2804.17,25.32,0,3.1
+1839,2025-09-15,Ayurveda,One Time Buyer,3268.79,47.28,1,2.6
+1840,2025-09-15,Vitamins,Care Plan Member,3505.82,36.14,0,4.0
+1841,2025-09-15,Diabetes Care,One Time Buyer,2577.85,73.23,1,4.7
+1842,2025-09-15,Pain Relief,Care Plan Member,1131.1,13.78,1,4.1
+1843,2025-09-15,Diabetes Care,Chronic Refill,1344.18,20.04,0,3.5
+1844,2025-09-15,Heart Care,Care Plan Member,2182.57,16.94,1,3.7
+1845,2025-09-16,Ayurveda,Care Plan Member,2871.44,34.37,0,4.3
+1846,2025-09-16,Skin Care,Care Plan Member,2934.55,47.69,0,3.6
+1847,2025-09-16,Vitamins,Care Plan Member,2280.28,29.47,1,4.0
+1848,2025-09-16,Pain Relief,Care Plan Member,3978.64,60.58,0,3.4
+1849,2025-09-16,Pain Relief,Care Plan Member,4440.8,38.32,1,5.0
+1850,2025-09-16,Vitamins,One Time Buyer,2387.31,39.88,1,4.6
+1851,2025-09-16,Diabetes Care,One Time Buyer,2101.35,42.25,1,4.5
+1852,2025-09-17,Ayurveda,One Time Buyer,1469.9,70.96,1,4.1
+1853,2025-09-17,Ayurveda,Chronic Refill,5211.19,75.31,1,3.3
+1854,2025-09-17,Diabetes Care,One Time Buyer,1959.28,21.05,1,4.1
+1855,2025-09-17,Heart Care,One Time Buyer,1485.73,36.28,1,5.0
+1856,2025-09-17,Diabetes Care,Chronic Refill,1822.02,29.13,0,3.3
+1857,2025-09-17,Heart Care,One Time Buyer,2375.72,37.69,0,5.0
+1858,2025-09-18,Vitamins,One Time Buyer,3947.97,74.73,1,3.9
+1859,2025-09-18,Skin Care,One Time Buyer,2232.08,36.5,1,4.8
+1860,2025-09-18,Heart Care,Care Plan Member,4058.54,34.85,0,3.4
+1861,2025-09-18,Ayurveda,Care Plan Member,2713.01,45.65,1,3.3
+1862,2025-09-18,Ayurveda,Chronic Refill,931.3,36.73,1,5.0
+1863,2025-09-18,Vitamins,One Time Buyer,3017.56,27.32,0,4.3
+1864,2025-09-18,Heart Care,Chronic Refill,2490.83,19.02,1,4.0
+1865,2025-09-18,Vitamins,One Time Buyer,5318.0,48.26,0,3.3
+1866,2025-09-18,Diabetes Care,Chronic Refill,1133.4,12.09,1,4.3
+1867,2025-09-19,Ayurveda,Care Plan Member,2612.79,18.65,0,3.9
+1868,2025-09-19,Vitamins,Care Plan Member,1525.01,46.04,0,3.2
+1869,2025-09-19,Skin Care,One Time Buyer,4496.14,66.81,1,4.0
+1870,2025-09-19,Pain Relief,One Time Buyer,3142.72,46.59,0,3.3
+1871,2025-09-19,Pain Relief,Care Plan Member,4100.86,68.1,1,4.4
+1872,2025-09-19,Ayurveda,Care Plan Member,5003.87,41.81,1,3.4
+1873,2025-09-19,Skin Care,Chronic Refill,2542.65,38.58,1,4.7
+1874,2025-09-20,Ayurveda,One Time Buyer,4129.92,33.85,1,3.6
+1875,2025-09-20,Skin Care,One Time Buyer,5375.84,65.93,1,4.7
+1876,2025-09-20,Ayurveda,One Time Buyer,2377.73,6.25,1,3.7
+1877,2025-09-20,Diabetes Care,One Time Buyer,2511.36,37.36,1,5.0
+1878,2025-09-20,Ayurveda,Chronic Refill,5167.94,53.78,1,3.1
+1879,2025-09-20,Vitamins,Chronic Refill,1624.72,6.16,1,4.5
+1880,2025-09-20,Ayurveda,One Time Buyer,4397.5,33.13,1,3.6
+1881,2025-09-20,Diabetes Care,Chronic Refill,1544.46,33.58,0,4.8
+1882,2025-09-20,Pain Relief,One Time Buyer,1816.59,18.89,0,3.4
+1883,2025-09-21,Vitamins,One Time Buyer,2388.72,48.81,1,4.8
+1884,2025-09-21,Pain Relief,Chronic Refill,3198.11,76.63,1,4.2
+1885,2025-09-21,Diabetes Care,Chronic Refill,2411.71,46.27,0,4.1
+1886,2025-09-21,Diabetes Care,Care Plan Member,1613.29,8.55,1,3.6
+1887,2025-09-21,Heart Care,One Time Buyer,2559.13,23.22,0,4.1
+1888,2025-09-21,Skin Care,Chronic Refill,4018.17,52.81,1,4.4
+1889,2025-09-21,Skin Care,One Time Buyer,3093.92,66.92,1,3.7
+1890,2025-09-21,Pain Relief,One Time Buyer,3398.52,38.7,1,3.9
+1891,2025-09-21,Vitamins,Chronic Refill,2673.22,48.5,1,3.3
+1892,2025-09-21,Ayurveda,Chronic Refill,4849.05,37.14,1,4.0
+1893,2025-09-22,Pain Relief,One Time Buyer,1474.14,1.2,1,5.0
+1894,2025-09-22,Vitamins,One Time Buyer,1736.8,29.2,0,5.0
+1895,2025-09-22,Heart Care,One Time Buyer,1987.46,52.61,1,5.0
+1896,2025-09-22,Vitamins,One Time Buyer,3583.16,39.92,1,4.6
+1897,2025-09-22,Heart Care,Chronic Refill,2697.03,43.83,1,3.7
+1898,2025-09-22,Ayurveda,Chronic Refill,4267.19,39.77,1,3.6
+1899,2025-09-22,Heart Care,Chronic Refill,2426.36,15.9,1,4.4
+1900,2025-09-22,Skin Care,Chronic Refill,2177.06,43.91,1,4.0
+1901,2025-09-23,Diabetes Care,Care Plan Member,3139.95,43.64,1,3.7
+1902,2025-09-23,Skin Care,One Time Buyer,3505.93,19.87,0,4.3
+1903,2025-09-23,Vitamins,One Time Buyer,2525.17,15.19,0,3.4
+1904,2025-09-23,Diabetes Care,Chronic Refill,2829.11,35.52,1,5.0
+1905,2025-09-23,Diabetes Care,One Time Buyer,109.45,9.16,0,5.0
+1906,2025-09-23,Heart Care,Chronic Refill,4365.7,28.73,0,4.8
+1907,2025-09-23,Diabetes Care,One Time Buyer,1542.23,8.37,0,3.9
+1908,2025-09-24,Vitamins,One Time Buyer,1655.08,34.49,0,4.5
+1909,2025-09-24,Pain Relief,Care Plan Member,2272.77,23.12,1,4.5
+1910,2025-09-24,Diabetes Care,One Time Buyer,1061.6,36.98,0,4.2
+1911,2025-09-24,Diabetes Care,Chronic Refill,2589.6,28.09,1,3.5
+1912,2025-09-24,Vitamins,One Time Buyer,2299.11,24.52,0,3.9
+1913,2025-09-24,Diabetes Care,Care Plan Member,835.24,34.53,1,3.9
+1914,2025-09-24,Diabetes Care,Care Plan Member,2393.85,30.21,1,3.8
+1915,2025-09-24,Pain Relief,Chronic Refill,2792.2,19.18,0,4.2
+1916,2025-09-25,Heart Care,One Time Buyer,1940.69,19.31,0,5.0
+1917,2025-09-25,Diabetes Care,One Time Buyer,633.63,31.8,0,5.0
+1918,2025-09-25,Vitamins,Care Plan Member,3230.14,55.69,1,3.9
+1919,2025-09-26,Skin Care,One Time Buyer,4433.63,60.19,1,4.2
+1920,2025-09-26,Skin Care,Care Plan Member,4739.96,28.87,0,3.6
+1921,2025-09-26,Heart Care,One Time Buyer,443.41,15.18,0,5.0
+1922,2025-09-26,Ayurveda,Chronic Refill,3655.03,42.93,1,3.5
+1923,2025-09-26,Ayurveda,One Time Buyer,4662.91,45.68,1,3.7
+1924,2025-09-26,Heart Care,Care Plan Member,1813.77,54.23,1,5.0
+1925,2025-09-26,Vitamins,One Time Buyer,1882.79,44.43,0,3.4
+1926,2025-09-26,Pain Relief,Care Plan Member,2218.0,24.37,0,4.1
+1927,2025-09-26,Ayurveda,Care Plan Member,4272.95,45.7,0,2.9
+1928,2025-09-26,Pain Relief,One Time Buyer,1250.2,27.18,0,4.4
+1929,2025-09-26,Pain Relief,One Time Buyer,2822.87,50.1,1,4.4
+1930,2025-09-26,Ayurveda,Chronic Refill,2280.66,42.29,1,3.3
+1931,2025-09-26,Ayurveda,Care Plan Member,3671.39,56.05,0,3.8
+1932,2025-09-26,Diabetes Care,Chronic Refill,1660.89,24.85,0,2.2
+1933,2025-09-26,Diabetes Care,Chronic Refill,2307.48,36.05,1,4.1
+1934,2025-09-27,Pain Relief,Care Plan Member,2107.71,14.98,1,4.9
+1935,2025-09-27,Diabetes Care,Chronic Refill,2101.77,35.81,0,4.7
+1936,2025-09-27,Pain Relief,Care Plan Member,3387.99,54.75,1,3.4
+1937,2025-09-27,Diabetes Care,One Time Buyer,1090.74,48.69,1,4.3
+1938,2025-09-27,Skin Care,Care Plan Member,2503.42,18.03,1,4.3
+1939,2025-09-27,Vitamins,Care Plan Member,2051.55,33.91,0,4.8
+1940,2025-09-27,Vitamins,Chronic Refill,4338.95,30.23,1,3.9
+1941,2025-09-27,Heart Care,Chronic Refill,4208.81,41.79,1,3.9
+1942,2025-09-28,Pain Relief,One Time Buyer,3860.82,10.25,1,2.8
+1943,2025-09-28,Diabetes Care,Chronic Refill,1614.19,18.55,1,3.4
+1944,2025-09-28,Diabetes Care,Care Plan Member,2813.26,46.46,1,3.8
+1945,2025-09-28,Pain Relief,One Time Buyer,2485.81,50.61,1,3.6
+1946,2025-09-28,Ayurveda,Care Plan Member,2072.27,48.15,1,4.1
+1947,2025-09-28,Vitamins,Care Plan Member,2766.43,11.35,0,3.5
+1948,2025-09-28,Diabetes Care,One Time Buyer,2896.2,48.4,1,4.7
+1949,2025-09-28,Skin Care,Chronic Refill,1871.09,21.6,1,2.8
+1950,2025-09-28,Diabetes Care,Chronic Refill,1784.74,23.89,1,3.4
+1951,2025-09-28,Vitamins,Chronic Refill,3372.95,41.82,1,4.4
+1952,2025-09-29,Diabetes Care,Chronic Refill,1722.58,38.93,1,4.4
+1953,2025-09-29,Pain Relief,One Time Buyer,2426.56,39.12,0,4.1
+1954,2025-09-29,Vitamins,One Time Buyer,2799.03,56.72,1,2.7
+1955,2025-09-29,Ayurveda,Chronic Refill,5419.04,58.93,1,4.1
+1956,2025-09-29,Diabetes Care,Care Plan Member,984.67,23.35,0,4.9
+1957,2025-09-29,Heart Care,Chronic Refill,1645.33,44.8,1,3.8
+1958,2025-09-29,Diabetes Care,One Time Buyer,2227.12,23.74,0,3.6
+1959,2025-09-29,Diabetes Care,One Time Buyer,1358.03,23.16,1,3.7
+1960,2025-09-30,Ayurveda,One Time Buyer,2053.32,10.73,0,4.1
+1961,2025-09-30,Heart Care,One Time Buyer,3873.87,57.62,1,4.2
+1962,2025-09-30,Vitamins,Chronic Refill,2541.46,18.66,0,3.5
+1963,2025-09-30,Diabetes Care,One Time Buyer,960.5,22.58,1,3.4
+1964,2025-09-30,Vitamins,Chronic Refill,1669.76,52.37,1,4.3
+1965,2025-10-01,Diabetes Care,Care Plan Member,1786.29,47.33,1,5.0
+1966,2025-10-01,Diabetes Care,Chronic Refill,865.29,43.21,0,3.1
+1967,2025-10-01,Skin Care,One Time Buyer,3626.95,77.49,1,3.6
+1968,2025-10-01,Ayurveda,Chronic Refill,1877.73,33.16,1,3.8
+1969,2025-10-01,Vitamins,Chronic Refill,4006.58,54.91,1,3.4
+1970,2025-10-02,Pain Relief,One Time Buyer,3747.05,20.11,1,3.2
+1971,2025-10-02,Pain Relief,One Time Buyer,3515.46,6.98,0,4.1
+1972,2025-10-02,Vitamins,Chronic Refill,2903.28,15.76,0,3.9
+1973,2025-10-02,Diabetes Care,Care Plan Member,1795.68,45.9,1,3.5
+1974,2025-10-02,Heart Care,Chronic Refill,1115.0,21.8,0,3.4
+1975,2025-10-02,Vitamins,Chronic Refill,3378.14,64.18,1,4.6
+1976,2025-10-02,Vitamins,Care Plan Member,3159.63,19.67,1,4.5
+1977,2025-10-02,Pain Relief,One Time Buyer,3788.41,46.26,1,4.4
+1978,2025-10-02,Ayurveda,Care Plan Member,1508.23,32.94,1,4.5
+1979,2025-10-02,Diabetes Care,Care Plan Member,3008.15,47.67,1,5.0
+1980,2025-10-03,Vitamins,Care Plan Member,2616.45,32.99,1,4.8
+1981,2025-10-03,Skin Care,Chronic Refill,3662.94,11.05,1,4.1
+1982,2025-10-03,Ayurveda,Care Plan Member,5748.85,61.6,1,4.4
+1983,2025-10-04,Diabetes Care,One Time Buyer,1145.78,35.02,1,2.0
+1984,2025-10-04,Diabetes Care,Care Plan Member,1899.77,40.28,1,4.0
+1985,2025-10-04,Diabetes Care,One Time Buyer,1279.85,1.2,0,2.6
+1986,2025-10-04,Heart Care,Chronic Refill,3060.43,31.86,0,4.4
+1987,2025-10-04,Skin Care,One Time Buyer,3204.68,37.19,0,3.0
+1988,2025-10-04,Pain Relief,Chronic Refill,3471.29,42.66,1,4.5
+1989,2025-10-04,Pain Relief,Care Plan Member,2433.97,21.0,0,4.1
+1990,2025-10-04,Diabetes Care,Care Plan Member,3145.47,25.7,1,2.9
+1991,2025-10-04,Vitamins,Chronic Refill,3291.14,79.2,1,4.9
+1992,2025-10-05,Vitamins,Chronic Refill,5748.85,69.42,1,3.6
+1993,2025-10-05,Diabetes Care,One Time Buyer,2161.55,46.73,0,3.7
+1994,2025-10-05,Ayurveda,One Time Buyer,4634.44,46.6,1,3.6
+1995,2025-10-05,Skin Care,One Time Buyer,2840.25,53.72,1,3.6
+1996,2025-10-05,Heart Care,One Time Buyer,109.45,49.23,1,3.9
+1997,2025-10-05,Ayurveda,Chronic Refill,1572.53,30.33,1,4.9
+1998,2025-10-05,Heart Care,One Time Buyer,2886.76,6.61,1,4.5
+1999,2025-10-05,Skin Care,Care Plan Member,4655.79,35.63,0,3.5
+2000,2025-10-05,Diabetes Care,One Time Buyer,3696.96,20.68,1,3.2
+2001,2025-10-05,Skin Care,Chronic Refill,1609.51,2.2,1,4.0
+2002,2025-10-05,Ayurveda,Care Plan Member,5092.91,50.84,0,5.0
+2003,2025-10-05,Diabetes Care,One Time Buyer,2061.98,49.66,1,4.5
+2004,2025-10-06,Pain Relief,Chronic Refill,4263.7,44.13,0,3.2
+2005,2025-10-06,Skin Care,Care Plan Member,4170.74,45.47,1,3.6
+2006,2025-10-06,Pain Relief,Care Plan Member,3701.99,39.03,0,3.4
+2007,2025-10-06,Heart Care,Chronic Refill,4067.22,65.27,1,3.5
+2008,2025-10-06,Ayurveda,One Time Buyer,2030.62,35.56,1,3.6
+2009,2025-10-06,Heart Care,Chronic Refill,2366.52,37.24,1,3.9
+2010,2025-10-06,Heart Care,Chronic Refill,2615.98,17.5,1,4.1
+2011,2025-10-06,Pain Relief,Chronic Refill,5521.27,31.55,0,3.4
+2012,2025-10-06,Diabetes Care,Care Plan Member,1841.38,1.78,0,4.4
+2013,2025-10-06,Skin Care,Care Plan Member,5260.45,48.96,0,3.3
+2014,2025-10-07,Heart Care,One Time Buyer,2400.04,31.03,1,4.2
+2015,2025-10-07,Diabetes Care,One Time Buyer,1792.87,23.73,0,3.4
+2016,2025-10-07,Heart Care,Care Plan Member,2570.61,45.06,1,4.8
+2017,2025-10-07,Pain Relief,Care Plan Member,2983.31,50.45,1,3.9
+2018,2025-10-07,Heart Care,One Time Buyer,501.04,43.9,1,3.6
+2019,2025-10-07,Vitamins,Care Plan Member,3868.42,50.71,1,5.0
+2020,2025-10-08,Diabetes Care,Chronic Refill,1100.55,14.69,1,3.9
+2021,2025-10-08,Skin Care,Chronic Refill,2182.91,36.3,1,4.0
+2022,2025-10-08,Diabetes Care,Chronic Refill,863.97,30.63,0,4.5
+2023,2025-10-08,Diabetes Care,One Time Buyer,3177.75,41.69,1,4.0
+2024,2025-10-08,Diabetes Care,Care Plan Member,1974.61,38.8,1,4.8
+2025,2025-10-08,Skin Care,One Time Buyer,5748.85,49.96,1,3.9
+2026,2025-10-08,Heart Care,One Time Buyer,2767.18,30.58,0,4.1
+2027,2025-10-08,Vitamins,One Time Buyer,1450.98,63.46,1,4.2
+2028,2025-10-08,Skin Care,Chronic Refill,2915.93,45.93,0,3.9
+2029,2025-10-08,Ayurveda,Chronic Refill,5748.85,50.89,1,3.3
+2030,2025-10-09,Heart Care,Care Plan Member,3571.14,56.75,1,3.6
+2031,2025-10-09,Diabetes Care,Chronic Refill,1896.44,31.9,1,5.0
+2032,2025-10-09,Vitamins,One Time Buyer,742.13,35.07,1,3.4
+2033,2025-10-09,Vitamins,One Time Buyer,3077.77,59.42,1,5.0
+2034,2025-10-10,Skin Care,Care Plan Member,2550.59,22.73,0,4.2
+2035,2025-10-10,Vitamins,Care Plan Member,3884.2,24.36,1,3.7
+2036,2025-10-10,Pain Relief,One Time Buyer,1934.56,18.45,1,3.8
+2037,2025-10-10,Heart Care,Care Plan Member,2348.73,55.27,1,3.3
+2038,2025-10-10,Diabetes Care,Care Plan Member,1260.35,15.54,1,3.5
+2039,2025-10-10,Diabetes Care,Care Plan Member,1868.2,42.85,0,3.6
+2040,2025-10-10,Pain Relief,Care Plan Member,3216.84,23.44,1,2.6
+2041,2025-10-11,Diabetes Care,Chronic Refill,1839.1,25.91,1,4.1
+2042,2025-10-11,Skin Care,Care Plan Member,3126.81,37.37,1,4.8
+2043,2025-10-11,Diabetes Care,Chronic Refill,3152.68,39.88,0,4.2
+2044,2025-10-11,Vitamins,Chronic Refill,3524.42,29.88,0,4.0
+2045,2025-10-11,Pain Relief,One Time Buyer,1498.1,37.24,0,4.6
+2046,2025-10-11,Diabetes Care,Care Plan Member,1377.29,8.97,1,5.0
+2047,2025-10-12,Ayurveda,One Time Buyer,2482.33,33.33,1,4.9
+2048,2025-10-12,Diabetes Care,Care Plan Member,900.46,23.41,1,4.2
+2049,2025-10-12,Pain Relief,Chronic Refill,2640.23,16.06,1,3.4
+2050,2025-10-12,Skin Care,Care Plan Member,3095.91,25.79,1,5.0
+2051,2025-10-13,Ayurveda,Care Plan Member,3884.93,55.71,1,4.3
+2052,2025-10-13,Ayurveda,Care Plan Member,4510.63,73.41,1,4.3
+2053,2025-10-13,Diabetes Care,Care Plan Member,1049.62,2.07,0,3.4
+2054,2025-10-13,Heart Care,One Time Buyer,2302.98,56.08,1,4.1
+2055,2025-10-13,Skin Care,Chronic Refill,3064.33,35.08,1,5.0
+2056,2025-10-13,Diabetes Care,Chronic Refill,1451.06,31.17,0,3.5
+2057,2025-10-14,Diabetes Care,One Time Buyer,1786.98,8.19,0,3.3
+2058,2025-10-14,Diabetes Care,Care Plan Member,275.36,16.31,0,4.2
+2059,2025-10-14,Pain Relief,Chronic Refill,3382.92,46.92,1,5.0
+2060,2025-10-14,Ayurveda,One Time Buyer,5748.85,45.6,1,4.6
+2061,2025-10-14,Ayurveda,Chronic Refill,4230.27,49.15,1,3.8
+2062,2025-10-14,Heart Care,Chronic Refill,974.01,24.51,1,4.0
+2063,2025-10-14,Pain Relief,One Time Buyer,4844.46,64.05,1,4.4
+2064,2025-10-15,Skin Care,Care Plan Member,3990.52,14.6,1,5.0
+2065,2025-10-15,Heart Care,One Time Buyer,3724.66,34.54,1,3.5
+2066,2025-10-15,Heart Care,Care Plan Member,2266.79,22.88,0,3.8
+2067,2025-10-15,Skin Care,Care Plan Member,5708.41,27.45,1,4.9
+2068,2025-10-15,Vitamins,Chronic Refill,3934.52,17.35,1,4.9
+2069,2025-10-15,Diabetes Care,Care Plan Member,2181.81,30.72,0,3.2
+2070,2025-10-15,Ayurveda,Chronic Refill,3015.03,49.06,0,3.7
+2071,2025-10-16,Skin Care,Chronic Refill,2057.04,15.66,0,3.3
+2072,2025-10-16,Heart Care,Care Plan Member,1243.99,38.15,1,4.8
+2073,2025-10-16,Heart Care,Care Plan Member,2920.33,25.21,0,3.7
+2074,2025-10-16,Pain Relief,Chronic Refill,2914.11,54.26,1,4.1
+2075,2025-10-16,Vitamins,One Time Buyer,2290.09,21.37,0,3.1
+2076,2025-10-16,Skin Care,Chronic Refill,1403.44,26.26,1,3.3
+2077,2025-10-16,Skin Care,Care Plan Member,5130.73,46.09,1,3.7
+2078,2025-10-16,Heart Care,Chronic Refill,1722.67,34.79,1,3.5
+2079,2025-10-16,Pain Relief,One Time Buyer,4603.78,37.48,1,4.6
+2080,2025-10-17,Ayurveda,Chronic Refill,3390.44,54.59,1,5.0
+2081,2025-10-17,Pain Relief,Chronic Refill,2909.33,18.51,1,4.7
+2082,2025-10-17,Skin Care,One Time Buyer,5129.39,42.33,1,3.9
+2083,2025-10-17,Vitamins,One Time Buyer,3239.09,1.57,0,3.1
+2084,2025-10-17,Pain Relief,One Time Buyer,3954.9,51.66,0,4.2
+2085,2025-10-18,Skin Care,Care Plan Member,2252.76,38.95,0,3.6
+2086,2025-10-18,Vitamins,One Time Buyer,3511.61,59.92,1,4.4
+2087,2025-10-18,Heart Care,Chronic Refill,1956.31,54.59,1,5.0
+2088,2025-10-18,Skin Care,One Time Buyer,4613.29,47.63,1,4.1
+2089,2025-10-19,Diabetes Care,Chronic Refill,2577.0,33.85,1,4.6
+2090,2025-10-19,Heart Care,Care Plan Member,1762.02,19.58,0,3.8
+2091,2025-10-19,Diabetes Care,Care Plan Member,2646.3,35.66,1,4.0
+2092,2025-10-19,Pain Relief,One Time Buyer,2489.8,29.29,1,4.3
+2093,2025-10-19,Vitamins,Chronic Refill,3564.87,20.29,1,3.5
+2094,2025-10-19,Heart Care,Chronic Refill,1468.58,50.25,1,4.0
+2095,2025-10-20,Diabetes Care,Care Plan Member,1877.91,1.2,1,3.7
+2096,2025-10-20,Diabetes Care,Chronic Refill,2149.28,15.32,0,4.3
+2097,2025-10-20,Diabetes Care,One Time Buyer,1403.2,26.38,1,4.4
+2098,2025-10-20,Skin Care,Care Plan Member,4498.09,48.12,1,5.0
+2099,2025-10-20,Skin Care,One Time Buyer,3439.97,40.81,1,4.1
+2100,2025-10-20,Skin Care,Care Plan Member,4391.13,42.96,1,4.5
+2101,2025-10-20,Diabetes Care,Care Plan Member,1094.69,37.92,1,4.5
+2102,2025-10-20,Diabetes Care,Care Plan Member,1749.71,29.66,0,3.3
+2103,2025-10-21,Vitamins,Chronic Refill,2943.53,29.88,1,4.6
+2104,2025-10-21,Vitamins,Chronic Refill,1534.09,48.1,1,4.2
+2105,2025-10-21,Pain Relief,Chronic Refill,3990.28,5.75,0,4.4
+2106,2025-10-21,Pain Relief,Chronic Refill,3439.86,60.62,1,4.0
+2107,2025-10-21,Pain Relief,Chronic Refill,3773.37,73.51,1,4.2
+2108,2025-10-21,Skin Care,One Time Buyer,2583.39,34.94,0,5.0
+2109,2025-10-21,Diabetes Care,Chronic Refill,3214.58,50.76,1,3.2
+2110,2025-10-21,Vitamins,One Time Buyer,1915.48,37.03,0,3.8
+2111,2025-10-21,Pain Relief,Care Plan Member,2102.82,34.78,0,4.7
+2112,2025-10-21,Diabetes Care,One Time Buyer,2408.65,48.85,1,2.8
+2113,2025-10-21,Diabetes Care,One Time Buyer,2640.24,35.49,1,4.1
+2114,2025-10-22,Pain Relief,Care Plan Member,3364.1,30.97,0,3.6
+2115,2025-10-22,Diabetes Care,Chronic Refill,1816.4,52.15,1,3.6
+2116,2025-10-22,Vitamins,One Time Buyer,3561.71,45.86,0,3.8
+2117,2025-10-22,Pain Relief,Care Plan Member,4271.23,79.2,0,4.5
+2118,2025-10-22,Ayurveda,Chronic Refill,2721.28,26.11,1,4.9
+2119,2025-10-22,Diabetes Care,Care Plan Member,1193.78,20.32,0,4.0
+2120,2025-10-22,Heart Care,One Time Buyer,2838.36,29.56,1,4.1
+2121,2025-10-23,Vitamins,One Time Buyer,1498.58,19.87,0,4.2
+2122,2025-10-23,Diabetes Care,Care Plan Member,2736.93,11.59,0,5.0
+2123,2025-10-23,Skin Care,Chronic Refill,2528.53,51.44,1,5.0
+2124,2025-10-23,Vitamins,Care Plan Member,1251.65,35.24,1,4.6
+2125,2025-10-23,Ayurveda,Chronic Refill,5591.21,65.28,1,4.4
+2126,2025-10-23,Ayurveda,One Time Buyer,4736.3,33.09,1,4.4
+2127,2025-10-23,Diabetes Care,Chronic Refill,1478.79,32.26,1,3.1
+2128,2025-10-24,Pain Relief,Chronic Refill,4419.1,56.48,0,3.4
+2129,2025-10-24,Vitamins,Care Plan Member,3179.65,37.39,1,3.6
+2130,2025-10-24,Diabetes Care,One Time Buyer,2603.53,33.27,1,4.2
+2131,2025-10-25,Vitamins,Chronic Refill,2766.4,30.02,1,4.1
+2132,2025-10-25,Diabetes Care,One Time Buyer,1289.25,1.2,1,4.3
+2133,2025-10-25,Diabetes Care,One Time Buyer,1581.97,48.13,0,3.8
+2134,2025-10-25,Diabetes Care,One Time Buyer,1641.08,7.32,1,4.3
+2135,2025-10-25,Diabetes Care,Chronic Refill,1968.67,23.2,0,4.2
+2136,2025-10-26,Skin Care,Care Plan Member,2208.71,13.15,1,4.3
+2137,2025-10-26,Heart Care,One Time Buyer,2670.95,31.19,1,4.1
+2138,2025-10-26,Pain Relief,Care Plan Member,3883.05,28.13,1,3.7
+2139,2025-10-26,Ayurveda,Care Plan Member,3986.8,43.27,1,3.7
+2140,2025-10-26,Skin Care,One Time Buyer,5017.79,79.2,0,4.0
+2141,2025-10-27,Ayurveda,Care Plan Member,3058.56,21.64,1,4.4
+2142,2025-10-27,Vitamins,One Time Buyer,3591.77,32.84,1,4.7
+2143,2025-10-27,Heart Care,Care Plan Member,3473.69,19.36,0,4.3
+2144,2025-10-27,Diabetes Care,Care Plan Member,2318.98,56.82,1,4.1
+2145,2025-10-27,Pain Relief,Care Plan Member,3127.7,42.37,0,3.5
+2146,2025-10-27,Heart Care,Care Plan Member,2310.2,58.78,1,4.2
+2147,2025-10-27,Skin Care,Chronic Refill,2513.96,28.48,1,4.4
+2148,2025-10-27,Diabetes Care,Chronic Refill,2159.14,19.93,1,3.3
+2149,2025-10-28,Vitamins,Care Plan Member,3781.85,44.43,1,5.0
+2150,2025-10-28,Heart Care,Care Plan Member,2953.25,17.23,1,5.0
+2151,2025-10-28,Skin Care,Care Plan Member,703.51,20.37,1,4.3
+2152,2025-10-28,Ayurveda,Chronic Refill,2563.28,15.36,1,4.3
+2153,2025-10-28,Pain Relief,One Time Buyer,2517.28,35.97,1,3.7
+2154,2025-10-28,Diabetes Care,One Time Buyer,990.41,36.53,1,2.7
+2155,2025-10-28,Diabetes Care,One Time Buyer,2229.18,51.53,1,4.1
+2156,2025-10-28,Heart Care,Chronic Refill,2316.4,30.17,1,3.6
+2157,2025-10-29,Diabetes Care,One Time Buyer,3017.71,22.47,0,3.4
+2158,2025-10-29,Ayurveda,One Time Buyer,5738.69,44.13,0,3.7
+2159,2025-10-29,Ayurveda,Chronic Refill,4204.98,52.45,0,3.4
+2160,2025-10-30,Pain Relief,Care Plan Member,2247.23,48.7,1,4.1
+2161,2025-10-30,Skin Care,Care Plan Member,4953.63,55.4,1,4.9
+2162,2025-10-30,Heart Care,Care Plan Member,2041.5,42.48,1,4.6
+2163,2025-10-30,Pain Relief,Care Plan Member,3064.99,43.07,1,4.1
+2164,2025-10-30,Diabetes Care,Care Plan Member,1708.92,45.16,0,3.2
+2165,2025-10-30,Pain Relief,Chronic Refill,1899.54,14.41,1,3.7
+2166,2025-10-30,Ayurveda,One Time Buyer,1934.96,8.68,1,4.6
+2167,2025-10-31,Skin Care,Care Plan Member,4463.97,33.49,1,4.7
+2168,2025-10-31,Skin Care,Care Plan Member,5463.6,73.4,1,3.7
+2169,2025-10-31,Diabetes Care,Chronic Refill,2253.74,68.59,1,5.0
+2170,2025-10-31,Skin Care,Chronic Refill,4194.05,25.9,0,4.5
+2171,2025-10-31,Diabetes Care,One Time Buyer,1651.0,36.75,0,4.3
+2172,2025-10-31,Diabetes Care,Chronic Refill,1054.71,41.12,0,3.9
+2173,2025-10-31,Diabetes Care,One Time Buyer,2678.47,25.67,1,3.8
+2174,2025-10-31,Heart Care,Care Plan Member,3689.63,33.74,0,3.9
+2175,2025-10-31,Skin Care,Care Plan Member,3621.69,67.0,0,4.9
+2176,2025-11-01,Skin Care,Care Plan Member,3925.37,40.03,0,4.5
+2177,2025-11-01,Heart Care,Chronic Refill,2927.21,37.64,0,3.8
+2178,2025-11-01,Heart Care,Care Plan Member,2776.81,31.2,0,3.4
+2179,2025-11-01,Pain Relief,One Time Buyer,2623.95,50.6,1,5.0
+2180,2025-11-01,Diabetes Care,Chronic Refill,2914.93,43.47,1,3.2
+2181,2025-11-01,Diabetes Care,One Time Buyer,1588.18,49.68,0,3.2
+2182,2025-11-02,Pain Relief,One Time Buyer,2623.36,1.2,1,4.0
+2183,2025-11-02,Skin Care,One Time Buyer,3745.24,25.75,0,4.2
+2184,2025-11-02,Diabetes Care,One Time Buyer,2907.79,30.05,0,5.0
+2185,2025-11-02,Heart Care,One Time Buyer,2226.27,36.87,1,4.6
+2186,2025-11-02,Pain Relief,Chronic Refill,4686.82,53.82,1,4.8
+2187,2025-11-02,Vitamins,Chronic Refill,2310.08,14.83,1,2.9
+2188,2025-11-02,Diabetes Care,One Time Buyer,2294.41,30.57,1,5.0
+2189,2025-11-03,Ayurveda,Care Plan Member,5669.82,61.61,0,4.7
+2190,2025-11-03,Vitamins,One Time Buyer,2274.07,58.53,1,3.2
+2191,2025-11-03,Diabetes Care,Chronic Refill,987.47,22.86,1,3.6
+2192,2025-11-03,Ayurveda,One Time Buyer,3903.3,36.37,1,3.5
+2193,2025-11-03,Vitamins,One Time Buyer,3257.47,34.57,1,2.1
+2194,2025-11-03,Diabetes Care,Care Plan Member,2762.35,38.94,1,5.0
+2195,2025-11-03,Skin Care,One Time Buyer,4002.79,68.11,0,3.6
+2196,2025-11-04,Vitamins,Chronic Refill,1734.59,79.2,1,3.7
+2197,2025-11-04,Vitamins,One Time Buyer,4919.16,41.1,1,5.0
+2198,2025-11-04,Vitamins,Care Plan Member,1810.42,50.81,1,4.3
+2199,2025-11-04,Pain Relief,Chronic Refill,3347.96,48.56,1,4.1
+2200,2025-11-04,Pain Relief,Care Plan Member,3615.85,1.2,1,4.4
+2201,2025-11-05,Heart Care,Chronic Refill,1352.63,21.7,0,3.9
+2202,2025-11-05,Ayurveda,Care Plan Member,3207.58,45.56,1,2.7
+2203,2025-11-05,Diabetes Care,Care Plan Member,2615.86,36.09,1,4.0
+2204,2025-11-05,Diabetes Care,Chronic Refill,2142.11,29.92,1,3.7
+2205,2025-11-06,Diabetes Care,Chronic Refill,3649.37,39.55,1,4.1
+2206,2025-11-06,Heart Care,Care Plan Member,3178.32,33.45,1,3.8
+2207,2025-11-06,Pain Relief,Chronic Refill,2886.97,34.66,0,4.7
+2208,2025-11-06,Heart Care,One Time Buyer,2205.51,19.41,1,2.9
+2209,2025-11-06,Vitamins,One Time Buyer,1728.95,43.3,0,3.3
+2210,2025-11-06,Vitamins,One Time Buyer,1265.55,5.24,1,5.0
+2211,2025-11-06,Ayurveda,Care Plan Member,2616.55,28.66,1,4.5
+2212,2025-11-06,Vitamins,Care Plan Member,1821.47,43.77,1,4.0
+2213,2025-11-07,Ayurveda,One Time Buyer,5328.24,35.2,1,3.1
+2214,2025-11-08,Ayurveda,One Time Buyer,5748.85,64.57,1,4.3
+2215,2025-11-08,Ayurveda,Chronic Refill,4743.94,34.52,0,4.0
+2216,2025-11-08,Skin Care,One Time Buyer,3130.46,24.88,1,4.3
+2217,2025-11-08,Heart Care,Chronic Refill,1702.0,59.78,1,4.3
+2218,2025-11-08,Diabetes Care,Chronic Refill,2078.79,31.01,1,4.4
+2219,2025-11-08,Diabetes Care,One Time Buyer,1885.78,20.87,0,3.6
+2220,2025-11-08,Diabetes Care,One Time Buyer,1205.31,24.35,1,4.6
+2221,2025-11-09,Vitamins,Chronic Refill,1141.21,55.4,1,4.7
+2222,2025-11-09,Ayurveda,One Time Buyer,3394.42,31.93,1,5.0
+2223,2025-11-09,Heart Care,One Time Buyer,2278.85,69.53,0,2.3
+2224,2025-11-09,Heart Care,Care Plan Member,2423.28,33.2,0,4.4
+2225,2025-11-09,Heart Care,One Time Buyer,3762.64,40.26,1,3.2
+2226,2025-11-10,Pain Relief,Care Plan Member,4455.88,43.87,1,4.7
+2227,2025-11-10,Diabetes Care,Chronic Refill,1531.9,37.02,1,5.0
+2228,2025-11-10,Ayurveda,One Time Buyer,4979.15,71.48,1,3.3
+2229,2025-11-10,Skin Care,Care Plan Member,4056.12,45.97,0,3.2
+2230,2025-11-10,Diabetes Care,Care Plan Member,1938.39,45.18,0,3.3
+2231,2025-11-11,Pain Relief,Care Plan Member,2528.19,25.79,0,3.5
+2232,2025-11-11,Pain Relief,Chronic Refill,3244.61,40.95,1,2.9
+2233,2025-11-11,Diabetes Care,Chronic Refill,2395.92,29.52,0,3.8
+2234,2025-11-11,Diabetes Care,Care Plan Member,2775.74,22.83,0,3.6
+2235,2025-11-11,Skin Care,Care Plan Member,1965.46,9.14,0,4.3
+2236,2025-11-11,Skin Care,Chronic Refill,5748.85,49.15,0,3.3
+2237,2025-11-11,Vitamins,One Time Buyer,4183.0,43.37,0,4.2
+2238,2025-11-11,Vitamins,Care Plan Member,1294.37,6.75,1,4.5
+2239,2025-11-11,Diabetes Care,Care Plan Member,1362.02,43.18,1,3.6
+2240,2025-11-11,Ayurveda,One Time Buyer,3180.82,36.84,0,2.7
+2241,2025-11-12,Pain Relief,Chronic Refill,109.45,11.86,1,5.0
+2242,2025-11-12,Heart Care,One Time Buyer,654.19,13.33,0,4.4
+2243,2025-11-12,Skin Care,One Time Buyer,3643.47,48.05,0,3.7
+2244,2025-11-12,Pain Relief,Chronic Refill,4168.77,51.0,1,4.4
+2245,2025-11-12,Ayurveda,One Time Buyer,2588.75,60.66,1,3.1
+2246,2025-11-12,Diabetes Care,Care Plan Member,593.18,48.82,1,4.8
+2247,2025-11-13,Heart Care,Care Plan Member,2630.78,29.09,1,5.0
+2248,2025-11-13,Pain Relief,Care Plan Member,2733.98,72.9,1,3.8
+2249,2025-11-13,Diabetes Care,Chronic Refill,727.8,34.53,1,5.0
+2250,2025-11-13,Diabetes Care,One Time Buyer,2003.01,29.29,1,4.2
+2251,2025-11-13,Diabetes Care,Chronic Refill,3475.31,30.39,1,3.4
+2252,2025-11-13,Vitamins,Chronic Refill,3247.09,19.47,0,3.9
+2253,2025-11-14,Diabetes Care,One Time Buyer,2054.32,43.71,1,4.2
+2254,2025-11-15,Ayurveda,One Time Buyer,4423.26,18.46,0,4.5
+2255,2025-11-15,Heart Care,One Time Buyer,2697.25,65.78,1,4.1
+2256,2025-11-15,Pain Relief,Chronic Refill,4511.05,59.52,1,4.3
+2257,2025-11-15,Ayurveda,Care Plan Member,5748.85,20.02,1,4.0
+2258,2025-11-15,Diabetes Care,Chronic Refill,1540.09,19.6,0,3.9
+2259,2025-11-15,Ayurveda,Chronic Refill,2779.43,6.83,1,4.0
+2260,2025-11-15,Ayurveda,Care Plan Member,5611.16,32.53,1,5.0
+2261,2025-11-15,Heart Care,Chronic Refill,2393.76,36.93,1,5.0
+2262,2025-11-15,Heart Care,Care Plan Member,2530.65,65.13,1,4.0
+2263,2025-11-16,Diabetes Care,One Time Buyer,1875.16,12.79,1,4.7
+2264,2025-11-16,Pain Relief,One Time Buyer,1890.05,51.36,1,4.2
+2265,2025-11-16,Ayurveda,Care Plan Member,2475.2,20.91,1,3.4
+2266,2025-11-16,Heart Care,One Time Buyer,1481.85,31.62,1,3.8
+2267,2025-11-16,Skin Care,One Time Buyer,3911.74,37.39,1,3.8
+2268,2025-11-16,Heart Care,Chronic Refill,1946.59,32.29,0,2.1
+2269,2025-11-16,Vitamins,Chronic Refill,685.04,28.58,0,4.5
+2270,2025-11-16,Heart Care,One Time Buyer,1570.74,57.06,1,4.9
+2271,2025-11-16,Skin Care,Care Plan Member,109.45,40.17,0,2.8
+2272,2025-11-16,Diabetes Care,Care Plan Member,1363.15,36.44,0,3.5
+2273,2025-11-17,Vitamins,Care Plan Member,5001.84,52.78,1,4.7
+2274,2025-11-17,Ayurveda,Chronic Refill,2432.91,44.13,0,3.5
+2275,2025-11-17,Diabetes Care,Chronic Refill,1593.66,4.72,1,4.8
+2276,2025-11-17,Diabetes Care,Care Plan Member,194.03,37.95,1,4.7
+2277,2025-11-17,Diabetes Care,One Time Buyer,2074.34,58.51,1,4.3
+2278,2025-11-17,Diabetes Care,Chronic Refill,1847.21,42.97,1,5.0
+2279,2025-11-17,Diabetes Care,Chronic Refill,2879.41,37.14,1,4.0
+2280,2025-11-17,Skin Care,One Time Buyer,3733.68,29.9,1,4.0
+2281,2025-11-17,Ayurveda,One Time Buyer,3298.4,79.2,1,3.5
+2282,2025-11-18,Ayurveda,Care Plan Member,4584.78,59.24,1,5.0
+2283,2025-11-18,Heart Care,One Time Buyer,3470.24,49.22,0,3.0
+2284,2025-11-18,Vitamins,Chronic Refill,2400.66,41.36,1,4.3
+2285,2025-11-19,Skin Care,Chronic Refill,3411.86,40.58,1,5.0
+2286,2025-11-19,Heart Care,Care Plan Member,3595.0,43.46,1,4.1
+2287,2025-11-19,Skin Care,One Time Buyer,3921.24,58.11,1,3.1
+2288,2025-11-19,Diabetes Care,One Time Buyer,2202.33,38.19,0,2.8
+2289,2025-11-19,Skin Care,One Time Buyer,3096.89,50.09,1,2.9
+2290,2025-11-19,Pain Relief,Chronic Refill,2931.18,32.02,0,3.6
+2291,2025-11-19,Pain Relief,One Time Buyer,2799.38,39.55,1,3.5
+2292,2025-11-19,Heart Care,Chronic Refill,3405.01,32.78,1,4.2
+2293,2025-11-19,Heart Care,Care Plan Member,3436.85,41.24,1,4.8
+2294,2025-11-19,Vitamins,Care Plan Member,1559.4,32.16,0,3.7
+2295,2025-11-20,Diabetes Care,Care Plan Member,863.8,25.73,1,4.3
+2296,2025-11-20,Ayurveda,One Time Buyer,3977.42,76.85,1,4.3
+2297,2025-11-20,Pain Relief,Chronic Refill,2640.74,33.75,0,3.4
+2298,2025-11-20,Diabetes Care,Chronic Refill,1476.76,15.2,1,4.0
+2299,2025-11-20,Heart Care,Chronic Refill,2492.84,23.59,1,4.2
+2300,2025-11-20,Heart Care,Chronic Refill,2786.06,44.99,0,4.1
+2301,2025-11-20,Skin Care,Chronic Refill,4342.97,55.49,1,3.6
+2302,2025-11-20,Diabetes Care,Chronic Refill,1765.6,35.33,0,4.2
+2303,2025-11-20,Diabetes Care,Care Plan Member,1883.29,51.4,1,4.9
+2304,2025-11-20,Ayurveda,Care Plan Member,5748.85,67.58,1,4.8
+2305,2025-11-20,Diabetes Care,Care Plan Member,1436.45,38.72,0,3.0
+2306,2025-11-20,Skin Care,Care Plan Member,4422.23,12.53,0,3.8
+2307,2025-11-21,Vitamins,Chronic Refill,1688.82,40.0,1,3.7
+2308,2025-11-21,Diabetes Care,One Time Buyer,2286.85,32.9,0,3.7
+2309,2025-11-21,Pain Relief,Care Plan Member,1395.59,47.13,1,3.5
+2310,2025-11-21,Vitamins,One Time Buyer,2512.02,27.16,0,4.4
+2311,2025-11-21,Skin Care,One Time Buyer,4895.22,58.41,0,2.3
+2312,2025-11-21,Vitamins,Care Plan Member,3964.13,44.99,1,4.3
+2313,2025-11-22,Skin Care,Chronic Refill,1694.11,29.25,0,2.8
+2314,2025-11-22,Diabetes Care,One Time Buyer,2371.53,42.08,0,3.4
+2315,2025-11-22,Pain Relief,One Time Buyer,4596.27,57.58,0,3.1
+2316,2025-11-22,Ayurveda,Chronic Refill,3905.5,39.39,1,3.9
+2317,2025-11-23,Skin Care,One Time Buyer,4402.51,27.3,1,4.1
+2318,2025-11-23,Ayurveda,Care Plan Member,5247.32,57.53,1,4.4
+2319,2025-11-23,Heart Care,Care Plan Member,1901.9,19.76,0,3.7
+2320,2025-11-23,Vitamins,One Time Buyer,1788.25,38.63,0,4.1
+2321,2025-11-23,Diabetes Care,One Time Buyer,2087.02,24.8,0,3.7
+2322,2025-11-23,Skin Care,One Time Buyer,3416.7,8.4,1,3.9
+2323,2025-11-23,Ayurveda,Chronic Refill,5274.11,75.99,1,4.2
+2324,2025-11-23,Pain Relief,Care Plan Member,1378.37,47.01,0,4.3
+2325,2025-11-23,Ayurveda,Chronic Refill,2916.39,38.7,0,4.2
+2326,2025-11-23,Diabetes Care,One Time Buyer,1965.14,25.2,0,3.5
+2327,2025-11-23,Heart Care,One Time Buyer,3541.17,45.31,1,4.9
+2328,2025-11-24,Ayurveda,Care Plan Member,5540.34,67.04,0,4.4
+2329,2025-11-24,Ayurveda,Care Plan Member,5748.85,35.14,0,4.5
+2330,2025-11-24,Vitamins,One Time Buyer,2371.24,31.55,0,4.2
+2331,2025-11-24,Ayurveda,One Time Buyer,3615.36,46.86,1,4.3
+2332,2025-11-24,Pain Relief,Chronic Refill,3827.28,58.2,1,3.8
+2333,2025-11-24,Vitamins,One Time Buyer,3475.42,47.05,1,3.8
+2334,2025-11-24,Skin Care,One Time Buyer,4113.15,59.62,1,4.6
+2335,2025-11-25,Skin Care,Chronic Refill,4864.45,24.66,1,4.7
+2336,2025-11-25,Vitamins,Care Plan Member,2271.13,32.68,1,4.1
+2337,2025-11-25,Pain Relief,Care Plan Member,4410.27,20.18,1,3.9
+2338,2025-11-25,Ayurveda,Care Plan Member,4342.96,39.91,1,3.5
+2339,2025-11-25,Heart Care,Care Plan Member,2215.59,36.96,1,4.6
+2340,2025-11-26,Diabetes Care,One Time Buyer,1692.82,30.26,0,3.5
+2341,2025-11-26,Ayurveda,Care Plan Member,2614.76,8.87,1,5.0
+2342,2025-11-26,Diabetes Care,Care Plan Member,1992.18,16.24,1,4.6
+2343,2025-11-26,Diabetes Care,Chronic Refill,595.28,43.42,1,4.2
+2344,2025-11-26,Skin Care,Chronic Refill,1966.12,58.07,0,4.9
+2345,2025-11-26,Heart Care,Chronic Refill,1018.4,42.73,1,4.0
+2346,2025-11-26,Diabetes Care,Care Plan Member,3016.2,38.44,1,3.2
+2347,2025-11-27,Diabetes Care,Care Plan Member,2293.22,40.3,1,4.1
+2348,2025-11-27,Skin Care,Care Plan Member,5348.45,59.13,1,4.2
+2349,2025-11-27,Ayurveda,One Time Buyer,3258.1,55.59,1,4.6
+2350,2025-11-28,Ayurveda,Chronic Refill,5748.85,66.41,1,3.4
+2351,2025-11-28,Diabetes Care,Chronic Refill,2451.79,43.81,0,3.7
+2352,2025-11-28,Heart Care,Chronic Refill,2889.0,27.09,0,4.2
+2353,2025-11-28,Heart Care,Care Plan Member,1912.74,35.99,1,4.7
+2354,2025-11-28,Pain Relief,One Time Buyer,2548.46,43.03,1,3.9
+2355,2025-11-28,Skin Care,Care Plan Member,3471.2,49.62,0,2.7
+2356,2025-11-28,Pain Relief,One Time Buyer,3534.1,5.22,0,3.7
+2357,2025-11-28,Diabetes Care,Care Plan Member,2326.66,42.01,1,3.8
+2358,2025-11-29,Diabetes Care,One Time Buyer,1955.14,25.79,1,4.2
+2359,2025-11-29,Pain Relief,Chronic Refill,1096.35,28.66,0,2.7
+2360,2025-11-29,Vitamins,Care Plan Member,2937.48,54.25,0,4.1
+2361,2025-11-29,Heart Care,One Time Buyer,3290.56,52.17,0,5.0
+2362,2025-11-29,Pain Relief,Chronic Refill,1856.6,35.23,1,3.7
+2363,2025-11-30,Diabetes Care,One Time Buyer,2981.85,20.59,0,4.9
+2364,2025-11-30,Skin Care,Chronic Refill,3663.87,32.03,1,4.5
+2365,2025-11-30,Pain Relief,Chronic Refill,3174.04,25.98,0,3.6
+2366,2025-11-30,Ayurveda,Chronic Refill,3178.76,38.96,1,3.3
+2367,2025-11-30,Vitamins,Care Plan Member,2540.79,36.16,1,3.7
+2368,2025-12-01,Diabetes Care,Chronic Refill,2173.31,23.5,1,4.6
+2369,2025-12-01,Ayurveda,Care Plan Member,3824.44,23.99,0,3.3
+2370,2025-12-01,Skin Care,One Time Buyer,3168.82,43.02,1,4.3
+2371,2025-12-01,Diabetes Care,Chronic Refill,1862.93,62.48,1,5.0
+2372,2025-12-01,Heart Care,Chronic Refill,1136.81,29.79,0,3.5
+2373,2025-12-01,Skin Care,Chronic Refill,5506.33,79.2,1,4.6
+2374,2025-12-01,Vitamins,Chronic Refill,3281.13,37.2,1,3.5
+2375,2025-12-02,Heart Care,Care Plan Member,3013.78,45.41,1,4.6
+2376,2025-12-02,Heart Care,Chronic Refill,1843.67,31.11,1,3.7
+2377,2025-12-02,Heart Care,Chronic Refill,1905.13,29.77,1,3.7
+2378,2025-12-02,Heart Care,One Time Buyer,1985.62,37.75,1,4.6
+2379,2025-12-02,Diabetes Care,Chronic Refill,1386.13,14.93,0,3.8
+2380,2025-12-02,Diabetes Care,Care Plan Member,2472.98,26.45,1,3.5
+2381,2025-12-02,Heart Care,Care Plan Member,2443.52,26.22,1,4.2
+2382,2025-12-02,Heart Care,One Time Buyer,2182.68,39.27,1,3.1
+2383,2025-12-03,Vitamins,Care Plan Member,3348.79,30.66,1,2.9
+2384,2025-12-03,Diabetes Care,Care Plan Member,1829.32,14.88,1,3.7
+2385,2025-12-03,Ayurveda,Chronic Refill,4952.41,40.38,1,5.0
+2386,2025-12-03,Skin Care,One Time Buyer,3936.04,50.99,1,3.6
+2387,2025-12-03,Skin Care,Care Plan Member,4217.76,53.13,1,4.2
+2388,2025-12-03,Diabetes Care,Care Plan Member,1931.07,9.45,1,4.7
+2389,2025-12-04,Vitamins,Chronic Refill,3839.71,43.22,1,5.0
+2390,2025-12-04,Skin Care,Chronic Refill,3810.29,26.66,1,4.3
+2391,2025-12-05,Vitamins,One Time Buyer,2234.87,40.18,1,4.4
+2392,2025-12-05,Ayurveda,Chronic Refill,5215.82,67.82,0,5.0
+2393,2025-12-05,Skin Care,Care Plan Member,3910.55,36.45,0,3.6
+2394,2025-12-05,Ayurveda,Care Plan Member,4009.89,30.8,0,4.1
+2395,2025-12-05,Diabetes Care,Chronic Refill,2090.34,1.2,1,4.1
+2396,2025-12-05,Skin Care,Care Plan Member,2356.41,21.04,1,4.3
+2397,2025-12-05,Diabetes Care,Care Plan Member,2128.44,23.98,1,4.6
+2398,2025-12-06,Diabetes Care,Care Plan Member,2842.16,8.43,0,3.7
+2399,2025-12-06,Heart Care,Chronic Refill,1198.77,9.09,1,3.9
+2400,2025-12-06,Pain Relief,Care Plan Member,1361.15,27.79,0,4.2
+2401,2025-12-06,Pain Relief,Care Plan Member,2136.51,40.26,0,3.4
+2402,2025-12-06,Diabetes Care,One Time Buyer,1989.67,11.61,0,4.0
+2403,2025-12-06,Diabetes Care,One Time Buyer,2090.52,17.44,0,2.2
+2404,2025-12-06,Vitamins,Chronic Refill,2276.31,7.21,0,4.7
+2405,2025-12-06,Skin Care,Chronic Refill,2702.49,36.44,0,3.6
+2406,2025-12-06,Skin Care,One Time Buyer,3105.86,64.79,1,4.1
+2407,2025-12-06,Heart Care,Chronic Refill,2026.08,52.05,1,3.9
+2408,2025-12-07,Pain Relief,One Time Buyer,3398.21,33.27,1,4.9
+2409,2025-12-07,Diabetes Care,One Time Buyer,789.09,28.31,1,4.6
+2410,2025-12-07,Pain Relief,Care Plan Member,3019.13,25.09,1,5.0
+2411,2025-12-07,Skin Care,One Time Buyer,4583.79,33.4,0,4.3
+2412,2025-12-07,Pain Relief,One Time Buyer,1046.3,20.1,1,4.7
+2413,2025-12-07,Heart Care,One Time Buyer,3367.78,42.45,1,4.6
+2414,2025-12-07,Diabetes Care,Care Plan Member,2843.27,11.6,1,3.1
+2415,2025-12-07,Skin Care,Chronic Refill,5381.91,50.46,0,4.3
+2416,2025-12-07,Skin Care,Care Plan Member,4254.12,60.1,1,3.9
+2417,2025-12-08,Skin Care,Chronic Refill,5009.88,54.05,1,3.3
+2418,2025-12-08,Heart Care,Chronic Refill,2978.63,35.11,1,5.0
+2419,2025-12-08,Pain Relief,Chronic Refill,2565.13,49.25,0,3.1
+2420,2025-12-08,Heart Care,One Time Buyer,3211.6,28.13,1,3.9
+2421,2025-12-08,Heart Care,Chronic Refill,963.24,31.53,1,4.4
+2422,2025-12-08,Diabetes Care,One Time Buyer,2017.54,56.24,0,4.4
+2423,2025-12-08,Skin Care,Chronic Refill,3118.13,50.73,0,3.4
+2424,2025-12-08,Diabetes Care,Chronic Refill,957.63,10.68,0,2.0
+2425,2025-12-08,Diabetes Care,Chronic Refill,2294.08,37.5,1,4.1
+2426,2025-12-08,Vitamins,One Time Buyer,2691.79,13.3,0,3.4
+2427,2025-12-08,Pain Relief,Care Plan Member,2523.73,48.89,1,3.7
+2428,2025-12-09,Skin Care,Chronic Refill,2598.52,33.18,1,4.4
+2429,2025-12-09,Pain Relief,One Time Buyer,3950.22,48.72,0,3.7
+2430,2025-12-10,Heart Care,Chronic Refill,2489.11,33.82,0,4.1
+2431,2025-12-10,Heart Care,One Time Buyer,3565.22,44.31,1,4.9
+2432,2025-12-10,Heart Care,Care Plan Member,3358.84,16.33,1,4.1
+2433,2025-12-10,Vitamins,Chronic Refill,4106.86,35.13,1,3.8
+2434,2025-12-10,Skin Care,Chronic Refill,4208.82,53.07,1,3.8
+2435,2025-12-10,Ayurveda,Care Plan Member,4169.24,54.52,1,5.0
+2436,2025-12-10,Skin Care,Chronic Refill,2837.14,59.08,0,5.0
+2437,2025-12-10,Ayurveda,Care Plan Member,5305.17,53.94,1,3.7
+2438,2025-12-10,Diabetes Care,One Time Buyer,1456.31,55.68,0,4.8
+2439,2025-12-11,Diabetes Care,Chronic Refill,1486.79,30.61,1,2.9
+2440,2025-12-11,Ayurveda,Chronic Refill,514.69,57.95,0,4.1
+2441,2025-12-11,Diabetes Care,One Time Buyer,1719.5,36.85,1,4.4
+2442,2025-12-11,Pain Relief,Care Plan Member,4648.18,79.2,1,5.0
+2443,2025-12-11,Heart Care,One Time Buyer,2365.32,48.7,1,4.5
+2444,2025-12-11,Diabetes Care,Chronic Refill,2918.57,16.82,0,3.6
+2445,2025-12-11,Diabetes Care,Care Plan Member,3416.3,15.4,1,5.0
+2446,2025-12-11,Pain Relief,One Time Buyer,3316.73,31.27,0,4.2
+2447,2025-12-11,Heart Care,Chronic Refill,4570.32,44.49,0,4.2
+2448,2025-12-11,Vitamins,Care Plan Member,1583.78,18.81,0,3.1
+2449,2025-12-11,Diabetes Care,One Time Buyer,2502.56,72.31,1,4.7
+2450,2025-12-12,Skin Care,Chronic Refill,2295.63,13.18,0,3.9
+2451,2025-12-12,Heart Care,Chronic Refill,932.57,1.2,1,4.9
+2452,2025-12-12,Heart Care,Care Plan Member,2737.21,25.21,0,3.8
+2453,2025-12-12,Skin Care,Care Plan Member,3475.12,51.1,1,4.3
+2454,2025-12-13,Pain Relief,Chronic Refill,3151.36,51.33,1,3.6
+2455,2025-12-13,Diabetes Care,Chronic Refill,1027.9,39.83,1,3.5
+2456,2025-12-13,Skin Care,Care Plan Member,1818.51,50.1,1,3.9
+2457,2025-12-13,Pain Relief,Chronic Refill,3218.69,31.15,1,3.9
+2458,2025-12-13,Ayurveda,Care Plan Member,5748.85,40.39,1,4.7
+2459,2025-12-13,Ayurveda,One Time Buyer,3102.0,33.75,1,5.0
+2460,2025-12-13,Diabetes Care,One Time Buyer,2559.5,26.82,1,4.1
+2461,2025-12-14,Pain Relief,Chronic Refill,3855.35,37.54,1,4.2
+2462,2025-12-14,Heart Care,One Time Buyer,2585.9,45.48,1,5.0
+2463,2025-12-14,Vitamins,One Time Buyer,1761.99,29.54,1,3.6
+2464,2025-12-14,Ayurveda,One Time Buyer,5748.85,38.89,1,4.8
+2465,2025-12-14,Diabetes Care,One Time Buyer,1530.02,56.05,0,3.6
+2466,2025-12-14,Skin Care,One Time Buyer,3861.46,35.43,1,4.0
+2467,2025-12-14,Ayurveda,Chronic Refill,4566.47,57.74,1,4.9
+2468,2025-12-14,Skin Care,Chronic Refill,4457.63,44.35,1,4.0
+2469,2025-12-15,Vitamins,Care Plan Member,3168.57,33.5,1,4.1
+2470,2025-12-15,Heart Care,One Time Buyer,2121.09,38.05,1,4.6
+2471,2025-12-15,Heart Care,Care Plan Member,1219.27,6.27,0,4.8
+2472,2025-12-16,Vitamins,Care Plan Member,2105.8,24.26,1,3.7
+2473,2025-12-16,Heart Care,Chronic Refill,2379.64,27.5,1,3.4
+2474,2025-12-16,Diabetes Care,One Time Buyer,2564.98,30.97,1,4.1
+2475,2025-12-16,Ayurveda,Care Plan Member,5459.11,42.59,1,3.4
+2476,2025-12-16,Diabetes Care,Care Plan Member,2335.09,17.24,1,3.1
+2477,2025-12-16,Diabetes Care,Chronic Refill,2153.76,46.54,1,3.2
+2478,2025-12-17,Pain Relief,One Time Buyer,1454.11,11.18,0,4.4
+2479,2025-12-17,Skin Care,Chronic Refill,3444.74,21.87,1,4.1
+2480,2025-12-17,Ayurveda,Chronic Refill,5748.85,51.28,1,4.5
+2481,2025-12-17,Diabetes Care,One Time Buyer,1701.44,39.6,0,4.1
+2482,2025-12-17,Pain Relief,Chronic Refill,3304.43,60.56,1,5.0
+2483,2025-12-17,Vitamins,One Time Buyer,2988.4,60.55,0,4.1
+2484,2025-12-18,Ayurveda,Care Plan Member,3122.42,14.19,1,3.7
+2485,2025-12-18,Skin Care,Chronic Refill,5616.57,58.4,1,3.6
+2486,2025-12-18,Skin Care,Care Plan Member,2622.15,61.97,1,4.9
+2487,2025-12-18,Skin Care,One Time Buyer,4034.66,43.51,1,5.0
+2488,2025-12-18,Ayurveda,Care Plan Member,4452.0,39.46,1,3.4
+2489,2025-12-18,Ayurveda,One Time Buyer,3694.78,38.82,1,3.1
+2490,2025-12-18,Skin Care,Care Plan Member,2677.51,50.07,1,3.8
+2491,2025-12-18,Diabetes Care,Chronic Refill,388.29,23.09,0,3.6
+2492,2025-12-19,Vitamins,Chronic Refill,4223.93,62.11,1,4.2
+2493,2025-12-19,Skin Care,Care Plan Member,1462.57,1.2,0,4.6
+2494,2025-12-19,Diabetes Care,Care Plan Member,2020.3,35.33,1,2.5
+2495,2025-12-20,Vitamins,Care Plan Member,2479.06,16.43,1,4.6
+2496,2025-12-20,Diabetes Care,Chronic Refill,1087.58,15.72,1,4.8
+2497,2025-12-20,Ayurveda,Care Plan Member,5493.56,34.48,0,2.9
+2498,2025-12-20,Heart Care,Care Plan Member,1182.79,14.91,1,3.8
+2499,2025-12-20,Pain Relief,Care Plan Member,2868.63,25.77,1,4.9
+2500,2025-12-20,Skin Care,One Time Buyer,1884.0,43.95,1,4.0
+2501,2025-12-20,Vitamins,Care Plan Member,1747.35,34.5,1,4.4
+2502,2025-12-20,Pain Relief,Care Plan Member,4911.31,50.42,1,3.8
+2503,2025-12-20,Skin Care,Chronic Refill,4807.81,37.77,1,3.8
+2504,2025-12-20,Vitamins,One Time Buyer,4870.13,46.79,0,4.7
+2505,2025-12-20,Diabetes Care,Chronic Refill,1250.12,39.35,1,3.5
+2506,2025-12-20,Skin Care,One Time Buyer,3389.58,60.49,1,3.8
+2507,2025-12-20,Diabetes Care,Chronic Refill,2581.18,48.25,1,4.6
+2508,2025-12-21,Heart Care,One Time Buyer,2076.57,30.45,1,3.2
+2509,2025-12-21,Diabetes Care,Chronic Refill,1361.05,36.57,0,4.3
+2510,2025-12-21,Vitamins,Chronic Refill,2254.3,42.12,1,4.3
+2511,2025-12-21,Skin Care,One Time Buyer,4393.2,47.1,0,4.2
+2512,2025-12-21,Vitamins,One Time Buyer,4690.93,45.09,0,4.0
+2513,2025-12-21,Pain Relief,Chronic Refill,3663.63,56.97,1,4.1
+2514,2025-12-22,Skin Care,Chronic Refill,3769.42,4.57,0,3.5
+2515,2025-12-22,Heart Care,Care Plan Member,2675.09,56.69,1,4.2
+2516,2025-12-22,Diabetes Care,Chronic Refill,2484.25,33.19,1,3.6
+2517,2025-12-22,Vitamins,Chronic Refill,3057.13,38.69,1,3.3
+2518,2025-12-22,Ayurveda,One Time Buyer,2623.39,25.61,1,3.8
+2519,2025-12-22,Ayurveda,One Time Buyer,2534.17,25.63,1,4.3
+2520,2025-12-22,Vitamins,Chronic Refill,3410.61,49.31,1,4.1
+2521,2025-12-23,Diabetes Care,One Time Buyer,1806.94,56.77,0,4.7
+2522,2025-12-23,Ayurveda,One Time Buyer,4694.3,38.57,0,5.0
+2523,2025-12-23,Heart Care,Care Plan Member,1140.75,46.03,1,4.7
+2524,2025-12-23,Pain Relief,Chronic Refill,4632.14,38.69,1,4.4
+2525,2025-12-23,Diabetes Care,Care Plan Member,2446.71,52.96,1,3.8
+2526,2025-12-23,Skin Care,Chronic Refill,2709.54,35.8,1,4.2
+2527,2025-12-23,Diabetes Care,Chronic Refill,1959.22,56.16,1,4.0
+2528,2025-12-23,Skin Care,One Time Buyer,2921.94,37.42,1,3.8
+2529,2025-12-24,Ayurveda,Chronic Refill,4160.5,18.84,1,4.9
+2530,2025-12-24,Pain Relief,One Time Buyer,3127.78,41.43,0,3.5
+2531,2025-12-24,Skin Care,One Time Buyer,2659.2,56.14,1,3.7
+2532,2025-12-24,Pain Relief,Chronic Refill,2686.42,19.43,0,4.3
+2533,2025-12-24,Heart Care,One Time Buyer,453.63,1.2,0,4.7
+2534,2025-12-25,Ayurveda,Chronic Refill,5510.19,25.52,0,3.4
+2535,2025-12-25,Diabetes Care,Care Plan Member,863.38,5.37,1,3.7
+2536,2025-12-25,Vitamins,Care Plan Member,4388.28,53.93,0,4.2
+2537,2025-12-25,Pain Relief,Chronic Refill,1758.54,38.94,1,5.0
+2538,2025-12-25,Vitamins,One Time Buyer,2003.12,44.88,0,4.3
+2539,2025-12-25,Heart Care,Care Plan Member,1101.61,15.14,0,4.8
+2540,2025-12-25,Pain Relief,One Time Buyer,914.32,51.07,0,3.7
+2541,2025-12-25,Diabetes Care,One Time Buyer,1116.05,25.17,0,4.7
+2542,2025-12-25,Vitamins,Care Plan Member,3647.68,50.35,1,3.2
+2543,2025-12-26,Heart Care,One Time Buyer,2967.17,46.4,1,3.8
+2544,2025-12-26,Heart Care,Chronic Refill,1593.91,32.61,1,3.8
+2545,2025-12-26,Ayurveda,Care Plan Member,3451.51,57.49,1,3.9
+2546,2025-12-26,Heart Care,Care Plan Member,2460.41,45.08,1,4.3
+2547,2025-12-26,Heart Care,One Time Buyer,2846.48,46.55,1,5.0
+2548,2025-12-26,Diabetes Care,One Time Buyer,2174.08,15.21,0,3.1
+2549,2025-12-26,Vitamins,One Time Buyer,2154.63,49.61,1,3.3
+2550,2025-12-27,Diabetes Care,One Time Buyer,1226.9,17.0,1,4.3
+2551,2025-12-27,Vitamins,One Time Buyer,3269.27,64.66,0,3.2
+2552,2025-12-27,Diabetes Care,Chronic Refill,953.16,13.71,0,4.2
+2553,2025-12-27,Diabetes Care,Care Plan Member,1479.75,45.32,1,5.0
+2554,2025-12-27,Skin Care,Care Plan Member,3955.17,52.92,0,5.0
+2555,2025-12-27,Heart Care,Care Plan Member,2735.14,51.67,1,4.6
+2556,2025-12-27,Diabetes Care,One Time Buyer,629.64,9.89,1,3.1
+2557,2025-12-28,Diabetes Care,Chronic Refill,2235.14,29.0,0,3.3
+2558,2025-12-28,Vitamins,Chronic Refill,2383.69,49.83,1,4.4
+2559,2025-12-28,Vitamins,Chronic Refill,2657.08,26.4,1,3.8
+2560,2025-12-28,Diabetes Care,Chronic Refill,1575.5,33.98,0,3.0
+2561,2025-12-28,Skin Care,Care Plan Member,3585.94,24.29,1,4.3
+2562,2025-12-28,Ayurveda,Chronic Refill,1335.32,26.32,1,4.3
+2563,2025-12-29,Vitamins,Care Plan Member,1050.39,4.78,0,3.1
+2564,2025-12-29,Skin Care,Chronic Refill,2847.56,34.52,1,3.6
+2565,2025-12-29,Ayurveda,Chronic Refill,5055.05,65.51,1,5.0
+2566,2025-12-30,Pain Relief,One Time Buyer,3782.84,31.58,0,4.5
+2567,2025-12-30,Diabetes Care,Chronic Refill,3431.3,57.11,1,3.6
+2568,2025-12-30,Skin Care,Care Plan Member,3803.88,31.45,0,4.2
+2569,2025-12-30,Diabetes Care,One Time Buyer,2027.86,39.38,1,4.7
+2570,2025-12-30,Vitamins,Care Plan Member,3594.95,29.44,1,4.3
+2571,2025-12-30,Skin Care,One Time Buyer,4452.15,62.15,1,4.1
+2572,2025-12-31,Vitamins,Chronic Refill,3447.66,53.84,1,3.4
+2573,2025-12-31,Ayurveda,Care Plan Member,2865.28,23.69,0,3.6
+2574,2025-12-31,Vitamins,Chronic Refill,2027.53,41.35,0,3.5
+2575,2025-12-31,Pain Relief,Chronic Refill,2395.51,15.86,1,3.1
+2576,2025-12-31,Pain Relief,Chronic Refill,1870.84,49.92,1,3.8
+2577,2025-12-31,Ayurveda,One Time Buyer,2799.97,32.67,1,4.5
+2578,2025-12-31,Diabetes Care,One Time Buyer,999.51,13.3,0,4.0
+2579,2025-12-31,Ayurveda,Care Plan Member,3612.58,45.18,0,4.6
+2580,2025-12-31,Heart Care,Care Plan Member,1801.38,20.03,0,3.4
